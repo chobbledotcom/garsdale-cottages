@@ -40,15 +40,15 @@ google:
       - day: Friday
         hours: Closed
       - day: Saturday
-        hours: Closed
+        hours: "10 AM to 3 PM"
       - day: Sunday
-        hours: Closed
+        hours: "10 AM to 3 PM"
   image_url: /images/places/ingleborough-cave.jpg
   url: https://www.google.com/maps/search/?api=1&query=Ingleborough%20Cave&query_place_id=ChIJ50IjHER-fEgRaY-wIxVL_P8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:22:32.844Z"
-last_fetched: "2026-11-23T21:22:38.414Z"
+  scraped_at: "2026-11-30T22:33:03.825Z"
+last_fetched: "2026-11-30T22:33:09.319Z"
 blocks:
   - type: markdown
     content: "# Ingleborough Cave"

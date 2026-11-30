@@ -47,7 +47,6 @@ google:
   address: Muker, Richmond DL11 6LJ, United Kingdom
   phone: ""
   phone_unformatted: ""
-  website: https://www.yorkshiredales.org.uk/whats-on/beldi-hill-lead-mine-walk/
   location:
       lat: 54.403046
       lng: -2.145759
@@ -73,6 +72,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Crackpot%20Hall%20-%20Beldi%20Hill%20Lead%20Mine&query_place_id=ChIJzymgX7tqfEgRK4B7RmAti3k
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:17:43.031Z"
-last_fetched: "2026-11-23T21:17:48.656Z"
+  scraped_at: "2026-11-30T22:28:26.287Z"
+last_fetched: "2026-11-30T22:28:31.946Z"
 ---

@@ -60,6 +60,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=On%20Time%20Taxis%20Sedbergh&query_place_id=ChIJw635FOeNfEgRucSZU8mDomk
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:25:01.603Z"
-last_fetched: "2026-11-23T21:25:07.388Z"
+  scraped_at: "2026-11-30T22:35:56.811Z"
+last_fetched: "2026-11-30T22:36:02.470Z"
 ---

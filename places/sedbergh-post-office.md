@@ -74,6 +74,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=SPAR%20Sedbergh&query_place_id=ChIJDYuJUPZhfEgRkRKIEWLs4VE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:27:01.191Z"
-last_fetched: "2026-11-23T21:27:06.646Z"
+  scraped_at: "2026-11-30T22:38:07.704Z"
+last_fetched: "2026-11-30T22:38:14.155Z"
 ---

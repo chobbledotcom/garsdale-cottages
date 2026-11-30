@@ -76,6 +76,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Meat%20Hook%20Sedbergh&query_place_id=ChIJQ3fE2PlhfEgR9VCEN6IP6TE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:30:27.619Z"
-last_fetched: "2026-11-23T21:30:33.126Z"
+  scraped_at: "2026-11-30T22:41:51.250Z"
+last_fetched: "2026-11-30T22:41:56.801Z"
 ---

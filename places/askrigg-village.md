@@ -22,8 +22,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Askrigg&query_place_id=ChIJNc9PFBcTfEgR5ezrObsuQhc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:14:59.663Z"
-last_fetched: "2026-11-23T21:15:05.566Z"
+  scraped_at: "2026-11-30T22:25:20.696Z"
+last_fetched: "2026-11-30T22:25:27.199Z"
 blocks:
   - type: markdown
     content: "# Askrigg"

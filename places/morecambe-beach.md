@@ -71,6 +71,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Morecambe%20Beach&query_place_id=ChIJ379sq0mffEgRh7j3g7dbap0
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:24:35.995Z"
-last_fetched: "2026-11-23T21:24:41.497Z"
+  scraped_at: "2026-11-30T22:35:30.560Z"
+last_fetched: "2026-11-30T22:35:36.076Z"
 ---

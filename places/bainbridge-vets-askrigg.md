@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Bainbridge%20Vets&query_place_id=ChIJ9T9mwEkTfEgRlUNM56FEKwo
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:15:25.910Z"
-last_fetched: "2026-11-23T21:15:31.458Z"
+  scraped_at: "2026-11-30T22:25:49.208Z"
+last_fetched: "2026-11-30T22:25:54.977Z"
 blocks:
   - type: markdown
     content: "# Bainbridge Vets, Askrigg"

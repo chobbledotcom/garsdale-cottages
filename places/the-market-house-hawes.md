@@ -48,8 +48,8 @@ google:
   categories:
       - Community center
   address: Market Place Hawes, Market Pl, Hawes DL8 3QN, United Kingdom
-  phone: +44 1969 667040
-  phone_unformatted: +441969667040
+  phone: +44 1969 629248
+  phone_unformatted: +441969629248
   website: http://www.hawesmarkethall.co.uk/
   location:
       lat: 54.3039603
@@ -61,6 +61,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Market%20House%20Hawes&query_place_id=ChIJnQkus4FtfEgRD32E0azfQoE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:30:17.463Z"
-last_fetched: "2026-11-23T21:30:23.132Z"
+  scraped_at: "2026-11-30T22:41:33.984Z"
+last_fetched: "2026-11-30T22:41:39.565Z"
 ---

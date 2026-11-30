@@ -81,6 +81,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Smatt's%20Duo&query_place_id=ChIJp6ua5_RhfEgRw1I8-384410
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:28:10.440Z"
-last_fetched: "2026-11-23T21:28:15.949Z"
+  scraped_at: "2026-11-30T22:39:16.797Z"
+last_fetched: "2026-11-30T22:39:22.516Z"
 ---

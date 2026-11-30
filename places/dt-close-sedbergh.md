@@ -74,6 +74,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Close%20D%20T&query_place_id=ChIJUTCJdvhhfEgRhO9IfPYUjlc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:20:23.595Z"
-last_fetched: "2026-11-23T21:20:29.217Z"
+  scraped_at: "2026-11-30T22:30:55.774Z"
+last_fetched: "2026-11-30T22:31:01.358Z"
 ---

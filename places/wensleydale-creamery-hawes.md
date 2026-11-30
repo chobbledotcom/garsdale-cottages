@@ -30,7 +30,7 @@ google:
       lng: -2.2009213
   plus_code: "8Q2X+QJ Hawes, United Kingdom"
   rating: 4.6
-  reviews_count: 2243
+  reviews_count: 2246
   opening_hours:
       - day: Monday
         hours: "9 AM to 4 PM"
@@ -50,8 +50,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Wensleydale%20Creamery&query_place_id=ChIJ7c49qT9sfEgRKbtbplFwV18
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:31:28.135Z"
-last_fetched: "2026-11-23T21:31:35.519Z"
+  scraped_at: "2026-11-30T22:42:56.253Z"
+last_fetched: "2026-11-30T22:43:03.169Z"
 blocks:
   - type: markdown
     content: "# Wensleydale Creamery, Hawes"

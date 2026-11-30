@@ -64,6 +64,7 @@ google:
   plus_code: "8FFC+9R Sedbergh, United Kingdom"
   rating: 4.3
   reviews_count: 459
+  price: $102
   opening_hours:
       - day: Monday
         hours: "12 to 10 PM"
@@ -83,6 +84,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Red%20Lion&query_place_id=ChIJkagK4fRhfEgRgQ0qEFa1LWU
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:25:44.634Z"
-last_fetched: "2026-11-23T21:25:50.112Z"
+  scraped_at: "2026-11-30T22:36:46.415Z"
+last_fetched: "2026-11-30T22:36:52.146Z"
 ---

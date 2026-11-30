@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=SPAR%20Sedbergh&query_place_id=ChIJDYuJUPZhfEgRkRKIEWLs4VE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:28:41.281Z"
-last_fetched: "2026-11-23T21:28:46.741Z"
+  scraped_at: "2026-11-30T22:39:57.303Z"
+last_fetched: "2026-11-30T22:40:02.883Z"
 blocks:
   - type: markdown
     content: "# Spar, Sedbergh"

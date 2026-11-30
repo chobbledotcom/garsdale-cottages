@@ -31,8 +31,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Moorcock%20Inn&query_place_id=ChIJmWSyVjVkfEgRaqK9eGtY7Lo
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:24:26.239Z"
-last_fetched: "2026-11-23T21:24:31.749Z"
+  scraped_at: "2026-11-30T22:35:19.342Z"
+last_fetched: "2026-11-30T22:35:25.168Z"
 blocks:
   - type: markdown
     content: "# The Moorcock Inn"

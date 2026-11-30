@@ -61,6 +61,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Cumbrian%20Heavy%20Horses&query_place_id=ChIJ6xW5pqGxfEgR53W6fOWWtr0
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:18:06.313Z"
-last_fetched: "2026-11-23T21:18:11.872Z"
+  scraped_at: "2026-11-30T22:28:51.295Z"
+last_fetched: "2026-11-30T22:28:56.822Z"
 ---

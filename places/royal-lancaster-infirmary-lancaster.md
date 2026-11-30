@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Royal%20Lancaster%20Infirmary&query_place_id=ChIJe1vXBH1ie0gRkf8dC6MK6lM
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:26:06.046Z"
-last_fetched: "2026-11-23T21:26:11.562Z"
+  scraped_at: "2026-11-30T22:37:09.665Z"
+last_fetched: "2026-11-30T22:37:15.248Z"
 ---

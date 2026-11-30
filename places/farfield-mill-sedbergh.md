@@ -42,8 +42,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Farfield%20Mill&query_place_id=ChIJzzUxIYBhfEgRQFxUBq0tK8E
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:20:33.825Z"
-last_fetched: "2026-11-23T21:20:39.363Z"
+  scraped_at: "2026-11-30T22:31:06.176Z"
+last_fetched: "2026-11-30T22:31:11.718Z"
 blocks:
   - type: markdown
     content: "# Farfield Mill, Sedbergh"

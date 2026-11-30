@@ -27,8 +27,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Go%20Ape%20Grizedale&query_place_id=ChIJY8wqk0C-fEgR12e5pFxe8Z8
   permanently_closed: false
   temporarily_closed: true
-  scraped_at: "2026-11-23T21:21:12.132Z"
-last_fetched: "2026-11-23T21:21:17.642Z"
+  scraped_at: "2026-11-30T22:31:43.311Z"
+last_fetched: "2026-11-30T22:31:48.911Z"
 blocks:
   - type: markdown
     content: "# Go Ape, Grizedale Forest"

@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Collinge%20Opticians&query_place_id=ChIJ669yvEyGfEgRARtgkHOWGrU
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:17:22.544Z"
-last_fetched: "2026-11-23T21:17:28.193Z"
+  scraped_at: "2026-11-30T22:27:59.475Z"
+last_fetched: "2026-11-30T22:28:05.186Z"
 ---

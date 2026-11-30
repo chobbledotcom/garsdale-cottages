@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=White%20Scar%20Cave&query_place_id=ChIJS_af7lN6fEgRPJt1XABMznA
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:32:33.647Z"
-last_fetched: "2026-11-23T21:32:39.373Z"
+  scraped_at: "2026-11-30T22:43:39.184Z"
+last_fetched: "2026-11-30T22:43:44.750Z"
 blocks:
   - type: markdown
     content: "# White Scar Cave"

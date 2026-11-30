@@ -101,6 +101,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Calf&query_place_id=ChIJS1z_TlJgfEgRYJWt9J_5DB0
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-23T21:22:20.678Z"
-last_fetched: "2026-11-23T21:22:26.276Z"
+  scraped_at: "2026-11-30T22:32:50.885Z"
+last_fetched: "2026-11-30T22:32:56.531Z"
 ---
