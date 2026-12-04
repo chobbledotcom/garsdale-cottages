@@ -71,6 +71,7 @@ blocks:
           - [Dent Station](/places/dent-station/)
           - [Mount Zion Chapel, Garsdale Head](/places/mount-zion-chapel-garsdale-head/)
           - [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/)
+          - [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) - stations to visit and walks between them
           - [Wellness Retreats](/wellness-retreats/)
           - [About Garsdale](/locations/garsdale/)
   - type: markdown

@@ -48,6 +48,7 @@ blocks:
           - [The Sportsman's Inn at Cowgill](/places/sportsmans-inn-cowgill/)
           - [Dent village](/places/dent-village/)
           - [Garsdale Station](/places/garsdale-station/)
+          - [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/)
           - [Stone Close Tea Room, Dent](/places/stone-close-tea-room-dent/)
           - [Things To Do](/things-to-do/)
 is_business: false

@@ -43,6 +43,7 @@ blocks:
           - [White Scar Cave](/places/white-scar-cave/) - the longest show cave in Britain, near Ingleton
           - [Caves and geological features around Garsdale](/caves-and-geological-features/) - our wider round-up
           - [Walks from Garsdale](/walks/) - our curated walking routes
+          - [Yorkshire Three Peaks](/yorkshire-three-peaks/) - Ingleborough with Pen-y-ghent and Whernside
           - [Things to do in Garsdale and the Dales](/things-to-do/) - our wider round-up
           
           ## References
