@@ -36,7 +36,7 @@ blocks:
         description: "[Garsdale Station](/places/garsdale-station/) is a few minutes up the dale, and the journey over the viaducts to Dent, Ribblehead or Carlisle is a day out in itself."
       - icon: hugeicons:umbrella
         name: Wet Weather Plans
-        description: "[White Scar Cave](/places/white-scar-cave/), the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/), [Farfield Mill](/places/farfield-mill-sedbergh/) and the cinema at the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) all work on a rainy day."
+        description: "[White Scar Cave](/places/white-scar-cave/), the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/), [Farfield Mill](/places/farfield-mill-sedbergh/) and the cinema at the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) all work on a rainy day, and there are more on our [rainy day things to do](/rainy-day-things-to-do-in-the-yorkshire-dales/) page."
       - icon: hugeicons:home-01
         name: Room to Spread Out
         description: A separate dining room at both six-berth cottages, a utility room for wet coats and boots, and an enclosed side garden at Roger Pot.

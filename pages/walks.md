@@ -51,6 +51,10 @@ blocks:
           The [Howgill Fells](/places/howgill-fells/) above Sedbergh offer longer hill days close to Garsdale, including Winder and The Calf. Our [Cumbria guide](/places/cumbria/) has suggestions for combining a walk with a town or village visit.
 
           For walks further west, our [Lake District guide](/places/lake-district/) explains the journey and some places to start. Garsdale is in the Yorkshire Dales National Park, not the Lake District, so allow for the drive both ways and parking before choosing the length of your walk. Check a current route description, daylight and the relevant mountain forecast; rounded grassy hills still need navigation skills when cloud comes down.
+
+          ## Three Peaks, Train Walks and Dog Walks
+
+          The [Yorkshire Three Peaks](/yorkshire-three-peaks/) of Pen-y-ghent, Whernside and Ingleborough are around forty minutes away by car, and Whernside from Ribblehead is the closest of the three to Garsdale. Because Garsdale Station is on the Settle-Carlisle line, you can also walk between stations and catch the train back, and our [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) page has the walks we would start with. If you are bringing a dog, our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) page goes through which of these walks suit a dog and where the lead needs to stay on.
   - type: bunny-video-background
     video_url: https://player.mediadelivery.net/embed/639870/c350ed74-85e5-41ea-a5c7-8757a1c5a266?autoplay=true&loop=true&muted=true&preload=true&responsive=true
     thumbnail_url: /images/places-of-interest/sheep-with-sheepdog.jpeg

@@ -41,7 +41,7 @@ blocks:
         description: Favourite pubs, tea rooms and restaurants in the dales and beyond, from the [Cross Keys temperance inn](/places/cross-keys-temperance-inn-cautley/) to [Zeffirellis](/places/zeffirellis-ambleside/) in Ambleside.
         name: Food and Drink
       - icon: hugeicons:umbrella
-        description: "[Farfield Mill](/places/farfield-mill-sedbergh/), the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/), [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) and the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) in Kendal."
+        description: "[Farfield Mill](/places/farfield-mill-sedbergh/), the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/), [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) and the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) in Kendal. See [rainy day things to do](/rainy-day-things-to-do-in-the-yorkshire-dales/)."
         name: Rainy Day Retreats
       - icon: hugeicons:kid
         description: "The [Forbidden Corner](/places/the-forbidden-corner-middleham/), [White Scar Cave](/places/white-scar-cave/), cheesemaking demonstrations and the [Ingleton Waterfalls Trail](/places/ingleton-waterfalls-trail/)."
@@ -52,7 +52,7 @@ blocks:
       - icon: hugeicons:mountain
         description: "The [Howgill Fells](/places/howgill-fells/) above Sedbergh, from a short climb up Winder to the full ridge walk to The Calf."
         name: Fell Walking
-      - icon: hugeicons:path
+      - icon: hugeicons:bone-01
         description: "All three of our cottages are dog friendly, and so are most of the walks, several pubs and the garden at the Wensleydale Creamery."
         name: Dog Friendly Days Out
     intro_content: "## At a Glance"
@@ -148,7 +148,7 @@ blocks:
 
           [Ribblehead Viaduct](/places/ribblehead-viaduct/) is probably the best known sight in this part of the Yorkshire Dales, with 24 stone arches carrying the Settle-Carlisle line 104 feet above Batty Moss, between Whernside and Ingleborough. It was built between 1870 and 1875 by navvies who lived with their families in shanty towns on the moor, and you can still make out the remains of the Batty Green camp near the track to the viaduct.
 
-          The nicest way to get there from our cottages is by train. [Garsdale Station](/places/garsdale-station/) is on the Settle-Carlisle line, and southbound trains stop at [Dent](/places/dent-station/), which is the highest main line station in England, and then cross Ribblehead Viaduct before pulling into Ribblehead station around a quarter of an hour later. From there it is a short walk to the foot of the arches, and the dog friendly Station Inn is across the road. By car it is around forty minutes via Hawes and the B6255, with free roadside parking near the viaduct. Closer to home, the [Dandrymire Viaduct](/places/dandrymire-viaduct/) crosses the head of Garsdale itself, and our [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) page tells the story of how the line was saved from closure in 1989.
+          The nicest way to get there from our cottages is by train. [Garsdale Station](/places/garsdale-station/) is on the Settle-Carlisle line, and southbound trains stop at [Dent](/places/dent-station/), which is the highest main line station in England, and then cross Ribblehead Viaduct before pulling into Ribblehead station around a quarter of an hour later. From there it is a short walk to the foot of the arches, and the dog friendly Station Inn is across the road. By car it is around forty minutes via Hawes and the B6255, with free roadside parking near the viaduct. Closer to home, the [Dandrymire Viaduct](/places/dandrymire-viaduct/) crosses the head of Garsdale itself, and our [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) page tells the story of how the line was saved from closure in 1989. Ribblehead is only one of the stops worth getting off at, and our [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) page covers the rest, from Settle to Appleby and Carlisle, with walks between stations. Whernside, the highest of the [Yorkshire Three Peaks](/yorkshire-three-peaks/), starts from the foot of the viaduct.
   - type: markdown
     content: |-
           ## Walking the Howgill Fells
@@ -163,7 +163,7 @@ blocks:
     content: |-
           ## Things To Do With Your Dog
 
-          All three of our holiday cottages in Garsdale are dog friendly, so a lot of what is on this page is planned around a dog. Most of the walking round here is dog friendly, from the riverside paths along the Clough to the Howgill Fells, as long as dogs are on a lead near sheep and lambs, which is most of the time. Ribblehead Viaduct is a good dog friendly day out, and dogs travel free on the train from Garsdale Station. In Sedbergh, the [Red Lion](/places/red-lion-sedbergh/) and the [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) take dogs, as does the [Board Inn](/places/board-inn-hawes/) in Hawes and the Station Inn at Ribblehead. The places that do not take dogs inside are mostly the indoor attractions, such as the Wensleydale Creamery visitor centre and the show caves. Our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) page has the full list of dog friendly pubs, vets and walks.
+          All three of our holiday cottages in Garsdale are dog friendly, so a lot of what is on this page is planned around a dog. Most of the walking round here is dog friendly, from the riverside paths along the Clough to the Howgill Fells, as long as dogs are on a lead near sheep and lambs, which is most of the time. Ribblehead Viaduct is a good dog friendly day out, and dogs travel free on the train from Garsdale Station. In Sedbergh, the [Red Lion](/places/red-lion-sedbergh/) and the [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) take dogs, as does the [Board Inn](/places/board-inn-hawes/) in Hawes and the Station Inn at Ribblehead. The places that do not take dogs inside are mostly the indoor attractions, such as the Wensleydale Creamery visitor centre and the show caves. Our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) page has the full list of dog friendly pubs and vets, and our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) page has the walks we suggest most, from riverside paths to the Howgills.
   - type: markdown
     content: |-
           ## Exploring the Dale
@@ -192,6 +192,8 @@ blocks:
           Hawes has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/)) and the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) ([wensleydale.co.uk](https://www.wensleydale.co.uk/)) which has a cafe and cheese shop, where you can taste all of the cheeses and the cheesemaking experience.
 
           Kendal has the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) ([breweryarts.co.uk](https://www.breweryarts.co.uk/)), which has a cinema, holds music and comedy nights and also has children's daytime events.
+
+          Our [rainy day things to do](/rainy-day-things-to-do-in-the-yorkshire-dales/) page has the full list of wet weather days out near Sedbergh and Hawes, including the show caves near Ingleton, a train ride to Carlisle and which places let the dog in.
   - type: markdown
     content: |-
           ## With Children

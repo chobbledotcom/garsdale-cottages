@@ -36,7 +36,10 @@ blocks:
     figure_caption: Winter walking with the dog
     reverse: false
   - type: features
-    intro_content: "### Where to Walk the Dog"
+    intro_content: |-
+          ### Where to Walk the Dog
+
+          These are the short version. Our [dog friendly walks near Sedbergh and Garsdale](/dog-friendly-walks-in-the-yorkshire-dales/) page has each walk in more detail, with lead rules, waterfall walks and walks from the train.
     items:
           - icon: hugeicons:path
             name: Garsdale Valley Walks
@@ -70,7 +73,7 @@ blocks:
 
           **The [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/)** near Hawes is about 2.5 miles there and back from the Little White Bus drop-off. Dogs are fine on a lead on the walk in, but keep them close and quiet at the viewing area or the red squirrels will not come down to the feeders. Back at the cottages, reds sometimes visit the gardens, which is one more reason to keep the dog in when they are about.
 
-          For more ideas, our [things to do in Garsdale and the Yorkshire Dales](/things-to-do/) page covers the wider area, including which attractions take dogs.
+          For more ideas, our [things to do in Garsdale and the Yorkshire Dales](/things-to-do/) page covers the wider area, including which attractions take dogs, and our [rainy day things to do](/rainy-day-things-to-do-in-the-yorkshire-dales/) page says which indoor places let dogs in.
   - type: split-icon-links
     content: |-
           ## Dog-Friendly Pubs, Cafes & Local Services

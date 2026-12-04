@@ -40,7 +40,7 @@ blocks:
     content: |-
           ## The Statue
           The bronze sculpture by Joel Walker was unveiled on 11 April 2009, marking the twentieth anniversary of the line being saved. Funded by public donations, Ruswarp sits on the southbound platform at [Garsdale station](/places/garsdale-station/), looking northwards towards the hills and across to a bench on the opposite platform dedicated to Graham Nuttall's memory.
-          The Friends of the Settle-Carlisle Line is now the largest rail user group in the country, and the line itself carries more passengers than ever. You can visit the statue any time you are at Garsdale station. More information about the line and its history can be found at Friends of the Settle-Carlisle Line ([foscl.org.uk](https://www.foscl.org.uk/)).
+          The Friends of the Settle-Carlisle Line is now the largest rail user group in the country, and the line itself carries more passengers than ever. You can visit the statue any time you are at Garsdale station, and our [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) page has ideas for where to go on the train from there. More information about the line and its history can be found at Friends of the Settle-Carlisle Line ([foscl.org.uk](https://www.foscl.org.uk/)).
   - type: cta
     button:
           text: View Our Cottages
