@@ -87,4 +87,5 @@ blocks:
           - [Eating and Drinking in Garsdale](/eating-and-drinking-in-garsdale/) - our wider round-up
           - [Dog Friendly Holiday Cottages in Garsdale](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) - including the dog friendly pubs in Hawes
           - [Things To Do](/things-to-do/) - the full round-up
+          - [Rainy Day Things To Do](/rainy-day-things-to-do-in-the-yorkshire-dales/) - wet weather days out in Hawes and beyond
 ---
