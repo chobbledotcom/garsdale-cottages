@@ -23,6 +23,9 @@ name: Footer Content
     <ul role="list">
       <li><a href="/places/">Places &amp; local area map</a></li>
       <li><a href="/places/howgill-fells/">Walks in the Howgill Fells</a></li>
+      <li><a href="/dog-friendly-walks-in-the-yorkshire-dales/">Dog friendly walks</a></li>
+      <li><a href="/settle-carlisle-railway-days-out/">Settle-Carlisle days out</a></li>
+      <li><a href="/yorkshire-three-peaks/">The Yorkshire Three Peaks</a></li>
       <li><a href="/places/lake-district/">The nearby Lake District</a></li>
       <li><a href="/places/cumbria/">Explore Cumbria</a></li>
       <li><a href="/20-minutes-from-the-m6/">20 minutes from the M6</a></li>
