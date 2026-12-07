@@ -57,7 +57,7 @@ google:
       lng: -2.1975851
   plus_code: "8R32+JX Hawes, United Kingdom"
   rating: 4.6
-  reviews_count: 537
+  reviews_count: 539
   price: £10–20
   opening_hours:
       - day: Monday
@@ -78,6 +78,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Caff%C3%A8%20Curva&query_place_id=ChIJeRpfEEBsfEgRXeEYmujk7Ps
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:27:26.089Z"
-last_fetched: "2026-11-30T22:27:31.766Z"
+  scraped_at: "2026-12-07T22:47:08.460Z"
+last_fetched: "2026-12-07T22:47:09.082Z"
 ---

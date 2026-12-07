@@ -24,13 +24,13 @@ google:
       lng: -1.9495446
   plus_code: "83C2+R5 Leyburn, United Kingdom"
   rating: 4.6
-  reviews_count: 2730
+  reviews_count: 2731
   image_url: /images/places/bolton-castle.jpg
   url: https://www.google.com/maps/search/?api=1&query=Bolton%20Castle&query_place_id=ChIJgYM229AQfEgRp8rLR8soNY8
   permanently_closed: false
   temporarily_closed: true
-  scraped_at: "2026-11-30T22:26:36.130Z"
-last_fetched: "2026-11-30T22:26:41.707Z"
+  scraped_at: "2026-12-07T22:46:38.508Z"
+last_fetched: "2026-12-07T22:46:39.115Z"
 blocks:
   - type: markdown
     content: "# Bolton Castle"

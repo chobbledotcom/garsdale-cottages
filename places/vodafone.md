@@ -79,6 +79,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=VodafoneThree&query_place_id=ChIJpxcAS-iNfEgRDGIJQkGkJ9s
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:42:34.042Z"
-last_fetched: "2026-11-30T22:42:39.602Z"
+  scraped_at: "2026-12-07T22:57:29.376Z"
+last_fetched: "2026-12-07T22:57:29.918Z"
 ---

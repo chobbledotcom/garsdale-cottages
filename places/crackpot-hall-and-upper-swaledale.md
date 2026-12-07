@@ -44,6 +44,9 @@ blocks:
 google_place_id: ChIJzymgX7tqfEgRK4B7RmAti3k
 google:
   name: Crackpot Hall - Beldi Hill Lead Mine
+  category_name: Ruin
+  categories:
+      - Ruin
   address: Muker, Richmond DL11 6LJ, United Kingdom
   phone: ""
   phone_unformatted: ""
@@ -72,6 +75,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Crackpot%20Hall%20-%20Beldi%20Hill%20Lead%20Mine&query_place_id=ChIJzymgX7tqfEgRK4B7RmAti3k
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:28:26.287Z"
-last_fetched: "2026-11-30T22:28:31.946Z"
+  scraped_at: "2026-12-07T22:47:44.165Z"
+last_fetched: "2026-12-07T22:47:44.846Z"
 ---

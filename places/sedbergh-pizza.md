@@ -72,6 +72,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sedbergh%20Pizza&query_place_id=ChIJ27TQ8A9hfEgReoqdaDA8GJ4
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:37:54.637Z"
-last_fetched: "2026-11-30T22:38:00.181Z"
+  scraped_at: "2026-12-07T22:54:38.275Z"
+last_fetched: "2026-12-07T22:54:38.905Z"
 ---

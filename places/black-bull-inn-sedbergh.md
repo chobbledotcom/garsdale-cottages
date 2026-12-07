@@ -23,14 +23,14 @@ google:
       lng: -2.527537
   plus_code: "8FFC+GX Sedbergh, United Kingdom"
   rating: 4.4
-  reviews_count: 595
-  price: $142
+  reviews_count: 597
+  price: $131
   image_url: /images/places/black-bull-inn-sedbergh.jpg
   url: https://www.google.com/maps/search/?api=1&query=The%20Black%20Bull%20Inn&query_place_id=ChIJp6ua5_RhfEgRhQCSFu_Krek
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:26:01.073Z"
-last_fetched: "2026-11-30T22:26:06.739Z"
+  scraped_at: "2026-12-07T22:46:12.072Z"
+last_fetched: "2026-12-07T22:46:12.859Z"
 blocks:
   - type: markdown
     content: "# The Black Bull Inn, Sedbergh"

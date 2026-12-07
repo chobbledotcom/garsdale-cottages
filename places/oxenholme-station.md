@@ -21,13 +21,13 @@ google:
       lng: -2.7214321
   plus_code: "874H+3C Kendal, United Kingdom"
   rating: 4.2
-  reviews_count: 180
+  reviews_count: 181
   image_url: /images/places/oxenholme-station.jpg
   url: https://www.google.com/maps/search/?api=1&query=Oxenholme&query_place_id=ChIJnbdwrWSOfEgRAASeAxGf-Q4
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:36:12.335Z"
-last_fetched: "2026-11-30T22:36:18.149Z"
+  scraped_at: "2026-12-07T22:53:26.678Z"
+last_fetched: "2026-12-07T22:53:27.260Z"
 blocks:
   - type: markdown
     content: "# Oxenholme Station"

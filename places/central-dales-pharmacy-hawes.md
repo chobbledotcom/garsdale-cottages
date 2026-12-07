@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Central%20Dales%20Pharmacy&query_place_id=ChIJyRaaD0BsfEgRx392hJ2n1JE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:27:48.004Z"
-last_fetched: "2026-11-30T22:27:53.699Z"
+  scraped_at: "2026-12-07T22:47:25.511Z"
+last_fetched: "2026-12-07T22:47:26.122Z"
 ---

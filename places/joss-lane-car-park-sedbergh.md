@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Joss%20Lane%20Car%20Park&query_place_id=ChIJT9M5qtNhfEgRZIcoQOfFcYg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:33:59.719Z"
-last_fetched: "2026-11-30T22:34:05.473Z"
+  scraped_at: "2026-12-07T22:51:41.072Z"
+last_fetched: "2026-12-07T22:51:41.713Z"
 ---

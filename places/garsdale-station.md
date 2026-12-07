@@ -29,8 +29,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Garsdale&query_place_id=ChIJ2-jUp1NvfEgRPRvnE3qU-1g
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:31:28.091Z"
-last_fetched: "2026-11-30T22:31:33.693Z"
+  scraped_at: "2026-12-07T22:49:55.004Z"
+last_fetched: "2026-12-07T22:49:55.621Z"
 blocks:
   - type: markdown
     content: "# Garsdale Station"

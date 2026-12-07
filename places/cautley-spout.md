@@ -41,8 +41,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Cautley%20Spout&query_place_id=ChIJpxAFCPtgfEgRAPgqcs3b6ws
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:27:37.610Z"
-last_fetched: "2026-11-30T22:27:43.153Z"
+  scraped_at: "2026-12-07T22:47:14.595Z"
+last_fetched: "2026-12-07T22:47:15.202Z"
 blocks:
   - type: markdown
     content: "# Cautley Spout"

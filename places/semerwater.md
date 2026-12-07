@@ -19,13 +19,13 @@ google:
       lat: 54.2802351
       lng: -2.1243701
   rating: 4.6
-  reviews_count: 116
+  reviews_count: 117
   image_url: /images/places/semerwater.jpg
   url: https://www.google.com/maps/search/?api=1&query=Semerwater&query_place_id=ChIJSbM1AyltfEgRZFHfBjorT8U
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:38:41.750Z"
-last_fetched: "2026-11-30T22:38:47.323Z"
+  scraped_at: "2026-12-07T22:55:13.669Z"
+last_fetched: "2026-12-07T22:55:14.320Z"
 blocks:
   - type: markdown
     content: "# Semerwater"

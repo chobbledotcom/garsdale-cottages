@@ -23,7 +23,7 @@ google:
       lng: -2.4417634
   plus_code: "5H85+67 Carnforth, United Kingdom"
   rating: 4.7
-  reviews_count: 3379
+  reviews_count: 3382
   opening_hours:
       - day: Monday
         hours: Closed
@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=White%20Scar%20Cave&query_place_id=ChIJS_af7lN6fEgRPJt1XABMznA
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:43:39.184Z"
-last_fetched: "2026-11-30T22:43:44.750Z"
+  scraped_at: "2026-12-07T22:58:23.905Z"
+last_fetched: "2026-12-07T22:58:24.476Z"
 blocks:
   - type: markdown
     content: "# White Scar Cave"

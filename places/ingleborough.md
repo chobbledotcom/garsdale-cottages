@@ -68,11 +68,11 @@ google:
       lng: -2.3978198
   plus_code: "5J82+HV Carnforth, United Kingdom"
   rating: 4.8
-  reviews_count: 355
+  reviews_count: 357
   image_url: /images/places/ingleborough.jpg
   url: https://www.google.com/maps/search/?api=1&query=Ingleborough&query_place_id=ChIJ6w1_PMF7fEgRMB3QmySfU1k
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:33:24.675Z"
-last_fetched: "2026-11-30T22:33:30.290Z"
+  scraped_at: "2026-12-07T22:51:20.124Z"
+last_fetched: "2026-12-07T22:51:20.722Z"
 ---

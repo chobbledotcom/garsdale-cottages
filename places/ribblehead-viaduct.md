@@ -21,13 +21,13 @@ google:
       lng: -2.3704005
   plus_code: "6J6H+5R Carnforth, United Kingdom"
   rating: 4.9
-  reviews_count: 189
+  reviews_count: 194
   image_url: /images/places/ribblehead-viaduct.jpg
   url: https://www.google.com/maps/search/?api=1&query=Ribblehead%20Viaduct&query_place_id=ChIJiStM0w17fEgR3BljuAMg5Rc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:36:59.298Z"
-last_fetched: "2026-11-30T22:37:05.067Z"
+  scraped_at: "2026-12-07T22:53:59.216Z"
+last_fetched: "2026-12-07T22:53:59.812Z"
 blocks:
   - type: markdown
     content: "# Ribblehead Viaduct"

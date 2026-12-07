@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:31:16.477Z"
-last_fetched: "2026-11-30T22:31:22.123Z"
+  scraped_at: "2026-12-07T22:49:49.340Z"
+last_fetched: "2026-12-07T22:49:50.003Z"
 blocks:
   - type: markdown
     content: "# Farm Gate Vets, Hawes"

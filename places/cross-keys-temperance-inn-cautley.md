@@ -29,8 +29,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Cross%20Keys%20Temperance%20Inn&query_place_id=ChIJ3aldqthgfEgRzwk7v7f8Za4
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-11-30T22:28:39.334Z"
-last_fetched: "2026-11-30T22:28:44.860Z"
+  scraped_at: "2026-12-07T22:47:51.745Z"
+last_fetched: "2026-12-07T22:47:52.190Z"
 blocks:
   - type: markdown
     content: "# The Cross Keys Temperance Inn, Cautley"
