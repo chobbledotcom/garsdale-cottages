@@ -54,7 +54,7 @@ google:
       lng: -2.5348778
   plus_code: "8FF8+52 Sedbergh, United Kingdom"
   rating: 4.3
-  reviews_count: 57
+  reviews_count: 59
   opening_hours:
       - day: Monday
         hours: "7 AM to 10 PM"
@@ -74,6 +74,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=SPAR%20Sedbergh&query_place_id=ChIJDYuJUPZhfEgRkRKIEWLs4VE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:54:55.950Z"
-last_fetched: "2026-12-07T22:54:56.660Z"
+  scraped_at: "2026-12-15T06:40:37.184Z"
+last_fetched: "2026-12-15T06:40:37.643Z"
 ---

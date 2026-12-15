@@ -66,7 +66,7 @@ google:
   reviews_count: 489
   opening_hours:
       - day: Monday
-        hours: "6:30 AM to 9:30 PM"
+        hours: "6:30 to 10 AM"
       - day: Tuesday
         hours: "6:30 AM to 9:30 PM"
       - day: Wednesday
@@ -83,6 +83,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Kendal%20Leisure%20Centre&query_place_id=ChIJi3zFjXWOfEgRnbMEhbbKmOg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:52:06.637Z"
-last_fetched: "2026-12-07T22:52:07.217Z"
+  scraped_at: "2026-12-15T06:36:54.330Z"
+last_fetched: "2026-12-15T06:36:54.808Z"
 ---

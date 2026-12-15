@@ -21,13 +21,13 @@ google:
       lng: -2.5973007
   plus_code: "6C33+R3 Carnforth, United Kingdom"
   rating: 4.8
-  reviews_count: 41
+  reviews_count: 42
   image_url: /images/places/ruskins-view-kirkby-lonsdale.jpg
   url: https://www.google.com/maps/search/?api=1&query=Ruskin's%20View&query_place_id=ChIJY106eQCHfEgR7ufslQiRl8E
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:54:17.047Z"
-last_fetched: "2026-12-07T22:54:17.797Z"
+  scraped_at: "2026-12-15T06:39:40.339Z"
+last_fetched: "2026-12-15T06:39:40.932Z"
 blocks:
   - type: markdown
     content: "# Ruskin's View, Kirkby Lonsdale"

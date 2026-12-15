@@ -22,8 +22,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Dent&query_place_id=ChIJQ3ZPdIJjfEgR5p9d2wzy8EM
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:48:52.138Z"
-last_fetched: "2026-12-07T22:48:54.101Z"
+  scraped_at: "2026-12-15T06:33:45.682Z"
+last_fetched: "2026-12-15T06:33:47.454Z"
 blocks:
   - type: markdown
     content: "# Dent Village"

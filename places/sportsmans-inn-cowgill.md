@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Sportsman's%20Inn&query_place_id=ChIJyRnsqAdlfEgRFOMVTBreIlc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:56:16.036Z"
-last_fetched: "2026-12-07T22:56:16.636Z"
+  scraped_at: "2026-12-15T06:42:21.514Z"
+last_fetched: "2026-12-15T06:42:21.997Z"
 blocks:
   - type: markdown
     content: "# The Sportsman's Inn, Cowgill"

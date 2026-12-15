@@ -75,6 +75,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sleepy%20Elephant%20Books%20and%20Country%20Walking&query_place_id=ChIJ22Uk3fRhfEgRpSF4JpF5egE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:55:22.029Z"
-last_fetched: "2026-12-07T22:55:22.650Z"
+  scraped_at: "2026-12-15T06:41:08.223Z"
+last_fetched: "2026-12-15T06:41:08.772Z"
 ---

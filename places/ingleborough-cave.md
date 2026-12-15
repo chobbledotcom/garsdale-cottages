@@ -27,10 +27,10 @@ google:
       lng: -2.3774873
   plus_code: "4JPF+32 Lancaster, United Kingdom"
   rating: 4.7
-  reviews_count: 1101
+  reviews_count: 1102
   opening_hours:
       - day: Monday
-        hours: Closed
+        hours: "10 AM to 3 PM"
       - day: Tuesday
         hours: Closed
       - day: Wednesday
@@ -47,8 +47,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Ingleborough%20Cave&query_place_id=ChIJ50IjHER-fEgRaY-wIxVL_P8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:51:06.718Z"
-last_fetched: "2026-12-07T22:51:07.602Z"
+  scraped_at: "2026-12-15T06:35:53.614Z"
+last_fetched: "2026-12-15T06:35:54.323Z"
 blocks:
   - type: markdown
     content: "# Ingleborough Cave"

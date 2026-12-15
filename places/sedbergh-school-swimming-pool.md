@@ -56,6 +56,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sedbergh%20School%20Swimming%20Pool&query_place_id=ChIJrVHuZPVhfEgRmOnhCaJmg0w
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:55:01.368Z"
-last_fetched: "2026-12-07T22:55:02.096Z"
+  scraped_at: "2026-12-15T06:40:42.050Z"
+last_fetched: "2026-12-15T06:40:42.735Z"
 ---

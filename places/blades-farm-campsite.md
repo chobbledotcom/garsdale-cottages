@@ -24,8 +24,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Blades%20Farm&query_place_id=ChIJl5Xp4TdkfEgRSjjsrzz4mLM
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:46:17.724Z"
-last_fetched: "2026-12-07T22:46:18.179Z"
+  scraped_at: "2026-12-15T06:31:13.688Z"
+last_fetched: "2026-12-15T06:31:14.154Z"
 blocks:
   - type: markdown
     content: "# Blades Farm Campsite"

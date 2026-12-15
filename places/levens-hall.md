@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Levens%20Hall&query_place_id=ChIJATGBQCWQfEgRzZPryWHgNWk
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:52:36.684Z"
-last_fetched: "2026-12-07T22:52:37.473Z"
+  scraped_at: "2026-12-15T06:37:01.487Z"
+last_fetched: "2026-12-15T06:37:02.153Z"
 blocks:
   - type: markdown
     content: "# Levens Hall"

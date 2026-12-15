@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Snaizeholme%20Red%20Squirrel%20Trail&query_place_id=ChIJ1TJZ_RNvfEgRNB0tScogfGI
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:55:47.651Z"
-last_fetched: "2026-12-07T22:55:48.246Z"
+  scraped_at: "2026-12-15T06:41:30.514Z"
+last_fetched: "2026-12-15T06:41:31.201Z"
 blocks:
   - type: markdown
     content: "# Snaizeholme [Red Squirrel](/red-squirrels-in-garsdale/) Trail"

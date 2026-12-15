@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Allied%20Pharmacy%20-%20Sedbergh&query_place_id=ChIJdXItGZBhfEgRIAPTyrd9w1U
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:51:34.735Z"
-last_fetched: "2026-12-07T22:51:35.389Z"
+  scraped_at: "2026-12-15T06:36:29.452Z"
+last_fetched: "2026-12-15T06:36:30.114Z"
 ---

@@ -66,6 +66,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Board%20Inn&query_place_id=ChIJyRaaD0BsfEgR7qx5uGoZ3P0
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:46:23.530Z"
-last_fetched: "2026-12-07T22:46:24.216Z"
+  scraped_at: "2026-12-15T06:31:46.070Z"
+last_fetched: "2026-12-15T06:31:46.689Z"
 ---

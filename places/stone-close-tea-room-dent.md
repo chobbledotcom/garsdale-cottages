@@ -27,8 +27,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Stone%20Close%20Tea%20Room%20and%20B%26B&query_place_id=ChIJkaje-HdjfEgRWgN0H3AtXU8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:56:34.108Z"
-last_fetched: "2026-12-07T22:56:34.597Z"
+  scraped_at: "2026-12-15T06:42:32.822Z"
+last_fetched: "2026-12-15T06:42:33.343Z"
 blocks:
   - type: markdown
     content: "# Stone Close Tea Room, Dent"

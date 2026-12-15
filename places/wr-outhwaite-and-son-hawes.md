@@ -23,8 +23,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Outhwaites%20Ltd%20(Ropemakers%20not%20open%20to%20the%20public)&query_place_id=ChIJQUN2QeJtfEgRg1djcRWi3IU
   permanently_closed: true
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:58:29.271Z"
-last_fetched: "2026-12-07T22:58:30.286Z"
+  scraped_at: "2026-12-15T06:44:37.608Z"
+last_fetched: "2026-12-15T06:44:39.124Z"
 blocks:
   - type: markdown
     content: "# W.R. Outhwaite & Son, Hawes"

@@ -55,7 +55,7 @@ google:
       lng: -2.732387
   plus_code: "8749+J2 Kendal, United Kingdom"
   rating: 4.6
-  reviews_count: 254
+  reviews_count: 255
   opening_hours:
       - day: Monday
         hours: "8 AM to 10 PM"
@@ -75,6 +75,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Westmorland%20General%20Hospital&query_place_id=ChIJQwNByHGOfEgRxfep6i7zJg4
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:57:55.951Z"
-last_fetched: "2026-12-07T22:57:56.556Z"
+  scraped_at: "2026-12-15T06:44:01.740Z"
+last_fetched: "2026-12-15T06:44:02.299Z"
 ---

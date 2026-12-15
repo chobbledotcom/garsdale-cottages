@@ -53,6 +53,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Grassington&query_place_id=ChIJmadXSgEKfEgR89yOx6ROeZc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:50:07.212Z"
-last_fetched: "2026-12-07T22:50:08.132Z"
+  scraped_at: "2026-12-15T06:34:59.684Z"
+last_fetched: "2026-12-15T06:35:04.740Z"
 ---

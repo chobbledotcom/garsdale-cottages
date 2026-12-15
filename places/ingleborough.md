@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Ingleborough&query_place_id=ChIJ6w1_PMF7fEgRMB3QmySfU1k
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:51:20.124Z"
-last_fetched: "2026-12-07T22:51:20.722Z"
+  scraped_at: "2026-12-15T06:36:00.190Z"
+last_fetched: "2026-12-15T06:36:00.720Z"
 ---

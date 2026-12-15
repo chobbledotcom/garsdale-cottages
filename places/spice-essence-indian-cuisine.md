@@ -47,7 +47,7 @@ google:
   address: Main St, Kirkby Lonsdale, Carnforth LA6 2AJ, United Kingdom
   phone: +44 15242 72725
   phone_unformatted: +441524272725
-  website: https://www.facebook.com/share/1Bs8HKbTzg/?mibextid=wwXIfr
+  website: http://spiceessence.co.uk/
   location:
       lat: 54.2025145
       lng: -2.5973246
@@ -74,6 +74,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Spice%20Essence%20Indian%20Bangla%20Restaurant&query_place_id=ChIJz_ZdxkyGfEgRekDfz4ggko8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:56:10.509Z"
-last_fetched: "2026-12-07T22:56:11.236Z"
+  scraped_at: "2026-12-15T06:41:57.722Z"
+last_fetched: "2026-12-15T06:41:58.278Z"
 ---

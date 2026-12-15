@@ -61,12 +61,12 @@ google:
       lng: -2.1603148
   plus_code: FR4Q+6V West Stonesdale, Richmond, UK
   rating: 4.4
-  reviews_count: 5734
-  price: £120
+  reviews_count: 5717
+  price: $118
   image_url: /images/places/keld-to-tan-hill-inn.jpg
   url: https://www.google.com/maps/search/?api=1&query=Tan%20Hill%20Inn&query_place_id=ChIJSQ1KdpBqfEgR9qITmBq8Mjk
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:51:54.211Z"
-last_fetched: "2026-12-07T22:51:54.885Z"
+  scraped_at: "2026-12-15T06:36:43.705Z"
+last_fetched: "2026-12-15T06:36:44.199Z"
 ---

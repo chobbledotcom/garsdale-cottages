@@ -53,7 +53,7 @@ google:
       lng: -2.8000969
   plus_code: "25RX+XX Lancaster, United Kingdom"
   rating: 3.6
-  reviews_count: 334
+  reviews_count: 335
   opening_hours:
       - day: Monday
         hours: Open 24 hours
@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Royal%20Lancaster%20Infirmary&query_place_id=ChIJe1vXBH1ie0gRkf8dC6MK6lM
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:54:11.827Z"
-last_fetched: "2026-12-07T22:54:12.421Z"
+  scraped_at: "2026-12-15T06:39:27.126Z"
+last_fetched: "2026-12-15T06:39:27.872Z"
 ---

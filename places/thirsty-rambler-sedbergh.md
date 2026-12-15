@@ -83,6 +83,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Thirsty%20Rambler&query_place_id=ChIJjd38X2thfEgR35PFIXc_HyQ
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:57:12.464Z"
-last_fetched: "2026-12-07T22:57:13.064Z"
+  scraped_at: "2026-12-15T06:43:13.694Z"
+last_fetched: "2026-12-15T06:43:14.286Z"
 ---

@@ -22,7 +22,7 @@ google:
       lng: -2.2346503
   plus_code: "8QF8+44 Hawes, United Kingdom"
   rating: 4.8
-  reviews_count: 288
+  reviews_count: 289
   opening_hours:
       - day: Monday
         hours: Open 24 hours
@@ -42,8 +42,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Cotter%20Force&query_place_id=ChIJlZlya6lufEgRpxqbzK3MI4Q
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:47:38.504Z"
-last_fetched: "2026-12-07T22:47:39.158Z"
+  scraped_at: "2026-12-15T06:32:34.370Z"
+last_fetched: "2026-12-15T06:32:35.078Z"
 blocks:
   - type: markdown
     content: "# Cotter Force"

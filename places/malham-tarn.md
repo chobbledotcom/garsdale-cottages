@@ -66,6 +66,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Malham%20Tarn&query_place_id=ChIJa68M9qR1fEgRqdZt_aR1fEg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:52:43.916Z"
-last_fetched: "2026-12-07T22:52:44.547Z"
+  scraped_at: "2026-12-15T06:37:08.102Z"
+last_fetched: "2026-12-15T06:37:08.713Z"
 ---

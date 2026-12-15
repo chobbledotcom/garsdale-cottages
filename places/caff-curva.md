@@ -78,6 +78,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Caff%C3%A8%20Curva&query_place_id=ChIJeRpfEEBsfEgRXeEYmujk7Ps
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:47:08.460Z"
-last_fetched: "2026-12-07T22:47:09.082Z"
+  scraped_at: "2026-12-15T06:32:12.033Z"
+last_fetched: "2026-12-15T06:32:12.653Z"
 ---

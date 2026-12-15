@@ -57,7 +57,7 @@ google:
       lng: -2.2001064
   plus_code: "8Q3X+MX Hawes, United Kingdom"
   rating: 4.7
-  reviews_count: 1410
+  reviews_count: 1412
   price: £10–20
   opening_hours:
       - day: Monday
@@ -78,6 +78,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Chippie&query_place_id=ChIJrZ8kOkBsfEgROg83CY-GOQU
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:56:40.785Z"
-last_fetched: "2026-12-07T22:56:41.507Z"
+  scraped_at: "2026-12-15T06:42:38.525Z"
+last_fetched: "2026-12-15T06:42:39.088Z"
 ---

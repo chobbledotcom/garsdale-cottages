@@ -18,8 +18,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Devil's%20Brg&query_place_id=ChIJBbOFjK2HfEgRjOxENvX4EFU
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:49:10.292Z"
-last_fetched: "2026-12-07T22:49:13.286Z"
+  scraped_at: "2026-12-15T06:33:53.005Z"
+last_fetched: "2026-12-15T06:33:53.986Z"
 blocks:
   - type: markdown
     content: "# Devil's Bridge, Kirkby Lonsdale"

@@ -56,11 +56,11 @@ google:
       lng: -3.2746339
   plus_code: "7P5G+Q4 Millom, United Kingdom"
   rating: 4.9
-  reviews_count: 404
+  reviews_count: 405
   image_url: /images/places/cumbrian-heavy-horses.jpg
   url: https://www.google.com/maps/search/?api=1&query=Cumbrian%20Heavy%20Horses&query_place_id=ChIJ6xW5pqGxfEgR53W6fOWWtr0
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:48:04.240Z"
-last_fetched: "2026-12-07T22:48:05.203Z"
+  scraped_at: "2026-12-15T06:32:54.137Z"
+last_fetched: "2026-12-15T06:32:54.730Z"
 ---

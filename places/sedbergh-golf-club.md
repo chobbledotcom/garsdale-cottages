@@ -62,6 +62,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sedbergh%20Golf%20Club&query_place_id=ChIJ8ZX4HQVifEgR9saSAY_nqXk
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:54:23.150Z"
-last_fetched: "2026-12-07T22:54:23.782Z"
+  scraped_at: "2026-12-15T06:39:45.523Z"
+last_fetched: "2026-12-15T06:39:46.130Z"
 ---

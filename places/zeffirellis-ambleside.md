@@ -27,8 +27,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Zeffirellis&query_place_id=ChIJ07782e_qfEgRW5_-tSuTNPI
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:58:42.988Z"
-last_fetched: "2026-12-07T22:58:43.546Z"
+  scraped_at: "2026-12-15T06:45:01.675Z"
+last_fetched: "2026-12-15T06:45:02.399Z"
 blocks:
   - type: markdown
     content: "# Zeffirellis, Ambleside"

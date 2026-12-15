@@ -48,6 +48,7 @@ google:
   address: Joss Ln, Sedbergh LA10 5AS, United Kingdom
   phone: ""
   phone_unformatted: ""
+  website: https://www.yorkshiredales.org.uk/places/sedbergh_joss_lane_car_park_and_public_toilets/
   location:
       lat: 54.3241276
       lng: -2.5255781
@@ -73,6 +74,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Joss%20Lane%20Car%20Park&query_place_id=ChIJT9M5qtNhfEgRZIcoQOfFcYg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:51:41.072Z"
-last_fetched: "2026-12-07T22:51:41.713Z"
+  scraped_at: "2026-12-15T06:36:37.268Z"
+last_fetched: "2026-12-15T06:36:38.053Z"
 ---

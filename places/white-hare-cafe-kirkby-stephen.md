@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20White%20Hare%20Cafe&query_place_id=ChIJ7172TMtcfEgRMc_-MJb9PWY
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:58:01.353Z"
-last_fetched: "2026-12-07T22:58:01.983Z"
+  scraped_at: "2026-12-15T06:44:07.971Z"
+last_fetched: "2026-12-15T06:44:08.539Z"
 blocks:
   - type: markdown
     content: "# White Hare Cafe, Kirkby Stephen"

@@ -29,8 +29,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Bolton%20Castle&query_place_id=ChIJgYM229AQfEgRp8rLR8soNY8
   permanently_closed: false
   temporarily_closed: true
-  scraped_at: "2026-12-07T22:46:38.508Z"
-last_fetched: "2026-12-07T22:46:39.115Z"
+  scraped_at: "2026-12-15T06:31:52.352Z"
+last_fetched: "2026-12-15T06:31:53.034Z"
 blocks:
   - type: markdown
     content: "# Bolton Castle"

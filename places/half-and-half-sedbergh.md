@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Half%20and%20Half%20Sedbergh&query_place_id=ChIJP86ZLoZhfEgRAM0d1Q1t2As
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:50:30.399Z"
-last_fetched: "2026-12-07T22:50:31.226Z"
+  scraped_at: "2026-12-15T06:35:15.663Z"
+last_fetched: "2026-12-15T06:35:16.228Z"
 blocks:
   - type: markdown
     content: "# The Half and Half, Sedbergh"

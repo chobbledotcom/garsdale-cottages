@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Oxenholme&query_place_id=ChIJnbdwrWSOfEgRAASeAxGf-Q4
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-07T22:53:26.678Z"
-last_fetched: "2026-12-07T22:53:27.260Z"
+  scraped_at: "2026-12-15T06:38:44.750Z"
+last_fetched: "2026-12-15T06:38:45.258Z"
 blocks:
   - type: markdown
     content: "# Oxenholme Station"
