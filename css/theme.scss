@@ -121,6 +121,9 @@ article#content {
   margin-left: auto;
   margin-right: auto;
 }
+.image-background figcaption a:not(.btn) {
+  color: var(--color-contrast-text);
+}
 
 .book-now {
   position: fixed;
