@@ -87,9 +87,8 @@ review_link:
   text: Leave a Review
   href: /properties/roger-pot/leave-review/
 meta_title: Roger Pot | Holiday Cottage near Sedbergh, Garsdale | Sleeps Six, Book Direct
-meta_description: 'Book direct at Roger Pot, a beautiful, detached house in the countryside
-  of Garsdale near Sedbergh, Cumbria. This pet-friendly holiday cottage sleeps six
-  with countryside views and a woodburning stove.'
+meta_description: Roger Pot, Garsdale near Sedbergh, Cumbria. Detached pet-friendly holiday cottage,
+  sleeps six. Countryside views, dark skies, woodburning stove. Book direct.
 order: 0
 locations:
 - locations/garsdale.md
@@ -126,11 +125,30 @@ blocks:
     has a bath with shower over.
 
 
+    ### The garden and river at Roger Pot
+
+
     Outside, the enclosed garden has a table and chairs for eating outdoors. The property
     sits within 4 acres of land, and guests have access to a stretch of the river
     for paddling or fishing. This is also good territory for spotting [red squirrels](/red-squirrels-in-garsdale/),
     since Garsdale is one of England''s last strongholds for reds, as well as roe deer, brown hares
     and a wide range of [birds](/garsdale-wildlife/).
+
+
+    ### Stargazing from Roger Pot
+
+
+    On a clear, moonless night you can sometimes see the Milky Way from the enclosed side lawn.
+    Sit at the garden table and give your eyes about 20 minutes to adjust.
+    There''s no need to walk down the farm track in the dark.
+
+
+    There''s a torch in the left-hand drawer of the table by the front door.
+    Use it on the steps. If you''re choosing dates for a [stargazing holiday in Garsdale](/dark-skies-in-garsdale/),
+    check the phase of the Moon before you book.
+
+
+    ### Walks and days out from Garsdale
 
 
     There are [walks directly from the door](/walks/), through the woodland by Dandra
@@ -149,6 +167,9 @@ blocks:
 
     [Garsdale Station](/places/garsdale-station/) on the Settle-Carlisle line is a few minutes up
     the dale, and it is one of England''s most scenic railways, with connections to Leeds and Carlisle.
+
+
+    ### Paul''s welcome hamper
 
 
     Paul bakes for every guest, so there is a welcome hamper waiting when you arrive.
