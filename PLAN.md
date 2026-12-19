@@ -8,17 +8,18 @@ eleventyExcludeFromCollections: true
 
 Work in this order. Keep the existing URLs. Compare Google Search Console page clicks over matching periods, then use query data and SerpDino to see which searches moved. Record the starting positions before each change and check again after three weeks. Check seasonality before drawing conclusions.
 
-## 1. Walking holidays in the Howgills
-
-Connect `/walks/`, `/grisedale/` and `/places/howgill-fells/` with three-day and seven-day walking plans from Garsdale. Distinguish walks from the door from those requiring a drive or train. Verify distance, ascent, access, parking and wet-weather alternatives. Include short outings as well as fell days. Link the relevant Sedbergh and Cautley Spout trips to nearby cottage stays.
-
-Search Console recorded 67 clicks to Walks and 99 to Grisedale in the year to 16 December 2026. SerpDino on 19 December: “Howgill Fells walks” 13, “holiday cottage near Sedbergh” and “things to do near Sedbergh” both 15, “best walks near Sedbergh” 22 and “Cautley Spout walk” 26.
-
-## 2. Settle-Carlisle railway holidays
+## 1. Settle-Carlisle railway holidays
 
 Use `/settle-carlisle-railway-days-out/` for planning a stay. Connect `/places/garsdale-station/` and `/ruswarp-and-the-settle-carlisle/` to that guide. Describe the journey from each cottage to the station separately from the train ride. Check current trains, Sunday services, bus connections and realistic return journeys before suggesting a car-free itinerary.
 
 In the year to 16 December 2026 the former station URL received 29 Google clicks, the current listing 21 and the Ruswarp story 35. Keep the old URL redirected. Test “Settle Carlisle railway accommodation” and “cottage near Settle Carlisle railway”.
+
+## Re-measure from 9 January 2027: Howgills walking holidays
+
+- Compare Google clicks over matching periods. In the 28 days to 16 December 2026, `/walks/` had 6, `/grisedale/` had 9 and `/places/howgill-fells/` had 3. In the year to that date Walks had 67 and Grisedale 99.
+- SerpDino on 19 December returned Walks for “walks near Garsdale” (4). The Howgill Fells guide ranked for “Howgill Fells walks” (13), “walking routes from Sedbergh” (22), “best walks near Sedbergh” (22) and “Cautley Spout walk” (26). Check both landing pages for “best walks near Sedbergh”: Search Console averaged 17 for Walks and 24.8 for Howgill Fells.
+- Protect Grisedale's history traffic as well as measuring walking searches. Search Console averaged 2.8 for “the dale that died” and 11 for “Grisedale valley”. On Howgill Fells, “Howgill Fells walk” averaged 9.7 and “walks from Sedbergh” 11.6.
+- Those four queries plus “Howgills walking holidays” and “Grisedale walk Garsdale” were new to SerpDino on 19 December. Treat their first snapshot as pending, not a ranking loss. Also check “walking holiday Yorkshire Dales”, previously unranked.
 
 ## Re-measure from 9 January 2027: peaceful and secluded breaks
 
