@@ -7,7 +7,7 @@ redirect_from:
   - /places-to-see-red-squirrels-in-garsdale-or-yorkshire-dales/
 subtitle: Stay in a Yorkshire Dales holiday cottage in one of England's last strongholds for the native red squirrel
 meta_title: Red Squirrel Holiday Cottages in Garsdale | Yorkshire Dales
-meta_description: Places to see red squirrels in Garsdale near Sedbergh, Yorkshire Dales. Holiday cottages in one of England's last red squirrel strongholds, with woodland walks and riverbanks. Book direct.
+meta_description: See red squirrels in Garsdale near Sedbergh, Yorkshire Dales. Book direct. Holiday cottages, woodland walks and riverbanks in a red squirrel stronghold.
 blocks:
   - type: image-background
     parallax: true
@@ -15,23 +15,50 @@ blocks:
     image_alt: Red squirrel in Garsdale woodland
     content: "# Red Squirrels in Garsdale"
   - type: markdown
-    content: If you are looking for a holiday cottage where you can see red squirrels, Garsdale is one of the best places in England to base yourself. While greys have displaced reds across most of the country, the dales around Sedbergh, Garsdale and the Upper Eden valley remain a stronghold where reds continue to thrive, and guests at our three cottages regularly spot them from the garden and on the woodland paths nearby. The dale sits between Sedbergh and Hawes in the Yorkshire Dales National Park, and its coniferous woodland, quiet riverbanks and careful conservation work have all helped the local population survive. Red squirrels are wild animals, so sightings can never be guaranteed, but guests staying at Garsdale Cottages regularly report them beside the woodland paths, near the River Clough and, occasionally, from the cottage gardens. Early morning and late afternoon usually provide the best opportunities.
-  - type: items
-    collection: properties
+    content: |-
+          If you're looking for a holiday cottage where you might see red squirrels, try the woodland paths and the riverbanks along the River Clough in Garsdale. We're between Sedbergh and Hawes in the Yorkshire Dales National Park, in one of England's remaining strongholds for reds. Start early in the morning or go out again in the late afternoon.
+
+          Two guests at [The Old Cart House](/properties/the-old-cart-house/) had rather different luck with red squirrels here in Garsdale.
+
+          > “Even saw a red squirrel in the garden.”
+          >
+          > Helen Keefe, The Old Cart House, Google, 4 May 2026
+
+          > “A local gentleman told us where one had been a few minutes earlier. It remained elusive for us.”
+          >
+          > Marina, The Old Cart House, Booking.com, 12 October 2026
+
+          We shared [a red squirrel here in Garsdale](https://www.facebook.com/garsdalecottages/posts/pfbid0HB28S2mLG1ZgDBM6HmnxN4Y67hVh4FDi5TkyJFVkKsPXtpJtKboo2gBgjUQ3jTijl) on 13 December 2026. You can look for them all year. If you've got a few days here, try going back to the same stretch of woodland at a different time of day.
+  - type: split-image
+    content: |-
+          ## Red squirrel watching holidays in the Yorkshire Dales
+
+          [Roger Pot](/properties/roger-pot/) sleeps six. If you're staying there, Paul and Karen live in the barn next door. Ask them to show you the way down to the stretch of the River Clough that guests can use within the four acres. This is private access for guests, not a public walk along the whole river.
+
+          At The Old Cart House, which sleeps two, you can sit out on the rear patio. There's a road between the cottage and the river. Take care crossing it, particularly if you're watching something move in the trees.
+
+          [Farrier's Cottage](/properties/farriers-cottage/) sleeps six. There's a bench in the front garden. The public right of way crosses the front and the garden isn't enclosed, so keep the dog with you while you sit out. A sighting from any of the three gardens is a matter of luck.
+    figure_src: /images/scenery/rose-cottage-and-the-cart-house.jpeg
+    figure_alt: The Old Cart House beside Rose Cottage in Garsdale
+    figure_caption: The Old Cart House is beside the road. The river is across it.
+    reverse: true
   - type: split-image
     content: |-
           ## Why Garsdale Matters
-          The red squirrel population across England has fallen dramatically over the past century, largely because of squirrelpox, a disease carried by the grey squirrel, which was introduced from North America around 1900. Fewer than 30,000 red squirrels are thought to survive in England today, and most of those are in the north.
-          Garsdale sits within what conservationists call a core area for red squirrels, sometimes referred to as the Greenfields Stronghold. The combination of suitable woodland habitat, active grey squirrel control, and dedicated local volunteers has helped the reds maintain their presence here. Recent monitoring suggests their range in the Yorkshire Dales may even be expanding.
-          The reds thrive in the coniferous woodland areas along the valley sides. Grey squirrels tend to favour broadleaf and deciduous woodland along the river corridor, so the two species occupy somewhat different habitats in the dale. Habitat loss from forestry clear felling is an additional threat beyond the greys themselves.
+          You can still find red squirrels in Garsdale, around Sedbergh and in the Upper Eden valley. Much of the rest of England has lost its reds since grey squirrels were first brought over from North America in 1876. Greys compete for food and can carry squirrelpox.
+
+          Coniferous woodland gives red squirrels a supply of seeds. Near Hawes the plantations started producing enough cones to support more reds in the late 1990s. On a woodland walk, look for the stripped centres of cones under the trees, then look up into the branches. A cone on its own won't tell you which sort of squirrel has been there.
+
+          Both species can use the woodland along the river. In the Yorkshire Dales, local volunteers monitor sightings and help with grey squirrel control. Clear felling can also take away the trees the reds use for shelter and food.
     figure_src: /images/wildlife/red-squirrel-4.jpeg
-    figure_alt: Red squirrel close-up
+    figure_alt: Red squirrel on the sloping roof of a wooden feeder
     reverse: false
   - type: split-video
     content: |-
           ## Seeing Red Squirrels
-          Guests at our cottages regularly spot red squirrels. The path beside Dandra Garth that leads into the woodland is a reliable place to look, as are the riverbanks opposite Dandra Garth and below Roger Pot. Red squirrels occasionally visit the cottage gardens too, and they seem to enjoy the nuts and seeds in the bird feeders.
-          The best times to see them are early morning and late afternoon, when they are most active. They are smaller and more agile than greys, with distinctive ear tufts and bushy red-brown tails. In winter, their ear tufts become more prominent and their coats can look quite dark.
+          Red squirrels have been seen on the woodland path beside Dandra Garth, on the riverbanks opposite Dandra Garth and below Roger Pot. They sometimes come to the garden feeders too. If you see one taking a nut away, it's worth waiting a few minutes to see if it comes back the same way.
+
+          In spring and summer the leaves can hide most of a squirrel. Watch where a thin branch dips and springs back. In autumn you may see red squirrels carrying food off to bury it. In winter, look for pointed ear tufts and a bushy tail. Some reds have quite dark coats.
     figure_video_id: https://player.mediadelivery.net/embed/639870/5ddd8a3e-d9cf-4e13-aa32-c86396b03a16?autoplay=true&loop=true&muted=true&preload=true&responsive=true
     figure_alt: Red squirrel filmed in Garsdale woodland
     reverse: true
@@ -63,7 +90,8 @@ blocks:
   - type: split-image
     content: |-
           ## Garsdale Head and the Railway Cottages
-          Red squirrels are regularly reported around the Railway Cottages at Garsdale Head, where the mixture of mature trees, railway embankments and nearby woodland provides useful habitat and sheltered routes through the upper dale.
+          People in Garsdale have spotted red squirrels near the Railway Cottages at Garsdale Head. Look up into the trees from the public approach to the station. The gardens are private and the railway embankment is out of bounds.
+
           A visit can be combined with time at [Garsdale Station](/places/garsdale-station/), one of the more remote stations on the Settle-Carlisle line. The station is also home to the bronze statue of Ruswarp, the loyal Border Collie whose story is closely connected with the campaign to save the railway - you can read the full account on our [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) page.
     figure_src: /images/places/garsdale-station.jpg
     figure_alt: Garsdale Station on the Settle-Carlisle line at Garsdale Head
@@ -74,16 +102,33 @@ blocks:
   - type: markdown
     content: |-
           ## Other Local Sighting Areas
-          Red squirrels are regularly seen at numerous spots along the dale, including Reachey in Grisedale, Mudbecks, the Railway Cottages at Garsdale Head, Banks, East Littletown, Paradise, Dandra Garth, Coat Weggs, The Hive, The Firs, Rackenthwaite, Fold Gill, Whitbeck and Nether House. These are small rural places rather than formal visitor attractions, and some of the surrounding land is privately owned, so please remain on public paths, close gates, keep dogs under control and avoid entering gardens, farmyards or fields without permission.
+          People have recorded red squirrels at the following places. These are past sightings, not a list of places to park or an invitation to walk through anyone's garden.
+
+          - Reachey in Grisedale, Mudbecks and the Railway Cottages at Garsdale Head
+          - Banks, East Littletown, Paradise, Dandra Garth and Coat Weggs
+          - The Hive, The Firs, Rackenthwaite, Fold Gill, Whitbeck and Nether House
+
+          Please follow public paths, leave gates as you found them and keep dogs under control. Some of these names refer to individual houses or working farms.
+
           Our collection of [walks in and around Garsdale](/walks/) can help you choose suitable routes through the local countryside.
   - type: split-image
     content: |-
           ## Snaizeholme Red Squirrel Trail Near Hawes
-          The [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) near Hawes is one of seventeen designated Red Squirrel Refuges in northern England. The woodland is managed as a red squirrel refuge with feeding stations, viewing areas and hides, making it a reliable place to see reds if you want the closest thing to a guaranteed sighting, although the squirrels themselves still decide when to appear.
-          Snaizeholme is about a twenty-minute drive from Garsdale, and the trip combines well with a visit to Hawes, the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) or the [Wensleydale Creamery Visitor Centre](/places/wensleydale-creamery-hawes/).
+          The [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) near Hawes takes you to a clearing in the Widdale Red Squirrel Reserve. You can sit and watch the feeder here. A squirrel is easier to pick out against the clearing than high up in dense woodland, but you can still spend a quiet morning there without seeing one.
+
+          Allow around twenty minutes to drive from Garsdale in good conditions. There are only two parking spaces at the trail and both need booking ahead. Alternatively, book the [Little White Bus](https://littlewhitebus.co.uk/red-squirrels/) from the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) in Hawes.
+
+          The bus takes you to the start of the walk. The 2.5 mile circuit has steep steps and a climb back up. Allow 40 minutes to walk in and at least 45 minutes back, plus the time you want to spend watching. Check the return pick-up before planning a visit to the [Wensleydale Creamery Visitor Centre](/places/wensleydale-creamery-hawes/) afterwards.
     figure_src: /images/places/snaizeholme-red-squirrel-trail.jpg
     figure_alt: A red squirrel at Snaizeholme, the red squirrel refuge near Hawes
     reverse: false
+  - type: markdown
+    content: |-
+          ## Photographing red squirrels in Garsdale
+
+          If you're using a camera, set the focus on a branch before a squirrel turns up. A long lens helps you keep your distance. With a phone, try a short video from where you're sitting, especially if the squirrel keeps disappearing behind the trunk.
+
+          Leave a clear way through for other walkers. If the squirrel stops feeding to watch you, back off. Please don't put food out for a photograph or follow a squirrel back to its drey.
   - type: features
     intro_content: |-
           ## When to Look for Red Squirrels
@@ -107,7 +152,10 @@ blocks:
   - type: split-callout
     content: |-
           ## Protecting Garsdale's Red Squirrels
-          Garsdale's red squirrels survive because suitable habitat is combined with monitoring and practical conservation work. Visitors can support these efforts by driving slowly, taking litter home, keeping dogs under close control and reporting sick or dead squirrels to an appropriate local conservation group.
+          If you see red squirrels or greys, send the date and location to the [Sedbergh Red Squirrel Group](https://sedberghredsquirrels.org.uk/). A description of the woodland, a nearby landmark or a map reference will help. You can report a sighting even if you're unsure which species you saw.
+
+          In May 2026 the group reported squirrelpox at Fell End near the A683. If you notice sores round the eyes, ears or mouth, keep your distance and let the group know straight away. Keep dogs away from sick or dead squirrels.
+
           Grey squirrels can carry squirrelpox without appearing ill, while the same disease is frequently fatal to reds, so never move squirrel feeders, nest boxes or potentially contaminated equipment between different woodland areas.
     figure_icon: hugeicons:leaf-04
     figure_name: Squirrelpox
@@ -117,19 +165,24 @@ blocks:
   - type: split-callout
     content: |-
           ## A Core Area for Reds
-          Garsdale sits within what conservationists call a core area for red squirrels, sometimes referred to as the Greenfields Stronghold. Fewer than 30,000 red squirrels are thought to survive in England today, and most of those are in the north. The combination of suitable coniferous woodland, active grey squirrel control and dedicated local volunteers has helped the reds hold on here, and recent monitoring suggests their range in the Yorkshire Dales may even be expanding.
+          The [Yorkshire Dales National Park](https://www.yorkshiredales.org.uk/about-the-dales/wildlife/red-squirrel) names three red squirrel refuge areas: Garsdale, Mallerstang and the Eden Valley, and Wharfedale. The [Red Squirrels Northern England strongholds](https://rsne.org/conservation-and-strongholds/) cover 17 forest reserves and the land around them. Volunteers also need to know where grey squirrels are turning up outside the woodland boundary.
+
+          [Natural England](https://naturalengland.blog.gov.uk/2026/04/14/england-red-squirrel-recovery-strategy/) quotes a 2018 estimate of 38,900 red squirrels in England. Counting red squirrels high in the conifers is difficult. The national estimate doesn't tell you how many are in Garsdale this year.
     figure_icon: hugeicons:leaf-04
-    figure_name: Under 30,000
-    figure_subtitle: Red squirrels thought to survive in England today, most of them in the north
+    figure_name: 17 reserves
+    figure_subtitle: Each reserve has a buffer zone extending 5 km beyond it.
     figure_variant: primary
     reverse: true
   - type: split-image
     content: |-
           ## Conservation Efforts
-          The Garsdale Red Squirrel Group was launched in November 2014 and quickly grew to 38 local members. The work to protect the dale's red squirrels involves a network of local volunteer groups who monitor the population, maintain feeding stations and nest boxes, and carry out grey squirrel control. This grassroots effort accounts for a huge proportion of the conservation work across northern England.
+          The Garsdale Red Squirrel Group started in November 2014 and soon had 38 local members. Volunteers monitor red squirrels in the woodland, maintain feeding stations and nest boxes, and carry out grey squirrel control.
+
+          If you're walking round Garsdale with a phone, save the location of your sighting while you're out and send it once you're back on the cottage WiFi.
+
           Red Squirrels Northern England ([rsne.org](https://rsne.org)) coordinates the broader strategy, working with volunteer groups, landowners and the Yorkshire Dales National Park Authority. The Sedbergh Red Squirrels ([sedberghredsquirrels.org.uk](https://sedberghredsquirrels.org.uk/)) group covers the local area.
     figure_src: /images/wildlife/red-squirrel-2.jpeg
-    figure_alt: Red squirrel on a branch
+    figure_alt: Red squirrel sitting upright on a stone ledge
     reverse: false
   - type: markdown
     content: |-
@@ -139,7 +192,9 @@ blocks:
   - type: markdown
     content: |-
           ## Holiday Cottages for Red Squirrel Spotting
-          All three of our Garsdale holiday cottages put you right in the heart of red squirrel country. Bird feeders in the gardens draw the reds in for nuts and seeds, and the woodland paths and riverbanks a short walk from each cottage are among the most reliable places in the dale to see them. Early morning and late afternoon, cup of tea in hand, you stand a real chance of a sighting without leaving the doorstep.
+          For a short stay at Garsdale Cottages, you could spend your first morning watching the woodland beside Dandra Garth. Keep another morning free for the Snaizeholme Red Squirrel Trail near Hawes if you want to spend longer watching from one spot.
+
+          Check dates and book online at Roger Pot or The Old Cart House. For Farrier's Cottage, [ask Phil about dates and prices](/properties/farriers-cottage/contact/). The three holiday cottages in Garsdale have separate owners.
   - type: items
     collection: properties
   - type: cta
@@ -154,6 +209,9 @@ blocks:
           ## References
           
           - Red Squirrels Northern England ([rsne.org](https://rsne.org))
+          - [Conservation and strongholds](https://rsne.org/conservation-and-strongholds/)
+          - [England Red Squirrel Recovery Strategy, Natural England](https://naturalengland.blog.gov.uk/2026/04/14/england-red-squirrel-recovery-strategy/)
+          - [Red squirrels in the Yorkshire Dales National Park](https://www.yorkshiredales.org.uk/about-the-dales/wildlife/red-squirrel)
           - Sedbergh Red Squirrels ([sedberghredsquirrels.org.uk](https://sedberghredsquirrels.org.uk/))
           - [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) ([yorkshire.com](https://www.yorkshire.com/walkshire/snaizeholme-red-squirrel-trail/))
           - Red squirrel - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Red_squirrel))
