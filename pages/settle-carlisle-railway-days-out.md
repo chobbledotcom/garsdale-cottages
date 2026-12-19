@@ -15,9 +15,36 @@ blocks:
     content: |-
           ## Days Out by Train on the Settle-Carlisle Line
 
-          [Garsdale Station](/places/garsdale-station/) is on the Settle-Carlisle Railway, a short drive from our three holiday cottages in Garsdale, and a day out by train is one of the best things to do from here if you are not set on driving. Trains run north to Kirkby Stephen, Appleby and Carlisle and south to Dent, Ribblehead, Settle and Leeds, roughly every two hours in each direction, with fewer on Sundays. The views from the carriage window are the reason most people do it, and they are just as good on a day when the weather is too poor for the fells.
+          For a Settle-Carlisle Railway holiday, our three [holiday cottages in Garsdale](/properties/) are a short drive from [Garsdale Station](/places/garsdale-station/) in the Yorkshire Dales. For a day out by train you can go south to Dent, Ribblehead, Settle and Leeds or north to Kirkby Stephen, Appleby and Carlisle. Trains run roughly every two hours, with gaps and fewer services on Sundays, so choose your train back before you set off.
 
-          The Settle-Carlisle line was built by the Midland Railway in the 1870s and runs for about 73 miles over the Pennines, with the big viaducts and tunnels that come with it. It was nearly closed in the 1980s and was saved in 1989 after a long campaign, and our [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) page tells that story and the part a Border Collie played in it. This page is about using the railway for days out from Garsdale, with the stations worth getting off at, roughly how long it takes to get to each, and walks you can do between them.
+          We'd allow two full days out from Garsdale to see both halves of the Settle-Carlisle line. Take the train over Ribblehead Viaduct one day and follow the River Eden down to Carlisle on the other. You get the views from the carriage window even when the weather's too poor for the fells.
+
+          ### Can you stay here without a car?
+
+          You can come by train if you arrange a lift or book a taxi both ways. There's no taxi rank at Garsdale Station. The [Little White Bus](https://www.dalesbus.org/hawes.html) goes towards [Hawes](/locations/hawes/), the opposite way from the cottages, and the station shuttle doesn't run on winter Sundays.
+
+          Check the [approach to your cottage](/getting-here/) with the owner before booking your train. If you're here for three days, we'd keep one day for [walks from the door](/walks/) so you don't have to arrange transport every morning.
+  - type: markdown
+    content: |-
+          ## Three days out from Garsdale Station with return trains
+
+          These are examples from [Northern's N7 timetable](https://www.northernrailway.co.uk/stations/garsdale) for **13 December 2026 to 15 May 2027**. The timetable usually changes in May and December.
+
+          The times start and finish at Garsdale Station. Allow extra time for the drive up the dale and for getting to the right platform.
+
+          | Day out | Train times |
+          | --- | --- |
+          | Settle, weekday | Out 12:06 to 12:35<br>Back 16:21 to 16:51 |
+          | Ribblehead, Sunday | Out 10:33 to 10:48<br>Back 15:43 to 15:58 |
+          | Carlisle, Sunday | Out 10:48 to 12:01<br>Back 17:25 to 18:36 |
+
+          The first time in each pair is when the train leaves. Check both journeys for your date on [National Rail](https://www.nationalrail.co.uk/journey-planner/), particularly on bank holidays and engineering weekends. There's no normal service on Christmas Day or Boxing Day.
+
+          ### Which train back on Sunday?
+
+          At Ribblehead the 13:51 would give you just over three hours for the walk. We'd aim for that one if you're going straight round, or the 15:43 if you're stopping for lunch. If you miss it, the next train to Garsdale is at 17:37.
+
+          In Carlisle, you can come back earlier on the 15:20 and reach Garsdale at 16:29. **The 16:07 from Carlisle doesn't stop at Garsdale.** Look for Garsdale in the list of stops before getting on.
   - type: features
     intro_content: "## At a Glance"
     items:
@@ -38,16 +65,24 @@ blocks:
         description: "The highest point of the line at 1,169 feet, a few miles north of Garsdale towards Kirkby Stephen."
       - icon: hugeicons:bone-01
         name: Dogs Go Free
-        description: "Dogs travel free on Northern trains, so the dog can come on most of these days out."
+        description: "Up to two dogs per adult travel free on Northern trains. Keep them on a lead or in a carrier and off the seats."
   - type: split-image
     content: |-
           ## Heading South: Dent, Ribblehead, Horton and Settle
 
           The first stop south of Garsdale is [Dent Station](/places/dent-station/), the highest main line station in England at around 1,150 feet. It is about four miles from [Dent village](/places/dent-village/) and several hundred feet above it, so getting off here means a walk down into Dentdale, and the walk back up is the harder half. Between Dent and Ribblehead the line runs over Dent Head Viaduct and through the Blea Moor Tunnel.
 
-          The next stop is Ribblehead, and the train crosses [Ribblehead Viaduct](/places/ribblehead-viaduct/) just before it pulls in, around a quarter of an hour after leaving Garsdale. Ribblehead station has a small visitor centre about the line, the dog friendly Station Inn is across the road, and it is a short walk to the foot of the arches. Whernside starts from here, and so does the Yorkshire Three Peaks for some walkers.
+          ### Ribblehead Viaduct from the train and on foot
 
-          Horton-in-Ribblesdale is the next station, the traditional start of the [Yorkshire Three Peaks](/yorkshire-three-peaks/) and the foot of Pen-y-ghent. Settle, about half an hour from Garsdale, is the first sizeable town, with a market on Tuesdays, a good spread of independent shops and cafes, and walks out onto the limestone above the town, including our [Settle to Stainforth](/places/settle-to-stainforth/) route. Trains carry on through Skipton to Leeds, about an hour and a half from Garsdale.
+          The next stop is Ribblehead. The train crosses [Ribblehead Viaduct](/places/ribblehead-viaduct/) just before it pulls in, around a quarter of an hour after leaving Garsdale. Get off at Ribblehead station for the short walk down to the foot of the arches.
+
+          Check [Ribblehead visitor centre and tearoom opening days](https://settlecarlislerailway.org.uk/explore-the-line/station-cafes/) if you're planning to eat there. The [Station Inn](https://www.thestationinnribblehead.co.uk/pet-policy/) by the road is dog friendly. Walkers set off from here for Whernside and some start the [Yorkshire Three Peaks](/yorkshire-three-peaks/) here too.
+
+          ### Horton-in-Ribblesdale and Settle
+
+          Horton-in-Ribblesdale is the next station, the traditional start of the Yorkshire Three Peaks and the foot of Pen-y-ghent. Settle, about half an hour from Garsdale, is the first sizeable town, with a market on Tuesdays, independent shops and cafes.
+
+          For a walk up to the limestone scars above Settle, we'd get an earlier train than the lunchtime one. The [Settle to Stainforth](/places/settle-to-stainforth/) route takes you beneath Attermire Scar and back along the River Ribble. Trains carry on through Skipton to Leeds, about an hour and a half from Garsdale.
     figure_src: /images/places/ribblehead-viaduct.jpg
     figure_alt: Ribblehead Viaduct on the Settle-Carlisle Railway, two stops south of Garsdale Station
     reverse: false
@@ -55,11 +90,19 @@ blocks:
     content: |-
           ## Heading North: Kirkby Stephen, Appleby and Carlisle
 
-          North of Garsdale the line climbs to Ais Gill summit, at 1,169 feet the highest point on the Settle-Carlisle, and then drops down Mallerstang into the Eden valley. [Kirkby Stephen](/locations/kirkby-stephen/) is the first stop, about a quarter of an hour from Garsdale. The station is about a mile and a half from the town and well above it, so allow half an hour to walk in, or arrange a taxi. The town has a good run of cafes and pubs, including the [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/), and [Pendragon Castle](/places/pendragon-castle/) and [Smardale Gill](/places/smardale-gill-nature-reserve/) are both nearby.
+          North of Garsdale the line climbs to [Ais Gill summit](https://scrca.aire2eden.uk/location-summaries/structure-259740), at 1,169 feet the highest point on the Settle-Carlisle, and then drops down Mallerstang into the Eden valley. [Kirkby Stephen](/locations/kirkby-stephen/) is the first stop, about a quarter of an hour from Garsdale.
+
+          Kirkby Stephen station is about a mile and a half from the town and well above it. Allow at least half an hour to walk in and longer to get back uphill, or arrange a taxi. For lunch there's the [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/) in town.
+
+          [Pendragon Castle](/places/pendragon-castle/) and [Smardale Gill](/places/smardale-gill-nature-reserve/) are outside Kirkby Stephen. We'd plan a separate walk for either of them.
+
+          ### Appleby or Carlisle?
 
           Appleby-in-Westmorland is about half an hour from Garsdale. The station sits high above the town, with a signed walk down to the centre and the River Eden, and it is a steep climb back up, so leave time for it before your train. Appleby is a red sandstone market town with a medieval castle, and it is best known for the Appleby Horse Fair each June, when the town and the roads round it get very busy for the best part of a week.
 
-          Carlisle is the end of the line, a little over an hour from Garsdale. Carlisle Castle, the cathedral and the Tullie House museum are all within walking distance of the station, which makes it the best choice on this line for a wet day out. The stretch between Appleby and Carlisle runs down the Eden valley through Langwathby, Lazonby and Armathwaite, with the Pennines on one side and the Lake District fells on the other.
+          Carlisle is the end of the line, a little over an hour from Garsdale. Carlisle Castle, the cathedral and the Tullie House museum are all within walking distance of the station. For a wet Sunday we'd check [which galleries are open at Tullie](https://tullie.org.uk/visit/) and go there first.
+
+          The stretch between Appleby and Carlisle runs down the Eden valley through Langwathby, Lazonby and Armathwaite, with the Pennines on one side and the Lake District fells on the other.
     figure_src: /images/places/pendragon-castle.jpg
     figure_alt: Pendragon Castle in Mallerstang, near Kirkby Stephen on the Settle-Carlisle Railway
     reverse: true
@@ -67,34 +110,68 @@ blocks:
     content: |-
           ## Walks Between Stations
 
-          Because the stations are a few miles apart, the Settle-Carlisle is good for linear walks where you walk one way and take the train back. These are the ones we would start with from Garsdale.
+          On the Settle-Carlisle line you can walk one way and take the train back. We'd take the train first where you can. If you walk back to Garsdale Station from Ribblehead, you'll have a lift to arrange at the end but no last train to catch.
 
-          - **Ribblehead Viaduct circular** - about 3.6 miles from Ribblehead station and back, under the arches and up towards Blea Moor. Northern publish the route, and dogs are mostly on leads as it crosses grazing land.
-          - **Garsdale to Kirkby Stephen** - a long day north from Garsdale Station over towards Mallerstang, with an out-and-back to [Pendragon Castle](/places/pendragon-castle/) and then down the River Eden to Kirkby Stephen station. Wild Boar Fell can be added for strong walkers.
-          - **Dent Station to Dent village** - about four miles downhill into Dentdale, with lunch in the village and either a long walk back up or a taxi. The [Sportsman's Inn](/places/sportsmans-inn-cowgill/) at Cowgill is on the way down.
-          - **Ribblehead to Garsdale** - the stretch of the Settle to Carlisle Way between these two stations is about 11 miles and finishes at the station nearest the cottages.
-          - **Horton-in-Ribblesdale and Pen-y-ghent** - a circular climb from Horton station and back, covered on our [Yorkshire Three Peaks](/yorkshire-three-peaks/) page.
+          - **Ribblehead to Garsdale** is [10.9 miles on the Settle to Carlisle Way](https://www.walkingpages.co.uk/trails_paths/ldpsettletocarlisleway.html). Allow a full day and take a map. You finish at Garsdale Station, not down in the village.
+          - **Garsdale to Kirkby Stephen** via [Wild Boar Fell](https://www.walkingclub.org.uk/walk/wild-boar-fell/) is 14½ miles with 676 metres of ascent. The route goes up [Grisedale](/grisedale/), over Swarth Fell and Wild Boar Fell and down into Mallerstang. There's an out-and-back to [Pendragon Castle](/places/pendragon-castle/) before following the River Eden to Kirkby Stephen station.
+
+          The Saturday Walkers' Club allows six hours of walking for the Wild Boar Fell route. Add time for stops and finding your way on the tops. We'd leave it for a long, clear day and check the [fell forecast](https://www.mwis.org.uk/forecasts/english-and-welsh/yorkshire-dales-and-north-pennines) first.
+
+          ### Walks back to the same station
+
+          - **Ribblehead Viaduct circular** is [Northern's 3.6-mile walk](https://www.northernrailway.co.uk/destinations/country-walks/ribblehead-walk) from Ribblehead station towards Blea Moor and back. Allow at least two hours. It's rough in places and dogs need leads around livestock.
+          - **Dent Station to Dent village** is about four miles downhill into Dentdale. That's about eight miles if you walk back up after lunch. For a shorter outing, look at the [Sportsman's Inn](/places/sportsmans-inn-cowgill/) at Cowgill, or book a taxi back from Dent in advance.
+          - **Horton-in-Ribblesdale and Pen-y-ghent** is a circular climb from Horton station and back. See our [Yorkshire Three Peaks](/yorkshire-three-peaks/) guide for the walk.
 
           Check the train times before you set off on any of these, and keep an eye on the time of the last train back, since a missed train can mean a long wait at a remote station. Our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) page has more on walking with a dog round here.
   - type: callout
     variant: info
     icon: hugeicons:information-circle
     name: Tickets and Timetables
-    content: Trains on the Settle-Carlisle line are run by Northern. Check the current timetable before you travel, since services are roughly every two hours and the timetable changes in December and May. Off-peak day returns are usually the cheapest way to do a day out, and advance tickets can be cheaper again for longer journeys such as Leeds or Carlisle. Dogs travel free. Steam-hauled excursion trains run on some dates through the year, and they stop at only a few stations, so book those separately with the excursion operator.
+    content: |-
+          Northern runs the regular trains on the Settle-Carlisle line. For a day out, check the Off-Peak Day Return first. It can cost less than an Anytime return and still give you a choice of trains home.
+
+          For longer trips to Leeds or Carlisle, two Advance singles can be cheaper, but they tie you to the trains you book. If you're walking, check whether your ticket lets you take a later train. Download your tickets before you leave the cottage.
   - type: split-image
     content: |-
           ## Watching the Trains from Garsdale
 
-          You do not have to get on a train to enjoy the line. The [Dandrymire Viaduct](/places/dandrymire-viaduct/), also called the Moorcock Viaduct, crosses the head of Garsdale near the Moorcock Inn, and it is a good spot to watch a train go over, particularly when one of the steam specials is running. Garsdale Station itself has the bronze statue of Ruswarp on the platform, and it was once Hawes Junction, where the branch line left for Hawes down Wensleydale. Water troughs were once laid between the rails near Garsdale so that steam engines could pick up water at speed.
-    figure_src: /images/places/garsdale-station.jpg
-    figure_alt: The platform at Garsdale Station, where the statue of Ruswarp stands
+          ### Settle-Carlisle steam train day trips
+
+          The regular trains are diesel. For a steam trip, check [The Dalesman](https://westcoastrailways.co.uk/dalesman/settle-to-carlisle-line) for dates, boarding stations and which part of the journey is steam hauled. You book separately with the operator. A train passing through Garsdale Station needn't stop here.
+
+          If you'd rather watch, you can see [Dandrymire Viaduct](/places/dandrymire-viaduct/), also called the Moorcock Viaduct, from near [Mount Zion Chapel](/places/mount-zion-chapel-garsdale-head/) at the head of Garsdale. The old [Moorcock Inn](/places/moorcock-inn/) is now a licensed tea room. Ring ahead if you want to call in.
+
+          ### Hawes Junction and Ruswarp
+
+          The Midland Railway built the Settle-Carlisle line in the 1870s, about 73 miles over the Pennines. Garsdale Station was once Hawes Junction, where the branch line left for Hawes down Wensleydale. Steam engines could pick up water at speed from troughs between the rails near Garsdale.
+
+          Look for the bronze statue on the Leeds platform. [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) is the story of a Border Collie whose paw print counted as an objection to closure in the 1980s. The campaigners saved the line in 1989.
+    figure_src: /images/guide-pages/garsdale-train-station-garsdale-head.jpeg
+    figure_alt: Lamps lighting the platforms at Garsdale Station after dark
     reverse: false
   - type: items
     collection: properties
     intro_content: |-
           ## Holiday Cottages near Garsdale Station
 
-          Our three self-catering holiday cottages are in Garsdale, a short drive from Garsdale Station, so the Settle-Carlisle Railway is easy to use for days out without moving the car far. If you are coming by train for the whole holiday, our [getting here](/getting-here/) page explains the options from the station. All three cottages are dog friendly, and you book direct with the owners.
+          If you're looking for accommodation near the Settle-Carlisle Railway, the station is at Garsdale Head and the holiday cottages are down in the dale. You won't be stepping off the train at the cottage door.
+
+          Our three self-catering holiday cottages are in Garsdale between [Sedbergh](/locations/sedbergh/) and Hawes. All three are dog friendly and you book direct with the owners. For Settle-Carlisle Railway days out from Garsdale, follow the A684 towards Hawes and turn up Coal Road to the station.
+
+          - [The Old Cart House](/properties/the-old-cart-house/) sleeps two, with roadside parking on the A684. You can check dates and book online, including single nights when available.
+          - [Roger Pot](/properties/roger-pot/) sleeps six and takes up to two dogs. Allow time for the gates on the quarter-mile farm track when you're catching a train. You can book online.
+          - [Farrier's Cottage](/properties/farriers-cottage/) sleeps six and has off-road parking for two cars. [Ask Phil about dates and directions](/properties/farriers-cottage/contact/) if you're meeting friends here.
+
+          > “We had great dog walks from Garsdale Station just after we arrived and from Dandra Garth in the morning.”
+          >
+          > *Liz Hunter, The Old Cart House, Google, September 2026*
+
+          > “A perfect stay at a lovely cottage, it had everything we needed, a great location and close to Sedbergh and Hawes”
+          >
+          > *Deborah, The Old Cart House, Airbnb, May 2026*
+
+          If you're arriving by train, see [getting here](/getting-here/) for the last part of the journey. The [Garsdale Station guide](/places/garsdale-station/) covers parking and getting between platforms.
   - type: cta
     button:
       text: View Our Cottages
@@ -115,6 +192,12 @@ blocks:
           - [Things To Do in Garsdale and the Yorkshire Dales](/things-to-do/)
 
           ## References
+
+          - [Settle-Carlisle Railway tickets and timetables](https://settle-carlisle.co.uk/plan-your-journey)
+          - [Northern N7 timetable, 13 December 2026 to 15 May 2027 (PDF)](https://www.northernrailway.co.uk/sites/default/files/templates/N7/2026-12-13-to-2027-05-15-1793358421.pdf)
+          - Northern's [Off-Peak tickets](https://www.northernrailway.co.uk/tickets/off-peak) and [Advance singles](https://www.northernrailway.co.uk/tickets/advance)
+          - [Northern's rules for dogs on trains](https://www.northernrailway.co.uk/travel/advice/can-you-take-dogs-trains)
+          - [Garsdale Station Shuttle winter timetable](https://www.dalesbus.org/uploads/1/1/3/9/113919127/lwb_garsdale.pdf)
 
           - Settle-Carlisle line - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Settle%E2%80%93Carlisle_line))
           - Settle-Carlisle Railway ([settle-carlisle.co.uk](https://settle-carlisle.co.uk/))
