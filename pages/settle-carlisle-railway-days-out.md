@@ -128,7 +128,10 @@ blocks:
     variant: info
     icon: hugeicons:information-circle
     name: Tickets and Timetables
-    content: Northern runs the regular trains on the Settle-Carlisle line. Compare the cost of a return with two singles for your dates. If you're walking, check whether your ticket lets you take a later train. Download your tickets before you leave the cottage.
+    content: |-
+          Northern runs the regular trains on the Settle-Carlisle line. For a day out, check the Off-Peak Day Return first. It can cost less than an Anytime return and still give you a choice of trains home.
+
+          For longer trips to Leeds or Carlisle, two Advance singles can be cheaper, but they tie you to the trains you book. If you're walking, check whether your ticket lets you take a later train. Download your tickets before you leave the cottage.
   - type: split-image
     content: |-
           ## Watching the Trains from Garsdale
@@ -191,6 +194,8 @@ blocks:
           ## References
 
           - [Settle-Carlisle Railway tickets and timetables](https://settle-carlisle.co.uk/plan-your-journey)
+          - [Northern N7 timetable, 13 December 2026 to 15 May 2027 (PDF)](https://www.northernrailway.co.uk/sites/default/files/templates/N7/2026-12-13-to-2027-05-15-1793358421.pdf)
+          - Northern's [Off-Peak tickets](https://www.northernrailway.co.uk/tickets/off-peak) and [Advance singles](https://www.northernrailway.co.uk/tickets/advance)
           - [Northern's rules for dogs on trains](https://www.northernrailway.co.uk/travel/advice/can-you-take-dogs-trains)
           - [Garsdale Station Shuttle winter timetable](https://www.dalesbus.org/uploads/1/1/3/9/113919127/lwb_garsdale.pdf)
 

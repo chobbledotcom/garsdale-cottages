@@ -64,7 +64,9 @@ blocks:
 
           [Northern](https://www.northernrailway.co.uk/stations/garsdale) puts the walk between platforms at more than 450 metres by road. Both have ramps, but the approach to platform 2 is steep and gravelly. Follow the road under the railway bridge to change sides, never the tracks.
 
-          The station is unstaffed, with a waiting room on each platform. Pete Shaw of the Friends of the Settle-Carlisle Line mentioned the station toilets in that July interview, but Northern lists none, so we wouldn't rely on them. If you need help boarding, [contact Passenger Assist](https://www.northernrailway.co.uk/accessibility-hub) before you set off.
+          The station is unstaffed, with a waiting room on each platform. If you need help boarding, [contact Passenger Assist](https://www.northernrailway.co.uk/accessibility-hub) before you set off.
+
+          The [station toilets](https://scrca.aire2eden.uk/location-summaries/structure-256680) are on the southbound platform, near Ruswarp. Pete Shaw of the Friends of the Settle-Carlisle Line described them in that July interview. Northern lists no toilets here, so check before you travel if you need to know they'll be open.
   - type: callout
     variant: info
     icon: hugeicons:information-circle
@@ -77,7 +79,7 @@ blocks:
           On weekdays the [113 winter timetable](https://www.dalesbus.org/uploads/1/1/3/9/113919127/lwb_garsdale.pdf) gives you a morning in Hawes and time for lunch. The bus uses different stops in the Market Place for the two journeys.
 
           - **To Hawes:** leave Garsdale Station at 09:35 and get off by the Market Hall at 09:51.
-          - **Back to Garsdale:** catch the 14:17 from Hawes Market Place by the [Board Inn](/places/board-inn-hawes/). It calls at Hardraw opposite the [Green Dragon](/places/green-dragon-inn-hardraw/) at 14:23 and reaches Garsdale Station at 14:35.
+          - **Back to Garsdale:** catch the 14:17 from Hawes Market Place by the [Board Inn](/places/board-inn-hawes/). It calls at Hardraw opposite the [Green Dragon](/places/green-dragon-inn-hardraw/) at 14:23 and The Moorcock at 14:33, reaching Garsdale Station at 14:35.
 
           If you're travelling on by train, compare the bus times with [Northern's departures](https://www.northernrailway.co.uk/stations/garsdale). We'd take an earlier bus rather than leave a few minutes to get to the platform. Check the [Little White Bus](https://www.littlewhitebus.co.uk/) timetable again for summer Sundays or if engineering work affects the Settle-Carlisle line.
 
