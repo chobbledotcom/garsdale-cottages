@@ -13,14 +13,14 @@ blocks:
     content: "# Grisedale: The Dale That Died"
   - type: markdown
     content: |-
-      Grisedale is a small valley branching north from Garsdale Head in Cumbria, between Sedbergh and Hawes in the Yorkshire Dales National Park. The Yorkshire Television film *The Dale That Died* gave the valley its nickname. Look for [Garsdale Station](/places/garsdale-station/) on your map as there's another Grisedale near Patterdale in the Lake District.
+      Grisedale is a small valley branching north from Garsdale Head in Cumbria, between Sedbergh and Hawes in the Yorkshire Dales National Park. For the Grisedale in Yorkshire Television's *The Dale That Died*, look for [Garsdale Station](/places/garsdale-station/) on your map rather than Patterdale in the Lake District. We're Garsdale Cottages, a cooperative of three independent owners with [self-catering holiday cottages](/properties/) a short drive down Garsdale from the foot of Grisedale.
 
-      We're Garsdale Cottages, a cooperative of three independent owners with self-catering [holiday cottages](/properties/) a short drive down Garsdale from the foot of Grisedale. For a first look into the valley, it's about two miles to Blake Mire and back from the station. If you want to see the old packhorse bridge at East Scale, allow time for a longer walk.
+      For a first look into the valley, it's about two miles to Blake Mire and back from the station. If you want to see the old packhorse bridge at East Scale, allow time for a longer walk.
   - type: markdown
     content: |-
       ## Grisedale and The Dale That Died
 
-      *The Dale That Died* was Barry Cockcroft's Yorkshire Television documentary about Joe Gibson, a former miner and Grisedale's last sheep farmer at the time. It went out on 21 October 1975. Joe worked Mouse Syke with help from his wife and son, and the film follows the family as the owner plans to sell the farm.
+      Barry Cockcroft's Yorkshire Television documentary *The Dale That Died* gave the valley its nickname. It went out on 21 October 1975 and followed Joe Gibson, a former miner and Grisedale's last sheep farmer at the time. Joe worked Mouse Syke with help from his wife and son, and the film follows the family as the owner plans to sell the farm.
 
       In [Sedbergh & District Lookaround](https://sedberghlookaround.org.uk/issues/393%20November%202020.pdf#page=26), Colin Cowperthwaite recalls helping Joe Gibson at Mouse Syke and appearing in the film himself. His family went to a friend's house in [Sedbergh](/locations/sedbergh/) to watch it because they couldn't get ITV at home.
 

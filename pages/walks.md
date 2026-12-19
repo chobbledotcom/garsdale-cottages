@@ -20,9 +20,9 @@ blocks:
     content: |-
           ## Walking from Garsdale
 
-          For three days of walks near Sedbergh and Garsdale, we'd start with the woods by Dandra Garth, climb Winder on the clearest day and leave a morning for Cautley Spout. There are marked walking routes from the door of our [holiday cottages](/properties/) in the Yorkshire Dales. For the Howgill Fells walks you'll want a lift or a car to [Sedbergh](/locations/sedbergh/) or Cautley.
+          For three days of walks near Sedbergh and Garsdale, we'd start with the woods by Dandra Garth, climb Winder on the clearest day and leave a morning for Cautley Spout. There are marked walking routes from the door of our [self-catering holiday cottages](/properties/) in the Yorkshire Dales National Park. For the Howgill Fells walks you'll want a lift or a car to [Sedbergh](/locations/sedbergh/) or Cautley.
 
-          We are Garsdale Cottages, three owners with self-catering holiday cottages in Garsdale, a valley in Cumbria inside the Yorkshire Dales National Park. The dale runs roughly seven miles along the A684 between Sedbergh and Hawes. Where you stay along it makes a difference to how far you walk before you reach the woods.
+          We are Garsdale Cottages, three owners with holiday cottages in Garsdale, a valley in Cumbria. The dale runs roughly seven miles along the A684 between Sedbergh and Hawes. Where you stay along it makes a difference to how far you walk before you reach the woods.
 
           If you're here for the [Yorkshire Three Peaks](/yorkshire-three-peaks/) or the long distance paths, you can use the Settle-Carlisle line for walks from the train. For a quiet morning close to home, we'd take the footpaths by the river.
   - type: markdown
@@ -136,7 +136,7 @@ blocks:
           - [Farrier's Cottage](/properties/farriers-cottage/) sleeps six in three bedrooms. Come in from the garden to the flagged utility room, with a washing machine and tumble dryer. There's a downstairs shower too. One well-behaved pet is welcome.
           - [The Old Cart House](/properties/the-old-cart-house/) sleeps two. It's a detached one-bedroom stone cottage with an electric fire, a washing machine and roadside parking for one car. You're welcome to bring one pet, a dog or a cat. For a single night between walks, check [last minute and one night stays](/last-minute-and-one-night-stays/) for one-night availability.
 
-          Roger Pot and Farrier's Cottage both have a woodburning stove and off-road parking. If you're meeting friends in separate cars, Farrier's Cottage has space for two. Compare the sleeping arrangements in our [cottages for groups of friends](/cottages-for-groups-of-friends/).
+          Roger Pot and Farrier's Cottage are both stone cottages with a woodburning stove and off-road parking. If you're meeting friends in separate cars, Farrier's Cottage has space for two. Compare the sleeping arrangements in our [cottages for groups of friends](/cottages-for-groups-of-friends/).
 
           ### Walks from Roger Pot and The Old Cart House
 
