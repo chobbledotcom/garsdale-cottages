@@ -74,7 +74,10 @@ blocks:
     content: |-
           ### A return trip to Hawes
 
-          On a weekday the [113 winter timetable](https://www.dalesbus.org/uploads/1/1/3/9/113919127/lwb_garsdale.pdf) gives you a morning in Hawes and time for lunch. The 09:35 from Garsdale Station reaches Hawes Market Hall at 09:51. For the return, walk to the [Board Inn](/places/board-inn-hawes/) for the 14:17, due back at the station at 14:35.
+          On weekdays the [113 winter timetable](https://www.dalesbus.org/uploads/1/1/3/9/113919127/lwb_garsdale.pdf) gives you a morning in Hawes and time for lunch. The bus uses different stops in the Market Place for the two journeys.
+
+          - **To Hawes:** leave Garsdale Station at 09:35 and get off by the Market Hall at 09:51.
+          - **Back to Garsdale:** catch the 14:17 from Hawes Market Place by the [Board Inn](/places/board-inn-hawes/). It calls at Hardraw opposite the [Green Dragon](/places/green-dragon-inn-hardraw/) at 14:23 and reaches Garsdale Station at 14:35.
 
           If you're travelling on by train, compare the bus times with [Northern's departures](https://www.northernrailway.co.uk/stations/garsdale). We'd take an earlier bus rather than leave a few minutes to get to the platform. Check the [Little White Bus](https://www.littlewhitebus.co.uk/) timetable again for summer Sundays or if engineering work affects the Settle-Carlisle line.
 
@@ -107,7 +110,9 @@ blocks:
 
           ### The signal box and turntable
 
-          The [signal box](https://scrca.aire2eden.uk/location-summaries/structure-256700) came into use on 10 July 1910, replacing two earlier boxes. In 1932 the station name changed from “Hawes Junction and Garsdale” to “Garsdale”. The branch closed to all traffic in 1959 and the [Keighley and Worth Valley Railway](https://kwvr.co.uk/visiting-the-kwvr/stations/keighley-station/) acquired the turntable in 1990.
+          The [signal box](https://scrca.aire2eden.uk/location-summaries/structure-256700) came into use on 10 July 1910, replacing two earlier boxes. In 1932 the station name changed from “Hawes Junction and Garsdale” to “Garsdale”. The branch closed to all traffic in 1959.
+
+          The [turntable](https://scrca.aire2eden.uk/location-summaries/structure-256850) left Garsdale in February 1989. The [Keighley and Worth Valley Railway](https://kwvr.co.uk/visiting-the-kwvr/stations/keighley-station/) has used it at Keighley since 1990.
 
           Today Northern runs the regular trains from Leeds to Carlisle. The Settle-Carlisle line runs about 73 miles, crosses [Ribblehead Viaduct](/places/ribblehead-viaduct/) and climbs to over 1,100 feet at Ais Gill. Steam trains are special excursions.
 

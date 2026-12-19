@@ -4,7 +4,7 @@ header_text: Ruswarp and the Settle-Carlisle
 layout: base
 subtitle: The Border Collie who helped save a railway
 meta_title: Ruswarp and the Settle-Carlisle Railway | Garsdale Station near Sedbergh
-meta_description: Ruswarp the Border Collie helped save the Settle-Carlisle railway from closure. His statue at Garsdale Station near Sedbergh marks his loyalty to Graham Nuttall.
+meta_description: Ruswarp the Border Collie helped save the Settle-Carlisle railway. His statue at Garsdale Station near Sedbergh honours his loyalty to Graham Nuttall.
 blocks:
   - type: image-background
     parallax: true

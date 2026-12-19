@@ -28,7 +28,9 @@ blocks:
     content: |-
           ## Three days out from Garsdale Station with return trains
 
-          These are examples from [Northern's N7 timetable](https://www.northernrailway.co.uk/stations/garsdale) for **13 December 2026 to 15 May 2027**. The times start and finish at Garsdale Station. Allow extra time for the drive up the dale and for getting to the right platform.
+          These are examples from [Northern's N7 timetable](https://www.northernrailway.co.uk/stations/garsdale) for **13 December 2026 to 15 May 2027**. The timetable usually changes in May and December.
+
+          The times start and finish at Garsdale Station. Allow extra time for the drive up the dale and for getting to the right platform.
 
           | Day out | Train times |
           | --- | --- |
@@ -80,7 +82,7 @@ blocks:
 
           Horton-in-Ribblesdale is the next station, the traditional start of the Yorkshire Three Peaks and the foot of Pen-y-ghent. Settle, about half an hour from Garsdale, is the first sizeable town, with a market on Tuesdays, independent shops and cafes.
 
-          For the [Settle to Stainforth](/places/settle-to-stainforth/) walk we'd get an earlier train than the lunchtime one. Trains carry on through Skipton to Leeds, about an hour and a half from Garsdale.
+          For a walk up to the limestone scars above Settle, we'd get an earlier train than the lunchtime one. The [Settle to Stainforth](/places/settle-to-stainforth/) route takes you beneath Attermire Scar and back along the River Ribble. Trains carry on through Skipton to Leeds, about an hour and a half from Garsdale.
     figure_src: /images/places/ribblehead-viaduct.jpg
     figure_alt: Ribblehead Viaduct on the Settle-Carlisle Railway, two stops south of Garsdale Station
     reverse: false
