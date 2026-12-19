@@ -50,7 +50,12 @@ blocks:
     content: "# Bainbridge Vets, Askrigg"
   - type: split-html
     reverse: true
-    content: Bainbridge Vets is a small veterinary practice based in Askrigg in Wensleydale, around fifteen minutes' drive from Garsdale over the A684. The practice is the closer of the two main local vets for guests staying in Garsdale with a dog, particularly in the eastern half of the dale, with Farm Gate Vets in Hawes the alternative on the Hawes side. Useful to have noted before travelling, since Garsdale itself has no vet or surgery, and the dale's remoteness means a short drive is unavoidable if a pet is taken ill during a stay. Speak to your cottage owner if you are unsure which to use - they will know the current arrangements.
+    content: |-
+          Bainbridge Vets is at Station Surgery in Askrigg, in Wensleydale. If your pet needs emergency treatment while you're on holiday in Garsdale, ring [01969 650263](tel:01969650263) before you set off and ask which surgery to go to.
+
+          For Askrigg, take the A684 east from Garsdale through Hawes. [Bainbridge Vets asks visitors](https://bainbridgevets.co.uk/services/pets/) to bring any medicine their dog's taking and the contact details for their usual vet.
+
+          If you're on the Sedbergh side of Garsdale, [Farm Gate Vets](https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets%20Sedbergh&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I) is at 14 Long Lane in Sedbergh, in the opposite direction from Hawes. Ring [015396 20335](tel:01539620335) first.
     figure_html: "{% include \"business-details.html\", place_slug: \"bainbridge-vets-askrigg\" %}"
   - type: split-image
     content: |-
@@ -74,7 +79,7 @@ blocks:
     content: |-
           ## See Also
           
-          - [Farm Gate Vets, Sedbergh](/places/farm-gate-vets-hawes/) - the nearer option if you are based in Garsdale
+          - [Farm Gate Vets, Sedbergh](https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets%20Sedbergh&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I) - directions on Google Maps
           - [Dog-friendly holiday cottages in Garsdale](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) - if you're bringing the dog
           - [The White Hart Inn, Hawes](/places/white-hart-inn-hawes/) - pub in Hawes, on the way to Askrigg
           - [Muker and Upper Swaledale](/places/muker-village/) - the dale east of Hawes, towards Askrigg

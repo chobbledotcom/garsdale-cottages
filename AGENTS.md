@@ -25,6 +25,12 @@ The known failure mode of applying a voice like this is quietly deleting the key
 
 Target keywords this site ranks for (preserve and use naturally - this is not exhaustive): holiday cottage / holiday cottages, self-catering, Garsdale, Yorkshire Dales / Yorkshire Dales National Park, Sedbergh, Hawes, dog friendly / pet friendly, sleeps six, woodburning stove, stone cottage, walks, red squirrels, Settle-Carlisle, Garsdale Station, book direct, plus the property name on every property page.
 
+## Which places get a page?
+
+Only add a standalone `places/` page for a tourist attraction. Would someone staying in Garsdale plan a day out or a walk around it? What can we tell them about the visit that a map pin can't? A waterfall with a route from the dale or a castle with a visitor trail can pass both tests. A search ranking or a Google listing alone can't.
+
+Put practical services such as vets, pharmacies, cash machines and petrol stations in the relevant guest or area guide instead. Link the name to the verified Google Maps listing for the right branch. Don't turn the local area map into a business directory.
+
 ## The trap to avoid
 
 Plain-spoken northern voices are mostly people **talking**, spontaneously. Their rhetorical patterns - punchy fragments, lists of three with a comic third, deflating one-liners - work because they're spoken, not written. Lift those patterns straight into website copy and you've turned spontaneous wit into ad copy. You can hear the agency.

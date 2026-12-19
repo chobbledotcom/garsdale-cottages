@@ -27,7 +27,6 @@ const CATEGORY_BY_TYPE = {
 // Per-slug overrides: services and walk/area pages with a more specific category
 const CATEGORY_BY_SLUG = {
   "bainbridge-vets-askrigg": "vet",
-  "farm-gate-vets-hawes": "vet",
   "central-dales-pharmacy-hawes": "pharmacy",
   "jhoots-pharmacy-sedbergh": "pharmacy",
   "dt-close-sedbergh": "gas_station",

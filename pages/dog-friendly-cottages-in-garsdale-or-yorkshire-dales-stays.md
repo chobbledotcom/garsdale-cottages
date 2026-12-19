@@ -1,6 +1,9 @@
 ---
 name: Dog-Friendly Holiday Cottages in Garsdale and near Sedbergh
 subtitle: Dog Friendly Cottage
+redirect_from:
+  - /places/farm-gate-vets-hawes/
+  - /guide/your-local-area-guide-to-getting-about-walking-sho/farm-gate-vets/
 meta_title: Dog-Friendly Cottages in Garsdale, Sedbergh, Yorkshire Dales
 meta_description: Pet-friendly holiday cottages in Garsdale, near Sedbergh in the Yorkshire Dales. Doorstep walks, dog-friendly pubs, cottages sleeping 2 to 6. Book direct.
 blocks:
@@ -204,15 +207,15 @@ blocks:
 
           If your dog needs a vet, ring before you set off from Garsdale, especially out of hours. The vet may need to send you to a different surgery.
 
-          - **Farm Gate Vets** is at 14 Long Lane, Sedbergh, LA10 5AH. Ring [015396 20335](tel:01539620335).
+          - **[Farm Gate Vets](https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets%20Sedbergh&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I)** is at 14 Long Lane, Sedbergh, LA10 5AH. Ring [015396 20335](tel:01539620335).
           - **Bainbridge Vets** is at Station Surgery, Askrigg, DL8 3BJ, beyond Hawes in Wensleydale. Ring [01969 650263](tel:01969650263).
     figure_items:
           - icon: hugeicons:stethoscope
             text: Bainbridge Vets, Askrigg
             url: /places/bainbridge-vets-askrigg/
-          - icon: hugeicons:first-aid-kit
-            text: Farm Gate Vets, Sedbergh
-            url: https://www.farmgatevets.com/companion/companion-practices.aspx
+          - icon: hugeicons:maps-location-01
+            text: Farm Gate Vets, Sedbergh on Google Maps
+            url: https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets%20Sedbergh&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I
     reverse: true
   - type: split-image
     content: |-

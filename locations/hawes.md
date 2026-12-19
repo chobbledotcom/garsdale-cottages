@@ -49,7 +49,9 @@ blocks:
 
           [Hardraw Force](/places/hardraw-force/), England's highest single-drop waterfall, is reached through the grounds of the [Green Dragon Inn](/places/green-dragon-inn-hardraw/) at Hardraw just outside town, with [Cotter Force](/places/cotter-force/) and [Aysgill Force](/places/aysgill-force/) also on the waterfall walks from Hawes.
 
-          North of town the Buttertubs Pass climbs over to Swaledale, on the way to [Muker](/places/muker-village/), and [Askrigg](/places/askrigg-village/) sits east along Wensleydale. There is a vet in town at [Farm Gate Vets](/places/farm-gate-vets-hawes/) and a pharmacy at [Central Dales Pharmacy](/places/central-dales-pharmacy-hawes/) on Market Place.
+          North of town the Buttertubs Pass climbs over to Swaledale, on the way to [Muker](/places/muker-village/), and [Askrigg](/places/askrigg-village/) sits east along Wensleydale.
+
+          In Hawes you'll find [Central Dales Pharmacy](/places/central-dales-pharmacy-hawes/) on Market Place. If you're heading back through Garsdale with a dog and need a vet, [Farm Gate Vets](https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets%20Sedbergh&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I) is on Long Lane in Sedbergh, not in Hawes. Ring [015396 20335](tel:01539620335) before you set off.
     figure_src: /images/places/hardraw-force.jpg
     figure_alt: Hardraw Force, England's highest single-drop waterfall, near Hawes
     reverse: false
