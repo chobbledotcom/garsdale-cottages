@@ -91,8 +91,8 @@ review_link:
   text: Leave a Review
   href: /properties/the-old-cart-house/leave-review/
 meta_title: The Old Cart House | Holiday Cottage near Sedbergh, Garsdale
-meta_description: Book direct online at The Old Cart House, a holiday cottage for couples in Garsdale
-  near Sedbergh. Enjoy one-night stays under Yorkshire Dales dark skies.
+meta_description: The Old Cart House, Garsdale, Sedbergh. Detached Yorkshire Dales holiday cottage
+  for couples. Countryside views, dark skies, one-night stays. Book direct online
 locations:
 - locations/dent.md
 blocks:

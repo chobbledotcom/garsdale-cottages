@@ -4,7 +4,7 @@ header_text: Dark Skies in Garsdale
 layout: base
 subtitle: Stargazing from our holiday cottages in the Yorkshire Dales
 meta_title: "Stargazing Holidays: Dark Skies in Garsdale, Yorkshire Dales"
-meta_description: Go stargazing under dark skies in Garsdale near Sedbergh. Look for the Milky Way from our holiday cottages in the Yorkshire Dales National Park.
+meta_description: Stargazing from our holiday cottages in Garsdale near Sedbergh, Yorkshire Dales National Park. Dark skies, no street lighting, Baugh Fell and the Milky Way.
 blocks:
   - type: image-background
     parallax: true

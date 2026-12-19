@@ -66,8 +66,8 @@ gallery:
 - /images/properties/farriers-cottage/a-river-flowing-through-a-landscape-with-bare-and-leafy-tree.jpeg
 - /images/properties/farriers-cottage/a-stone-railway-viaduct-crossing-grassy-fields-under-a-blue-.jpeg
 meta_title: Farrier's Cottage | Holiday Cottage near Sedbergh, Garsdale
-meta_description: Farrier's Cottage in Garsdale, Yorkshire Dales. Dog friendly stone cottage near
-  Sedbergh and Hawes. Sleeps six, with a woodburning stove and dark skies.
+meta_description: Farrier's Cottage, Garsdale, Yorkshire Dales. Dog friendly three bedroom stone cottage
+  near Sedbergh & Hawes. Sleeps six, woodburning stove, views & dark skies.
 order: 2
 review_link:
   text: Leave a Review

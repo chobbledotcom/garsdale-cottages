@@ -87,8 +87,8 @@ review_link:
   text: Leave a Review
   href: /properties/roger-pot/leave-review/
 meta_title: Roger Pot | Holiday Cottage near Sedbergh, Garsdale | Sleeps Six, Book Direct
-meta_description: 'Book direct at Roger Pot, a pet-friendly holiday cottage in Garsdale near Sedbergh, Cumbria.
-  It sleeps six, with a woodburning stove and garden stargazing.'
+meta_description: Roger Pot, Garsdale near Sedbergh, Cumbria. Detached pet-friendly holiday cottage,
+  sleeps six. Countryside views, dark skies, woodburning stove. Book direct.
 order: 0
 locations:
 - locations/garsdale.md
