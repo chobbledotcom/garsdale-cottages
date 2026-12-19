@@ -130,9 +130,22 @@ blocks:
 
     Outside, the enclosed garden has a table and chairs for eating outdoors. The property
     sits within 4 acres of land, and guests have access to a stretch of the river
-    for paddling or fishing. This is also good territory for spotting [red squirrels](/red-squirrels-in-garsdale/),
-    since Garsdale is one of England''s last strongholds for reds, as well as roe deer, brown hares
-    and a wide range of [birds](/garsdale-wildlife/).
+    for paddling or fishing. Look for [red squirrels](/red-squirrels-in-garsdale/)
+    in the trees below Roger Pot. Garsdale is one of England''s remaining strongholds for reds.
+
+
+    ### Bird watching by the River Clough
+
+
+    If you stand well back from the water and watch the stones, you might see a dipper
+    bobbing up and down. Look for a white bib against the dark water. Our
+    [bird watching guide](/bird-watching-properties/) has film of two mallards
+    making their way up a waterfall on the Clough.
+
+
+    Ask Paul or Karen about the bank after heavy rain. When the river''s up,
+    you can sit in the window seat in the twin room instead. There are roe deer,
+    brown hares and a wide range of [birds](/garsdale-wildlife/) in the dale.
 
 
     ### Stargazing from Roger Pot
