@@ -94,7 +94,7 @@ blocks:
 
           The ground's uneven in places. We'd come back the same way rather than walking along the main road without a pavement.
 
-          [Dandrymire Viaduct, also called the Moorcock Viaduct](https://scrca.aire2eden.uk/location-summaries/structure-257050), carries the Settle-Carlisle line over the peat at Garsdale Head. It's 50 feet high and 227 yards long. Look for the two thicker piers that divide the 12 arches into three groups of four.
+          [Dandrymire Viaduct, also called the Moorcock Viaduct](https://scrca.aire2eden.uk/location-summaries/structure-257050), carries the Settle-Carlisle line over the peat at Garsdale Head in the Yorkshire Dales. It's 50 feet high and 227 yards long. Look for the two thicker piers that divide the 12 arches into three groups of four.
 
           You can see the viaduct from [Mount Zion Chapel](/places/mount-zion-chapel-garsdale-head/), also known as [Hawes Junction Chapel](https://www.nationalchurchestrust.org/church/hawes-junction-chapel-garsdale-head). The same contractors built the station and Mount Zion Chapel. Reuben Alton laid the foundation stone on 1 May 1876, the day the Settle-Carlisle line opened to passenger trains.
     figure_src: /images/properties/farriers-cottage/a-stone-railway-viaduct-crossing-grassy-fields-under-a-blue-.jpeg
