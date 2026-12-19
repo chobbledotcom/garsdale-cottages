@@ -153,13 +153,28 @@ blocks:
     shows you how to check when the Moon sets and whether the cloud might clear.
 
 
+    ### The woodpecker at The Old Cart House
+
+
+    A great spotted woodpecker comes for the peanuts. You can see
+    [a photograph of it on the feeder](/bird-watching-properties/) by the gate.
+    If you''re watching from the cottage, look for the big white patch on each shoulder
+    and the red under its tail.
+
+
+    Guests have seen [red squirrels](/red-squirrels-in-garsdale/) in the garden
+    and there are trees along the riverbanks opposite the cottage where you can look
+    for them too. Take care crossing the road. For a longer outing, the
+    [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) near
+    Hawes has a woodland viewing area. Book the bus or a parking space before you go.
+
+
     ### Walks and days out
 
 
     [Walks start from the door](/walks/), with the Pennine Bridleway and Dales Way
-    both nearby, and there are marked footpaths through the dale. The riverbanks opposite
-    the cottage are a good spot for [red squirrels](/red-squirrels-in-garsdale/),
-    and you may also see roe deer, brown hares and a wide range of [birds](/garsdale-wildlife/).
+    both nearby, and there are marked footpaths through the dale. You may also see
+    roe deer, brown hares and a wide range of [birds](/garsdale-wildlife/).
 
 
     Sedbergh (6.4 miles) has independent bookshops, craft shops, [pubs and cafes](/eating-and-drinking-in-garsdale/),

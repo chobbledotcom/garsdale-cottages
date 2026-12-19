@@ -33,37 +33,90 @@ blocks:
     content: "# Snaizeholme [Red Squirrel](/red-squirrels-in-garsdale/) Trail"
   - type: split-html
     reverse: true
-    content: The Snaizeholme [Red Squirrel](/red-squirrels-in-garsdale/) Trail, near Hawes, is one of seventeen designated Red Squirrel Refuges in northern England. It is a managed woodland area with feeding stations and hides, making it a reliable place to see reds if you want a guaranteed sighting during a stay in the Dales. The trail is about a twenty-minute drive from Garsdale. The woodland is managed specifically for [red squirrels](/red-squirrels-in-garsdale/) as a buffer against the grey squirrel advance that has displaced reds across most of England, with fewer than 30,000 red squirrels thought to survive today, most of them in the north. Garsdale itself sits within what conservationists call a core area for red squirrels, sometimes referred to as the Greenfields Stronghold, so reds can often be seen from the cottage gardens and on local walks - Snaizeholme is the back-up if nature doesn't oblige.
+    content: |-
+          The Snaizeholme [Red Squirrel](/red-squirrels-in-garsdale/) Trail near Hawes is a 2.5 mile circular walk through the Widdale Red Squirrel Reserve. Allow 40 minutes to walk to the woodland viewing area from Mirk Pot and at least 45 minutes to get back, plus the time you spend watching for [red squirrels](/red-squirrels-in-garsdale/).
+
+          Before you leave Garsdale, book one of the two parking spaces or arrange a lift on the Little White Bus from Hawes. The drive from Garsdale takes about twenty minutes in good conditions. The bus drops you at the start of the walk, not at the feeder.
+
+          The clearing gives you a good view of the branches around the feeder. Red squirrels come and go as they please, so even here you can miss them.
     figure_html: "{% include \"business-details.html\", place_slug: \"snaizeholme-red-squirrel-trail\" %}"
   - type: markdown
     content: |-
-          ## How the Red Squirrel Reserve Started
-          
-          Snaizeholme is a small side valley off Widdale, a few miles south-west of Hawes at the top of Wensleydale, and the woodland there is part of the Widdale Red Squirrel Reserve. Many of the trees were planted by Hugh and Jane Kemp, who bought the derelict hill farm at Mirk Pot in the 1960s and planted it with Christmas trees. As the conifers grew, red squirrels moved in for the cones, and the farm was later turned into a red squirrel refuge with help from the Forestry Commission and Defra. The Yorkshire Dales National Park Authority worked with the landowners to put in a public viewing area with feeders, because red squirrels are hard to spot in thick spruce woodland unless something draws them out.
-          
           ## Getting to Snaizeholme
-          
-          Parking is the awkward part. There is no car park at Snaizeholme, the road is narrow and serves several private properties, and there are only two parking spaces at the red squirrel trail, which have to be booked in advance through the National Park Centre at the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) in Hawes. Please do not park on the verges or in gateways, because farmers need them.
-          
-          The easier way in is the Little White Bus, a community bus from Hawes that will drop you at the top of the track to the trail on its Snaizeholme run. From the drop-off it is a circular walk of about 2.5 miles to the red squirrel viewing area and back, and it takes around forty minutes to walk in from Mirk Pot. The track is rough in places and can be muddy, so wear boots. There are no toilets or cafe at Snaizeholme, so use the facilities in Hawes first. There is a donation box at the viewing area, which goes towards the feeders.
-          
+
+          ### Booking a parking space
+
+          Ring the [Hawes National Park Visitor Centre](https://www.yorkshiredales.org.uk/visit/plan-your-visit/national-park-visitor-centres/hawes-visitor-centre) at the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) on [01969 666210](tel:01969666210) before you set out. Ask about the two spaces for the Snaizeholme Red Squirrel Trail and where to meet the path. Both spaces need booking in advance.
+
+          From the B6255, Snaizeholme Road runs for about two miles along a rough single-track road with few passing places. There isn't a public car park at the trail. People live and farm along here, so leave the gateways, passing places and verges clear.
+
+          The [Woodland Trust's Snaizeholme Estate](https://www.woodlandtrust.org.uk/visiting-woods/snaizeholme-estate) is next door. Directions to the estate from the Pennine Bridleway won't bring you to the start of the Red Squirrel Trail.
+
+          ### Taking the Little White Bus from Hawes
+
+          If you're staying in Garsdale, allow for the nine miles to Hawes as well as the bus journey. Use the toilets at the museum before you leave. There are no toilets or cafés at the viewing area.
+
+          - Check the [Little White Bus](https://littlewhitebus.co.uk/red-squirrels/) for the service on your date or ring [01969 667400](tel:01969667400) during office hours. Ask about the return trip when you book.
+          - Meet the bus at the Dales Countryside Museum. Confirm the pick-up time and place with the driver before you get off at Snaizeholme.
+          - In bad weather the bus may have to stop short of the usual drop-off. Ask how much walking that adds before you decide to carry on.
+  - type: split-image
+    content: |-
+          ## Walking the Red Squirrel Trail from Mirk Pot
+
+          The viewpoint is about a mile from the start. From the top of the track towards Mirk Pot House, take the signed path down the steps before you reach the house. The descent is steep and the path along the woodland edge can be very muddy. Wear boots with a good grip.
+
+          At the clearing, settle down quietly and watch the trees as well as the feeder. There's a donation box to help pay for food for the red squirrels.
+
+          To finish the circuit, follow the footpath through the wood, across the forest track and over the field to Stone Gill Foot. The track climbs steeply to a cattle grid and the road. The steps, uneven ground and climb make this a difficult outing with a pushchair.
+    figure_src: /images/places/snaizeholme-red-squirrel-trail.jpg
+    figure_alt: Red squirrel with its nose down in the moss at Snaizeholme
+    figure_caption: Watch the ground below the feeder as well as the branches in the clearing.
+    reverse: true
+  - type: markdown
+    content: |-
+          ### How long can you spend watching red squirrels at Snaizeholme?
+
+          If you have two hours between getting off the bus and being picked up, the walking times leave 35 minutes at most for watching red squirrels, taking photographs and any stops on the way. Allow extra time in mud. If you're walking slowly, agree a later return first or come another day.
+
+          ## How the Red Squirrel Reserve Started
+
+          Snaizeholme is a side valley off Widdale, south-west of Hawes at the top of Wensleydale. Hugh and Jane Kemp bought Mirk Pot Woods in 1967 and planted Christmas trees. As the conifers grew and began producing cones, red squirrels moved in.
+
+          It's hard to see red squirrels high up in thick spruce woodland. The Yorkshire Dales National Park Authority and local landowners made a public viewing area in a clearing in the Widdale Red Squirrel Reserve. Across northern England, [17 forest reserves and their surrounding buffer zones](https://rsne.org/conservation-and-strongholds/) form strongholds for red squirrels.
+
           ## Tips for Seeing Red Squirrels
           
-          Early morning and late afternoon are usually the busiest times at the feeders, and autumn is particularly good because the squirrels are out collecting and burying food for the winter. Once you are at the viewing area, sit still and keep quiet for a while, as they tend to come back to the feeders once people settle down. Binoculars help, and a camera with a decent zoom is worth bringing. Red squirrels moult into thicker coats with ear tufts over the winter, so they look quite different in January from how they look in August.
+          Early morning and late afternoon are worth trying if your travel arrangements allow. In autumn watch for red squirrels taking food away to bury. In winter look for the long tufts on their ears. The coat can be quite dark by January.
+
+          Bring binoculars or a camera with a zoom lens and give other people a clear view. Please don't put food out, move the feeder or go into the woodland after a squirrel.
           
           ## Visiting Snaizeholme with a Dog
           
-          All three of our Garsdale holiday cottages are dog friendly, and the walk in to Snaizeholme is fine with a dog on a lead. Keep the dog on a short lead and calm at the viewing area itself, because a dog sniffing round the feeders is the quickest way to send every squirrel up the nearest tree. There are sheep in the fields on the way in as well. If your dog is likely to bark or pull, it can be easier for one person to wait with it a little way back while the others watch.
+          The Little White Bus advises against bringing dogs because they can deter red squirrels. If you do take a dog to Snaizeholme, keep it on a short lead, well away from the feeder and the sheep in the fields. Check the latest signs when you arrive.
+
+          All three Garsdale holiday cottages are dog friendly. If your dog struggles to sit quietly, one of our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) might suit you better. Check the owner's arrangements before planning any time away from the dog.
           
           ## Red Squirrels Closer to Home
           
-          Snaizeholme is the reliable option, but you do not have to drive anywhere to see red squirrels from our cottages. Garsdale is in the core area for reds around Sedbergh, and they are regularly seen in the woods by Dandra Garth, along the River Clough and in the cottage gardens, where they come to the feeders. Our [red squirrels in Garsdale](/red-squirrels-in-garsdale/) page has the best local spots and how to report a sighting. A trip to Snaizeholme also goes well with a visit to the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) in Hawes, which is only a few miles away.
+          If the parking spaces are taken or you can't manage the steps, you can still look for red squirrels in Garsdale near Sedbergh. Try the woodland beside Dandra Garth and the trees along the River Clough from a public path. Our guide to [red squirrels in Garsdale](/red-squirrels-in-garsdale/) has local walks and advice on reporting sightings.
+
+          > “Even saw a red squirrel in the garden.”
+          >
+          > Helen Keefe, [The Old Cart House](/properties/the-old-cart-house/), Google, 4 May 2026
+
+          If you're going into Hawes after the Snaizeholme Red Squirrel Trail, check the opening times at [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) before setting off.
   - type: items
     collection: properties
     intro_content: |-
           ## Stay Near Snaizeholme [Red Squirrel](/red-squirrels-in-garsdale/) Trail
           
-          We have three [holiday cottages](/properties/) in Garsdale you can use as a base for visiting Snaizeholme Red Squirrel Trail.
+          Our three [holiday cottages](/properties/) in Garsdale have different arrangements for getting out and back with wet walking gear.
+
+          - [The Old Cart House](/properties/the-old-cart-house/) sleeps two and has roadside parking for one car. The patio is down stone steps from the bedroom or round the side through the ginnel.
+          - [Roger Pot](/properties/roger-pot/) sleeps six. Allow time for the gates on the 400 metre single-track approach if you're meeting a bus in Hawes. Check Paul's texting arrangements before you drive down.
+          - [Farrier's Cottage](/properties/farriers-cottage/) sleeps six. You can take muddy boots straight into the utility room through the back door. There's off-road parking for two cars.
+
+          Book direct online at The Old Cart House or Roger Pot. For Farrier's Cottage, [ask Phil about your dates](/properties/farriers-cottage/contact/). Book transport or parking for the Snaizeholme Red Squirrel Trail separately.
   - type: markdown
     content: |-
           ## See Also
@@ -80,5 +133,6 @@ blocks:
           - Snaizeholme Red Squirrel Trail - Welcome to Yorkshire ([yorkshire.com](https://www.yorkshire.com/walkshire/snaizeholme-red-squirrel-trail/))
           - Snaizeholme Estate and parking - Woodland Trust ([woodlandtrust.org.uk](https://www.woodlandtrust.org.uk/visiting-woods/snaizeholme-estate/))
           - Red squirrels - Little White Bus ([littlewhitebus.co.uk](https://littlewhitebus.co.uk/red-squirrels/))
+          - [Hugh and Jane Kemp and the Christmas trees at Mirk Pot, BBC News](https://www.bbc.co.uk/news/articles/cgmexkw8923o)
 is_business: false
 ---

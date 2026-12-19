@@ -154,11 +154,25 @@ blocks:
     ### Walks and wildlife in Garsdale
 
 
-    It is quiet country round here, with [walks in every direction](/walks/) - up onto
-    the fells, along the River Clough, or over towards [Grisedale](/grisedale/), the
-    neighbouring valley known as "The Dale That Died". The riverbanks nearby are one
-    of the better places in England to see [red squirrels](/red-squirrels-in-garsdale/),
-    and guests regularly report rabbits on the lawn, roe deer, and plenty of [birds](/garsdale-wildlife/).
+    Guests at Farrier''s Cottage have seen rabbits on the lawn, roe deer and plenty
+    of [birds](/garsdale-wildlife/). On a wet morning you can watch the garden
+    from the two chairs just inside the French doors.
+
+
+    There are [walks in every direction](/walks/), up onto the fells, along the
+    River Clough or over towards [Grisedale](/grisedale/), the neighbouring valley
+    known as "The Dale That Died". Look in the trees along the riverbanks for
+    [red squirrels](/red-squirrels-in-garsdale/) and stay on the public paths.
+
+
+    If you fancy an evening out with the binoculars in spring or early summer,
+    try [looking for short-eared owls in Grisedale](/bird-watching-properties/).
+    The walk from Garsdale Station to Blake Mire and back is about two miles.
+    Allow time to get back over the stiles in daylight. You can come in through
+    the back door and leave wet boots in the utility room.
+
+
+    ### Days out from Farrier''s Cottage
 
 
     Sedbergh (7 miles) is the nearest town, known for its bookshops, and it has [pubs,
