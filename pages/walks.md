@@ -20,20 +20,18 @@ blocks:
     content: |-
           ## Walking from Garsdale
 
-          For three days of walks near Sedbergh and Garsdale, we'd start with the woods by Dandra Garth, climb Winder on the clearest day and leave a morning for Cautley Spout. There are marked walking routes from the door of our [self-catering holiday cottages](/properties/) in the Yorkshire Dales National Park. For the Howgill Fells walks you'll want a lift or a car to [Sedbergh](/locations/sedbergh/) or Cautley.
+          At Garsdale Cottages we have three independently owned [self-catering holiday cottages](/properties/) in Garsdale, a valley in Cumbria on the A684 between [Sedbergh](/locations/sedbergh/) and Hawes in the Yorkshire Dales National Park. For three days of walks near Sedbergh and Garsdale, we'd combine walks from the door with Winder in the Howgill Fells and one of our favourite waterfall walks, Cautley Spout. Stay a week and you can use the Settle-Carlisle line for walks from the train to the [Yorkshire Three Peaks](/yorkshire-three-peaks/) or a stretch of the long distance paths.
 
-          We are Garsdale Cottages, three owners with holiday cottages in Garsdale, a valley in Cumbria. The dale runs roughly seven miles along the A684 between Sedbergh and Hawes. Where you stay along it makes a difference to how far you walk before you reach the woods.
-
-          If you're here for the [Yorkshire Three Peaks](/yorkshire-three-peaks/) or the long distance paths, you can use the Settle-Carlisle line for walks from the train. For a quiet morning close to home, we'd take the footpaths by the river.
+          Garsdale runs roughly seven miles along the A684. The walking routes from the door of our holiday cottages vary, so ask your owner which footpaths to take for a quiet morning by the river. For the Howgill Fells walks you'll want a lift or a car to Sedbergh or Cautley.
   - type: markdown
     content: |-
           ## Three days walking in the Howgills and Garsdale
 
-          1. **From the door: Dandra Garth.** Ask your owner for the approach from your cottage. From the village take the bridleway through the woods and turn back at the gate on the far side. If you only have an hour before tea, spend it in the woods rather than starting up Rise Hill.
+          1. **From the door: a short walk near your cottage.** Ask your owner about the approach to Dandra Garth and any stretches on the road. If you're setting off from the village, take the bridleway through the woods and turn back at the gate before the steep, boggy ground on the way to Rise Hill.
           2. **Drive to Sedbergh: Winder.** Allow 1½ to 2½ hours for the 3.4-mile circuit with 350 metres of climbing. You can see right out to Morecambe Bay on a clear day and be back in Main Street for lunch. For a full fell day instead, take the 8-mile route to The Calf in the [Howgill Fells](/places/howgill-fells/).
-          3. **Drive to Cautley: [Cautley Spout](/places/cautley-spout/).** Walk in from the Cross Keys and come back the same way. The 2-mile return walk below the waterfall gives you a view of the whole hillside. From the steep path up beside the water you see much less of it at once.
+          3. **Drive to Cautley: [Cautley Spout](/places/cautley-spout/).** Allow about 2 to 2½ miles there and back from the Cross Keys to see the waterfall from below. Return the same way, without climbing the steep path beside the falls.
 
-          If the cloud's down on Winder, we'd go round the bookshops in Sedbergh and drive out to [Farfield Mill](/places/farfield-mill-sedbergh/) for the weaving and exhibitions. Check [opening days](https://www.farfieldmill.org/visit/) first. You pass the turning on the way back to Garsdale.
+          If the cloud's down on Winder, we'd go round the bookshops in Sedbergh and drive out to [Farfield Mill](/places/farfield-mill-sedbergh/) for the weaving and exhibitions. You pass the turning on the way back to Garsdale. The mill closes on Tuesdays, so [check opening times](https://www.farfieldmill.org/visit/) before you go.
   - type: split-image
     content: |-
           ## Seven days on a Howgills walking holiday
@@ -42,7 +40,7 @@ blocks:
 
           4. **Lift to Garsdale Station: [Grisedale](/grisedale/).** Take the 6-mile Grisedale circuit to see the old farms and the packhorse bridge at East Scale. Allow about 3½ hours. There's a ford at Flust, so we'd pick a dry day.
           5. **Train to Ribblehead.** Allow at least two hours for [Northern's 3.6-mile circular walk](https://www.northernrailway.co.uk/destinations/country-walks/ribblehead-walk) from the station. There are rough stretches and some stiff climbs. For a shorter outing, walk down to [Ribblehead Viaduct](/places/ribblehead-viaduct/) and back.
-          6. **Drive to Sedbergh: The Calf.** Allow 4 to 5 hours and 800 metres of ascent. If you went up The Calf on day two, try the [River Rawthey walk to Farfield Mill](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-2-farfield-mill/) instead, 3.7 to 4.4 miles depending on the return path. Allow 2 to 3 hours plus your stop at the mill.
+          6. **Drive to Sedbergh: The Calf.** Allow 4 to 5 hours and 800 metres of ascent. If you went up The Calf on day two, try the [River Rawthey walk to Farfield Mill](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-2-farfield-mill/) instead, 3.7 to 4.4 miles depending on the return path. Allow 2 to 3 hours plus your stop at the mill, which closes on Tuesdays.
           7. **Drive towards Hawes: [Cotter Force](/places/cotter-force/).** It's just 500 metres each way on a level path to the waterfall. A good last walk if you've a long drive home.
     figure_src: /images/places/ribblehead-viaduct.jpg
     figure_alt: The stone arches of Ribblehead Viaduct stretching across the grass below the fells
@@ -51,14 +49,16 @@ blocks:
     variant: info
     icon: hugeicons:information-circle
     name: Getting to the station
-    content: Garsdale Station is up at Garsdale Head, several miles from the cottages. Arrange a lift both ways before you go. National Rail lists no station parking and the Little White Bus goes towards Hawes, away from the cottages. Check the last train back before you leave Garsdale.
+    content: Garsdale Station is a short drive up to Garsdale Head from the cottages. The Little White Bus station shuttle heads towards Hawes, away from the cottages, so we'd arrange a lift both ways. Check the last train back before you leave Garsdale.
   - type: markdown
     content: |-
           ## Waterfall Walks near Sedbergh and Garsdale
 
           ### Cautley Spout from the Cross Keys
 
-          [Walking Britain's Cautley Spout walk](https://www.walkingbritain.co.uk/walk-1387-description) takes about 1 hour 10 minutes, with 61 metres of ascent. From Sedbergh take the A683 towards Kirkby Stephen. There's a small lay-by just past the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/) on the left. If it's full, come another day rather than parking on the road.
+          From Sedbergh take the A683 towards Kirkby Stephen. There's a small lay-by on the left just past the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/). If it's full, come another day rather than parking on the road.
+
+          [Walking Britain](https://www.walkingbritain.co.uk/walk-1387-description) allows 2 miles and about 1 hour 10 minutes for the Cautley Spout walk. [Visit Sedbergh](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/) allows 2½ miles for the return walk from the same lay-by. Expect some steps and wet patches on the way up the valley.
 
           Cross the footbridge over the River Rawthey and bear left. As you round the bend you'll see [England's highest waterfall above ground](https://www.yorkshiredales.org.uk/points-of-interest/cautley-spout), a series of drops down the eastern flank of the Howgill Fells, about 650 feet altogether. Turn back below the steep path, which gets very slippery after rain.
 
@@ -66,7 +66,9 @@ blocks:
 
           For Cotter Force, also known as Cotterdale Force, start at the A684 lay-by between Garsdale Head and Hawes. The [National Park's stile-free path](https://accesshub.yorkshiredales.org.uk/places/cotter-force/) runs beside the beck, with benches along the way. J.M.W. Turner sketched the little cascades here in Cotterdale.
 
-          [Hardraw Force](/places/hardraw-force/) is [England's highest single-drop waterfall](https://www.yorkshiredales.org.uk/points-of-interest/hardraw-force), about 100 feet. The entry charge behind the [Green Dragon](/places/green-dragon-inn-hardraw/) helps pay for the upkeep of the paths and bridges. Allow about ten minutes each way on the lower gravel path over three footbridges and [check winter opening](https://accesshub.yorkshiredales.org.uk/places/hardraw-force/) before driving over.
+          [Hardraw Force](/places/hardraw-force/) is [England's highest single-drop waterfall above ground](https://www.yorkshiredales.org.uk/points-of-interest/hardraw-force), about 100 feet. Go to the left of the [Green Dragon](/places/green-dragon-inn-hardraw/) and beyond the car park to the waterfall entrance. The entry charge helps pay for the upkeep of the paths and bridges.
+
+          Allow about ten minutes each way on the lower gravel path over three footbridges. You can't walk behind the waterfall because of overhanging rocks. [Check winter opening](https://accesshub.yorkshiredales.org.uk/places/hardraw-force/) before driving over.
 
           We like waterfall walks after rain, but if the river's over the path, leave it for another day. In Hawes you can spend a wet afternoon indoors at the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/).
   - type: split-image
@@ -79,7 +81,9 @@ blocks:
           >
           > *Liz Hunter, [The Old Cart House](/properties/the-old-cart-house/), Google, September 2026*
 
-          Beyond the woods by Dandra Garth you're heading out onto the moors towards Cowgill and Dent. For the **Rise Hill Ridge** walk, find Rise Hill and Langstone Fell on your map before leaving the cottage. The Coal Road runs between Garsdale Head and Dent Station, a different start from the village path.
+          For the woodland walk, turn back at the gate at the top of Dandra Garth woods. In 2024 [Garsdale Parish Council](https://garsdaleparishcouncil.gov.uk/news/our-bridleway/) reported a steep, unmarked boggy stretch just beyond the gate and a collapsed boardwalk further up the bridleway towards Cowgill and Dent. Check current conditions and [path restrictions](https://www.yorkshiredales.org.uk/visit/access-and-safety/rights-and-restrictions/restrictions) before tackling the moor.
+
+          For the **Rise Hill Ridge** walk, find Rise Hill and Langstone Fell on your map before leaving the cottage. The Coal Road runs between Garsdale Head and Dent Station, a different start from the village path.
 
           On a clear day the views from Rise Hill take in the Howgill Fells, Baugh Fell and the valley of Dentdale. The ground towards Langstone Fell can stay boggy for days after rain. For shorter walks from the door, ask about the paths by the River Clough and how high the water is.
     figure_src: /images/scenery/moon-over-langstone-fell.jpeg
@@ -89,15 +93,19 @@ blocks:
     content: |-
           ## Walks from Garsdale Head
 
-          The path behind the old Moorcock Inn at Garsdale Head goes over the bridge and up to the Pennine Bridleway. Look out for grouse in the heather. If you hear a sudden, cross-sounding chuckle before you see anything, that's often a red grouse taking off.
+          The path behind the [Moorcock Inn](/places/moorcock-inn/) at Garsdale Head goes over the bridge and up to the Pennine Bridleway. The old pub is now a licensed tea room and B&B. [The Moorcock](https://www.the-moorcock.co.uk/) can close early in winter or on quiet days, so ring ahead if you're counting on lunch there.
 
-          The Pennine Bridleway is a long distance route for walkers, cyclists and horse riders. Follow it north towards Kirkby Stephen for as long as you fancy, remembering you've the same distance to come back. For a longer day, check the [National Trail route through Garsdale Head](https://www.nationaltrail.co.uk/en_GB/pennine-bridleway/itinerary/settle-to-kirkby-stephen/) and carry food and water rather than relying on the Moorcock for lunch.
+          The Pennine Bridleway is a long distance route for walkers, cyclists and horse riders. Follow it north towards Kirkby Stephen for as long as you fancy, remembering you've the same distance to come back. Listen for the chuckle of a red grouse taking off from the heather.
+
+          For a longer day, check the [National Trail route through Garsdale Head](https://www.nationaltrail.co.uk/en_GB/pennine-bridleway/itinerary/settle-to-kirkby-stephen/) and carry food and water.
 
           ## Grisedale and Village Walks
 
           For a longer Grisedale walk from [Garsdale Station](/places/garsdale-station/), Bentham Footpath Group's [Grisedale and Garsdale circuit](https://benthamfootpathgroup.co.uk/grisedale-and-garsdale/) goes on past Lunds Chapel and returns by the viaduct. At 9½ miles with 590 metres of ascent it's a much bigger day than the [6-mile walk through Grisedale](https://www.walkingintheyorkshiredales.co.uk/Grisedale%20Circuit.htm).
 
-          There's a tradition of an annual walk into Grisedale from [Mount Zion Chapel](/places/mount-zion-chapel-garsdale-head/), usually in July or August, followed by tea back at the chapel. Summer evening walks from the [Village Hall](/garsdale-village-hall-and-community/) have sometimes ended with a ploughman's supper or a barbecue. These are the nearest thing to guided walks in the dale, so ask us about dates if you're coming in summer.
+          On [21 May 2023](https://www.westerndales.org.uk/articles/guided-walk-at-hawes-junction-chapel), Andrew Souter led a walk into Grisedale from [Mount Zion Chapel](/places/mount-zion-chapel-garsdale-head/), followed by tea back at the chapel. Check the [Western Dales Mission Community calendar](https://www.westerndales.org.uk/calendar) for guided walks before planning a visit around one.
+
+          Summer evening walks from the [Village Hall](/garsdale-village-hall-and-community/) have sometimes ended with a ploughman's supper or a barbecue. Ask us what's on during your stay.
   - type: split-image
     content: |-
           ## Howgill Fells Walks above Sedbergh
@@ -118,7 +126,11 @@ blocks:
 
           For a long day on foot, walk north from Garsdale Station towards Mallerstang, with an out-and-back to [Pendragon Castle](/places/pendragon-castle/) and then down the River Eden to Kirkby Stephen station. Catch the train back south. Our [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) include more walks from the train and the time each leg takes on the Settle-Carlisle line.
 
-          Dogs travel free on Northern trains. Check the [facilities at Garsdale Station](https://www.nationalrail.co.uk/stations/garsdale/) and our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) for walks with fewer stiles and advice on leads.
+          [Up to two dogs per adult travel free on Northern trains](https://www.northernrailway.co.uk/travel/advice/can-you-take-dogs-trains). Keep them on a lead or in a suitable carrier. Our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) include walks with fewer stiles and advice on leads.
+
+          ### Parking at Garsdale Station
+
+          [National Rail](https://www.nationalrail.co.uk/stations/garsdale/) lists no station parking. In July 2026 the [Darlington & Stockton Times](https://www.darlingtonandstocktontimes.co.uk/news/26260166.remote-settle-carlisle-stop-marks-milestone-anniversary/) reported free visitor parking through the railway bridge on the far side of the station, away from the railway houses. Check the signs before leaving your car for the day and keep the access to the houses clear.
 
           ### Walking further west
 
@@ -137,6 +149,8 @@ blocks:
           - [The Old Cart House](/properties/the-old-cart-house/) sleeps two. It's a detached one-bedroom stone cottage with an electric fire, a washing machine and roadside parking for one car. You're welcome to bring one pet, a dog or a cat. For a single night between walks, check [last minute and one night stays](/last-minute-and-one-night-stays/) for one-night availability.
 
           Roger Pot and Farrier's Cottage are both stone cottages with a woodburning stove and off-road parking. If you're meeting friends in separate cars, Farrier's Cottage has space for two. Compare the sleeping arrangements in our [cottages for groups of friends](/cottages-for-groups-of-friends/).
+
+          If you're staying at The Old Cart House or Farrier's Cottage, keep your dog on a lead when out walking. At Roger Pot, Paul and Karen ask you to keep dogs on leads or under control on footpaths and in the fields. Follow the [local lead rules](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) wherever you stay.
 
           ### Walks from Roger Pot and The Old Cart House
 
@@ -158,7 +172,7 @@ blocks:
             description: Devised in 1973 by Alfred Wainwright, this 190-mile route crosses from St Bees to Robin Hood's Bay via the Lake District, the Yorkshire Dales and the North York Moors. Try a section from Kirkby Stephen, a short drive from Garsdale. Most walkers take 12 to 15 days for the full trail.
             name: Coast to Coast
           - icon: hugeicons:mountain
-            description: Hawes is about a 15 minute drive from the cottages. The Pennine Way heads north from Hawes over Great Shunner Fell to Thwaite and on to Keld. Allow extra time if you want to turn off for Muker in Swaledale.
+            description: Hawes is about 15 to 20 minutes by car from the cottages. The Pennine Way heads north from Hawes over Great Shunner Fell to Thwaite and on to Keld. Allow extra time if you want to turn off for Muker in Swaledale.
             name: The Pennine Way
           - icon: hugeicons:path
             description: The Dales Way runs about 80 miles from Ilkley to Bowness-on-Windermere. Walking west through the Yorkshire Dales National Park you reach Dent before Sedbergh, where many Dales Way walkers stop for the night. Arrange a lift back if you're walking just the Dent to Sedbergh stretch.
@@ -201,7 +215,7 @@ blocks:
     content: |-
           ## Guided Walks
 
-          We don't run guided walks. Ask the cottage owners about the summer evening walks from the Village Hall and the annual Grisedale walk. If you're weighing up two local walks, tell us how far you'd like to go and whether you're happy with stiles, steep climbs and sheep farming country.
+          We don't run guided walks. Ask the cottage owners about summer evening walks from the Village Hall or a guided Grisedale walk. If you're weighing up two local walks, tell us how far you'd like to go and whether you're happy with stiles, steep climbs and sheep farming country.
   - type: markdown
     content: |-
           ## Useful Links and References
