@@ -16,7 +16,7 @@ blocks:
     content: |-
           The Howgill Fells rise directly above [Sedbergh](/locations/sedbergh/), about fifteen minutes' drive from our three holiday cottages in Garsdale. For a morning's mountain walking we'd go up Winder, 3.4 miles round. For a full day in the Howgills there's a 10.5-mile circuit over Winder, Arant Haw and The Calf, the highest top at 676 metres, with 2,810 feet of ascent.
 
-          For a shorter walk to [Cautley Spout](/places/cautley-spout/), start by the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/). It's about a mile each way to see the waterfall from below. The long circuit from Sedbergh doesn't go past the falls.
+          For a shorter walk to [Cautley Spout](/places/cautley-spout/), start by the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/). Allow 2 to 2½ miles there and back to see the waterfall from below. The long circuit from Sedbergh doesn't go past the falls.
 
           The map pin marks the summit of The Calf. For the start of these Howgill Fells walks, head for Sedbergh town centre or the A683 at Cautley.
     figure_html: "{% include \"business-details.html\", place_slug: \"howgill-fells\" %}"
@@ -28,14 +28,14 @@ blocks:
 
           | Route and distance | Ascent and time |
           | --- | --- |
-          | **2 miles** from the Cross Keys to Cautley Spout | 200 ft, 1 hr 10 min |
+          | **2 to 2½ miles** from the Cross Keys to Cautley Spout | Little climbing, some steps. 1 hr 10 min for 2 miles |
           | **3.4 miles** up Winder from Sedbergh | 1,150 ft, 1½ to 2½ hours |
-          | **5.5 miles** to The Calf via Cautley Spout | 1,990 ft, 4½ hours |
+          | **5.5 miles** from the Cross Keys to The Calf via Bowderdale Head | 1,990 ft, 4½ hours |
           | **7 miles** over Winder and Arant Haw | 1,900 ft, 5 hrs 10 min |
           | **8 miles** to The Calf via Settlebeck Gill | 2,600 ft, 4 to 5 hours |
           | **10.5 miles** over Winder, The Calf and Arant Haw | 2,810 ft, 7 hrs 40 min |
 
-          The 5½ miles from Cautley include a very steep climb by the falls and a descent close to crags. For a first walk up The Calf we'd take the longer, clearer path from Sedbergh.
+          The 5½-mile circuit from Cautley goes up to the saddle above Bowderdale Head, well away from the steep steps beside the waterfall. There are two pathless stretches and a descent close to crags. For a first walk up The Calf we'd take the longer, clearer path from Sedbergh.
   - type: split-image
     content: |-
           ## Shorter Howgill Fells Walks
@@ -77,7 +77,7 @@ blocks:
 
           As you round the bend, Cautley Spout comes into view below Cautley Crag. It's [England's highest waterfall above ground](https://www.yorkshiredales.org.uk/points-of-interest/cautley-spout), with a drop of about 650 feet in a series of cascades. Head back the same way from below the steep climb.
 
-          [Visit Sedbergh's walk from the Cross Keys](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/) allows 2½ miles out and back. Both walks stay below the top of the falls. Expect steps and wet ground after rain.
+          Walking Britain allows 1 hour 10 minutes for 2 miles. [Visit Sedbergh](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/) gives 2½ miles out and back from the same lay-by. How far you go depends on where you turn round below the falls. Expect steps and wet ground after rain.
     figure_src: /images/places/cautley-spout.jpg
     figure_alt: Cautley Spout falling in stages down a steep grassy gully in the Howgill Fells
     reverse: true
@@ -85,36 +85,46 @@ blocks:
     content: |-
           ### Climbing to The Calf from Cautley Spout
 
-          The [5½-mile circuit from the Cross Keys](https://www.walkingbritain.co.uk/walk-3006-description) climbs steeply beside the falls to reach The Calf. It comes back over Bram Rigg Top, Calders and Great Dummacks. You need to be confident navigating off the ridge to keep clear of the drop at Cautley Crag.
+          On [Walking Britain's map of the 5½-mile circuit](https://www.walkingbritain.co.uk/walk-3006-map), the path carries on up the valley to the saddle above Bowderdale Head. From there climb west over grass to the ridge path and turn left for The Calf.
 
-          We'd only do this in good visibility and when the ground is dry. The path beside the falls is slippery when wet and coming back down it is harder than going up.
+          The [route description](https://www.walkingbritain.co.uk/walk-3006-description) also mentions a much steeper way up beside Cautley Spout, following Swere Gill above the falls. Don't use the distance and time for Bowderdale Head to plan this climb. The rocks can be very slippery and coming down beside the falls is harder than going up.
 
-          ### Walking from Sedbergh to Cautley Spout
+          The return takes you over Bram Rigg Top, Calders and Great Dummacks. **Leave Great Dummacks heading south-east.** Turning north too soon takes you towards the drop at Cautley Crag. We'd only do this circuit on dry ground in good visibility, with a map, a compass and the skills to find our way across open fell.
 
-          [Visit Sedbergh's Rawthey valley route](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/) is **5.1 miles one way**, with 390 metres of ascent. Allow 2 to 3 hours just to get there. There are awkward stone steps at Straight Bridge over the River Rawthey, stream crossings and a stretch where the path has crumbled.
+          ## Walking from Sedbergh to Cautley Spout
 
-          Arrange a lift from the Cross Keys Temperance Inn or allow enough daylight to retrace the route to Sedbergh. Don't count on finding a bus when you get there.
+          [Visit Sedbergh's Rawthey valley walk](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/) is **5.1 miles one way to the foot of the falls**, with 390 metres of ascent. Allow 2 to 3 hours to get there. That doesn't include the walk back out to the road.
+
+          At Straight Bridge over the River Rawthey, awkward stone steps lead up to the A683. You may have to carry your dog. Cross the road before the bridge to pick up the riverside path. Further on there are stream crossings and a stretch where the path has crumbled.
+
+          If you've arranged a lift at the Cross Keys Temperance Inn, the lay-by is another 1 to 1¼ miles from the falls. If you're walking back to Sedbergh the way you came, that's 10.2 miles in all. Don't count on finding a bus at Cautley.
   - type: split-callout
     content: |-
           ## What the Howgills Are Like
 
-          From the M6 through the Lune Gorge, you'll see why Alfred Wainwright compared the Howgill Fells to a herd of sleeping elephants. The hill shapes come from layers of sandstone, siltstone and mudstone that wear away at much the same rate. It's quite different from walking on the limestone pavements further east in the Yorkshire Dales.
+          From the M6 through the Lune Gorge, look at how the rounded tops of the Howgill Fells bunch together. Alfred Wainwright wrote that people likened the Howgills to [“a huddle of squatting elephants”](https://www.sedbergh.org.uk/locations/sleepy-elephant/).
+
+          The hill shapes come from layers of sandstone, siltstone and mudstone that wear away at much the same rate. It's quite different from walking on the limestone pavements further east in the Yorkshire Dales.
 
           On a clear day the views from The Calf stretch west over Cumbria to the Lake District and east over North Yorkshire. When the cloud comes down, one quiet grassy ridge looks much like the next. Take a map and compass and know how to use them.
 
           The Howgill Fells are in Cumbria. Sedbergh and Garsdale were both in the old West Riding of Yorkshire until 1974. The northern Howgills joined the southern fells in the Yorkshire Dales National Park when the boundary changed in August 2016.
     figure_icon: hugeicons:mountain
     figure_name: When the tops are in cloud
-    figure_subtitle: We'd save the ridge for another day and do the hour-long Sedbergh Town Trail or visit Farfield Mill.
+    figure_subtitle: We'd save the ridge for another day and do the hour-long Sedbergh Town Trail or visit Farfield Mill. The mill closes on Tuesdays.
     figure_variant: primary
     reverse: false
   - type: markdown
     content: |-
           ## Walking the Howgill Fells with a Dog
 
-          All three of our Garsdale holiday cottages are dog friendly. There are sheep on the Howgill Fells and semi-wild Fell ponies graze the tops year-round. If you meet Fell ponies between Winder and The Calf, give them plenty of space and don't feed them.
+          All three of our Garsdale holiday cottages are dog friendly. The owners of [The Old Cart House](/properties/the-old-cart-house/) and [Farrier's Cottage](/properties/farriers-cottage/) ask you to keep dogs on leads on walks. At [Roger Pot](/properties/roger-pot/), keep dogs on leads or under control on footpaths and in fields.
 
-          Take water for your dog and keep dogs on a short lead near sheep, particularly at lambing time. On [open access land](https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam), use a lead no longer than two metres from 1 March to 31 July to protect ground-nesting birds, and at all times around livestock. Check for local restrictions too.
+          ### Sheep and Fell ponies
+
+          There are sheep on the Howgill Fells and you may see [semi-wild Fell ponies](https://www.fpht.co.uk/fellponieshabitat) grazing between Winder and The Calf. Give the ponies plenty of space and don't feed them. Take water for your dog and keep dogs on a short lead near sheep, particularly at lambing time.
+
+          When using your [right to roam on open access land](https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam), use a lead no longer than two metres from 1 March to 31 July and at all times around livestock. That seasonal rule doesn't apply to public rights of way. Check local signs for restrictions.
 
           The [Red Lion](/places/red-lion-sedbergh/) and the [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) in Sedbergh are both dog friendly. For more local walks for dogs, try our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/). Our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) guide covers pubs and vets.
   - type: markdown
@@ -125,7 +135,9 @@ blocks:
 
           **For Cautley Spout**, take the A683 from Sedbergh towards Kirkby Stephen for about 4½ miles. There's limited parking in the lay-by on the left just past the Cross Keys Temperance Inn. If it's full, keep the road clear and try another day.
 
-          **For a wet day**, follow the [Sedbergh Town Trail](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-5-sedbergh-town-trail/) through the yards off Main Street between showers. The [Black Bull Inn](/places/black-bull-inn-sedbergh/) and the [Dalesman](/places/dalesman-country-inn-sedbergh/) are both on Main Street for lunch. If it's set in, call at [Farfield Mill](/places/farfield-mill-sedbergh/) on your way back towards Garsdale for an afternoon indoors.
+          **For a wet day**, follow the [Sedbergh Town Trail](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-5-sedbergh-town-trail/) through the yards off Main Street between showers. The [Black Bull Inn](/places/black-bull-inn-sedbergh/) and the [Dalesman](/places/dalesman-country-inn-sedbergh/) are both on Main Street for lunch.
+
+          If it's set in, call at [Farfield Mill](/places/farfield-mill-sedbergh/) on your way back towards Garsdale for an afternoon indoors. The mill closes on Tuesdays, so [check opening times](https://www.farfieldmill.org/visit/) before you go.
   - type: items
     collection: properties
     intro_content: |-
@@ -152,9 +164,9 @@ blocks:
     content: |-
           ## See Also
           
-          - [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/) - temperance inn at the foot of Cautley Spout
+          - [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/) - by the start of the Cautley Spout walk
           - [The Black Bull Inn](/places/black-bull-inn-sedbergh/) - pub and restaurant on Main Street, Sedbergh
-          - [The Dalesman Country Inn](/places/dalesman-country-inn-sedbergh/) - the other Sedbergh pub
+          - [The Dalesman Country Inn](/places/dalesman-country-inn-sedbergh/) - pub on Main Street in Sedbergh
           - [Joss Lane car park](/places/joss-lane-car-park-sedbergh/) - where to park in Sedbergh
           - [Sedbergh Tourist Information](/places/sedbergh-tourist-information/) - for maps and route guides
           - [Walks from Garsdale](/walks/) - walking routes from the door and by train
