@@ -263,8 +263,6 @@ blocks:
   - type: icon-links
     intro_content: |-
           ## Before You Book
-
-          The booking terms below are for Roger Pot. For pet arrangements at either of the other cottages, ask the owner of The Old Cart House or Farrier's Cottage directly.
     items:
           - icon: hugeicons:maps-location-01
             text: Directions & How to Get Here
@@ -272,7 +270,4 @@ blocks:
           - icon: hugeicons:mail-01
             text: Contact Us with Questions
             url: /contact/
-          - icon: hugeicons:book-open-01
-            text: Booking Terms & Conditions
-            url: /guide/booking-with-us/booking-terms-and-conditions/
 ---
