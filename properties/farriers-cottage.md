@@ -66,9 +66,8 @@ gallery:
 - /images/properties/farriers-cottage/a-river-flowing-through-a-landscape-with-bare-and-leafy-tree.jpeg
 - /images/properties/farriers-cottage/a-stone-railway-viaduct-crossing-grassy-fields-under-a-blue-.jpeg
 meta_title: Farrier's Cottage | Holiday Cottage near Sedbergh, Garsdale
-meta_description: Farrier's Cottage - a three bedroom stone cottage in Garsdale, Yorkshire
-  Dales, sleeping six. Woodburning stove, views across the dale, dog friendly. Near
-  Sedbergh and Hawes.
+meta_description: Farrier's Cottage in Garsdale, Yorkshire Dales. Dog friendly stone cottage near
+  Sedbergh and Hawes. Sleeps six, with a woodburning stove and dark skies.
 order: 2
 review_link:
   text: Leave a Review
@@ -103,6 +102,9 @@ blocks:
     comfortable to come back to at the end of the day.
 
 
+    ### Inside Farrier''s Cottage
+
+
     The sitting room has a big exposed-stone fireplace with a woodburning stove in
     it, a pair of brown leather sofas facing it, and shelves of books and DVDs either
     side of the chimney breast. After a wet day on the fells it is the obvious place
@@ -129,6 +131,9 @@ blocks:
     a bath and a shower over it.
 
 
+    ### Stargazing from the front garden
+
+
     Outside there is a lawned front garden behind a drystone wall, with a flagged patio,
     a table and chairs and a bench for sitting out when the weather allows. There is
     off-road parking for two cars and somewhere dry to put the bikes. The garden is
@@ -136,13 +141,24 @@ blocks:
     to be kept under control.
 
 
+    You can step straight out through the French doors after tea to see if the sky''s clear.
+    There''s no street lighting in the dale. On a moonless night you might see the Milky Way,
+    though it can look much fainter by eye than it does in a photograph.
+
+
+    Our guide to the [night skies in Garsdale](/dark-skies-in-garsdale/) includes a photograph
+    of the Milky Way taken from Farrier''s Cottage. If you''re bringing a tripod,
+    set it up on the flags while you can still see the edge of the patio and leave the footpath clear.
+
+
+    ### Walks and wildlife in Garsdale
+
+
     It is quiet country round here, with [walks in every direction](/walks/) - up onto
     the fells, along the River Clough, or over towards [Grisedale](/grisedale/), the
     neighbouring valley known as "The Dale That Died". The riverbanks nearby are one
     of the better places in England to see [red squirrels](/red-squirrels-in-garsdale/),
     and guests regularly report rabbits on the lawn, roe deer, and plenty of [birds](/garsdale-wildlife/).
-    With no street lighting anywhere in the dale, the [night skies](/about/) are worth
-    staying up for.
 
 
     Sedbergh (7 miles) is the nearest town, known for its bookshops, and it has [pubs,
@@ -159,6 +175,9 @@ blocks:
     a good day out in its own right, with a long stone viaduct crossing the moor near
     the station. The Lake District is easily reached too, with Windermere around 27
     miles away.
+
+
+    ### Enquiries and booking
 
 
     **Book direct through this site and you deal with Phil, who owns the cottage.
