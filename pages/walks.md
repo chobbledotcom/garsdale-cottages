@@ -40,7 +40,7 @@ blocks:
 
           For a week, keep the first three days and add these four. We'd leave a day between the two longer fell walks, even if it means doing the week in quite a different order.
 
-          4. **Lift to Garsdale Station: [Grisedale](/grisedale/).** Take the 6-mile Grisedale circuit to see the old farms and the packhorse bridge at Scales. Allow about 3½ hours, longer on wet ground.
+          4. **Lift to Garsdale Station: [Grisedale](/grisedale/).** Take the 6-mile Grisedale circuit to see the old farms and the packhorse bridge at East Scale. Allow about 3½ hours. There's a ford at Flust, so we'd pick a dry day.
           5. **Train to Ribblehead.** Allow at least two hours for [Northern's 3.6-mile circular walk](https://www.northernrailway.co.uk/destinations/country-walks/ribblehead-walk) from the station. There are rough stretches and some stiff climbs. For a shorter outing, walk down to [Ribblehead Viaduct](/places/ribblehead-viaduct/) and back.
           6. **Drive to Sedbergh: The Calf.** Allow 4 to 5 hours and 800 metres of ascent. If you went up The Calf on day two, try the [River Rawthey walk to Farfield Mill](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-2-farfield-mill/) instead, 3.7 to 4.4 miles depending on the return path. Allow 2 to 3 hours plus your stop at the mill.
           7. **Drive towards Hawes: [Cotter Force](/places/cotter-force/).** It's just 500 metres each way on a level path to the waterfall. A good last walk if you've a long drive home.
@@ -60,13 +60,13 @@ blocks:
 
           [Walking Britain's Cautley Spout walk](https://www.walkingbritain.co.uk/walk-1387-description) takes about 1 hour 10 minutes, with 61 metres of ascent. From Sedbergh take the A683 towards Kirkby Stephen. There's a small lay-by just past the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/) on the left. If it's full, come another day rather than parking on the road.
 
-          Cross the footbridge over the River Rawthey and bear left. As you go round the bend, the waterfall comes into view in a series of drops down the eastern flank of the Howgill Fells, about 650 feet altogether. Turn back below the steep path, which gets very slippery after rain.
+          Cross the footbridge over the River Rawthey and bear left. As you round the bend you'll see [England's highest waterfall above ground](https://www.yorkshiredales.org.uk/points-of-interest/cautley-spout), a series of drops down the eastern flank of the Howgill Fells, about 650 feet altogether. Turn back below the steep path, which gets very slippery after rain.
 
           ### Cotter Force and Hardraw Force near Hawes
 
           For Cotter Force, also known as Cotterdale Force, start at the A684 lay-by between Garsdale Head and Hawes. The [National Park's stile-free path](https://accesshub.yorkshiredales.org.uk/places/cotter-force/) runs beside the beck, with benches along the way. J.M.W. Turner sketched the little cascades here in Cotterdale.
 
-          [Hardraw Force](/places/hardraw-force/) is quite different, with a single drop of about 100 feet. There's a charge to enter behind the [Green Dragon](/places/green-dragon-inn-hardraw/). Allow about ten minutes each way on the lower gravel path over three footbridges and [check winter opening](https://accesshub.yorkshiredales.org.uk/places/hardraw-force/) before driving over.
+          [Hardraw Force](/places/hardraw-force/) is [England's highest single-drop waterfall](https://www.yorkshiredales.org.uk/points-of-interest/hardraw-force), about 100 feet. The entry charge behind the [Green Dragon](/places/green-dragon-inn-hardraw/) helps pay for the upkeep of the paths and bridges. Allow about ten minutes each way on the lower gravel path over three footbridges and [check winter opening](https://accesshub.yorkshiredales.org.uk/places/hardraw-force/) before driving over.
 
           We like waterfall walks after rain, but if the river's over the path, leave it for another day. In Hawes you can spend a wet afternoon indoors at the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/).
   - type: split-image
@@ -106,7 +106,7 @@ blocks:
 
           For a longer circuit, [Walking Britain's 10.5-mile route](https://www.walkingbritain.co.uk/walk-1196-description) leaves by Howgill Lane and Lockbank Farm. It takes in Winder, The Calf at 676 metres and Arant Haw, with 2,810 feet of ascent. Allow about 7 hours 40 minutes and take particular care finding the descent to Crosdale Beck.
 
-          The Howgills look smooth and rounded from below, with quiet grassy ridges and long views over the Lune Valley. In cloud it's remarkably easy to walk down the wrong ridge and end up several valleys from the car. Take a map and compass and know how to use them.
+          The Howgills look smooth and rounded from below, with quiet grassy ridges and long views over the Lune Valley. In cloud it's easy to walk down the wrong ridge and end up several valleys from the car. Take a map and compass and know how to use them.
     figure_src: /images/places/howgill-fells.jpg
     figure_alt: A white trig pillar on the broad stony top of the Howgill Fells above Sedbergh
     reverse: true

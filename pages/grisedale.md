@@ -29,7 +29,7 @@ blocks:
     content: |-
       ## Walking to Grisedale from Garsdale Station
 
-      The first field tells you quite a bit about the going further up the dale. There's a squeeze stile, the ground can be boggy by the trough and the next stile is uphill, out of sight at first. Even the short Grisedale walk needs boots.
+      None of these walks is step-free. There's a squeeze stile, the ground can be boggy by the trough and the next stile is uphill, out of sight at first. Even the short Grisedale walk needs boots.
 
       1. From Garsdale Station on the Settle-Carlisle line walk down Coal Road. Take care crossing the A684 at the junction to the stile signed for Grisedale and Flust.
       2. Climb the rough pasture to the second stile. The path levels out above Grisedale Beck, but it's faint in places.

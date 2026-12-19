@@ -75,7 +75,7 @@ blocks:
 
           For the [2-mile waterfall walk](https://www.walkingbritain.co.uk/walk-1387-description), cross the footbridge over the River Rawthey by the Cross Keys Temperance Inn and bear left. There's a board about the Iron Age settlement in the valley. Stop there and see if you can make out the old field boundaries in the grass.
 
-          As you round the bend, Cautley Spout comes into view below Cautley Crag. The water drops about 650 feet in a series of cascades. Head back the same way from below the steep climb.
+          As you round the bend, Cautley Spout comes into view below Cautley Crag. It's [England's highest waterfall above ground](https://www.yorkshiredales.org.uk/points-of-interest/cautley-spout), with a drop of about 650 feet in a series of cascades. Head back the same way from below the steep climb.
 
           [Visit Sedbergh's walk from the Cross Keys](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/) allows 2½ miles out and back. Both walks stay below the top of the falls. Expect steps and wet ground after rain.
     figure_src: /images/places/cautley-spout.jpg
@@ -100,7 +100,7 @@ blocks:
 
           From the M6 through the Lune Gorge, you'll see why Alfred Wainwright compared the Howgill Fells to a herd of sleeping elephants. The hill shapes come from layers of sandstone, siltstone and mudstone that wear away at much the same rate. It's quite different from walking on the limestone pavements further east in the Yorkshire Dales.
 
-          On a clear day the views from The Calf stretch west over Cumbria to the Lake District and east over North Yorkshire. On a quiet afternoon in cloud the broad grassy tops can look remarkably alike. Take a map and compass and know how to use them.
+          On a clear day the views from The Calf stretch west over Cumbria to the Lake District and east over North Yorkshire. When the cloud comes down, one quiet grassy ridge looks much like the next. Take a map and compass and know how to use them.
 
           The Howgill Fells are in Cumbria. Sedbergh and Garsdale were both in the old West Riding of Yorkshire until 1974. The northern Howgills joined the southern fells in the Yorkshire Dales National Park when the boundary changed in August 2016.
     figure_icon: hugeicons:mountain
@@ -112,9 +112,9 @@ blocks:
     content: |-
           ## Walking the Howgill Fells with a Dog
 
-          All three of our Garsdale holiday cottages are dog friendly. On the Howgill Fells you'll meet sheep and may come across Fell ponies between Winder and The Calf. Give the Fell ponies plenty of space, don't feed them and bring water for your dog.
+          All three of our Garsdale holiday cottages are dog friendly. There are sheep on the Howgill Fells and semi-wild Fell ponies graze the tops year-round. If you meet Fell ponies between Winder and The Calf, give them plenty of space and don't feed them.
 
-          Keep dogs on a short lead near sheep, particularly at lambing time. On [open access land](https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam), use a lead no longer than two metres from 1 March to 31 July to protect ground-nesting birds, and at all times around livestock. Check for local restrictions too.
+          Take water for your dog and keep dogs on a short lead near sheep, particularly at lambing time. On [open access land](https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam), use a lead no longer than two metres from 1 March to 31 July to protect ground-nesting birds, and at all times around livestock. Check for local restrictions too.
 
           The [Red Lion](/places/red-lion-sedbergh/) and the [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) in Sedbergh are both dog friendly. For more local walks for dogs, try our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/). Our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) guide covers pubs and vets.
   - type: markdown
