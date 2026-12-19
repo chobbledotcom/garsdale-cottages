@@ -6,13 +6,15 @@ eleventyExcludeFromCollections: true
 
 # Garsdale Cottages: next holiday projects
 
-Work in this order. Keep the existing URLs. Compare Google Search Console page clicks over matching periods, then use query data and SerpDino to see which searches moved. Record the starting positions before each change and check again after three weeks. Check seasonality before drawing conclusions.
+Compare Google Search Console page clicks over matching periods, then use query data and SerpDino to see which searches moved. Check the landing pages, recrawl dates and seasonality before drawing conclusions.
 
-## 1. Settle-Carlisle railway holidays
+## Re-measure from 9 January 2027: Settle-Carlisle railway holidays
 
-Use `/settle-carlisle-railway-days-out/` for planning a stay. Connect `/places/garsdale-station/` and `/ruswarp-and-the-settle-carlisle/` to that guide. Describe the journey from each cottage to the station separately from the train ride. Check current trains, Sunday services, bus connections and realistic return journeys before suggesting a car-free itinerary.
-
-In the year to 16 December 2026 the former station URL received 29 Google clicks, the current listing 21 and the Ruswarp story 35. Keep the old URL redirected. Test “Settle Carlisle railway accommodation” and “cottage near Settle Carlisle railway”.
+- In the 28 days to 16 December 2026, `/settle-carlisle-railway-days-out/` had 0 Google clicks, `/places/garsdale-station/` had 3 and `/ruswarp-and-the-settle-carlisle/` had 4. In the year to the same date the former station URL received 29 clicks, the current listing 21 and the Ruswarp story 35. Keep both station redirects.
+- On 19 December SerpDino had no ranking for “Settle Carlisle railway accommodation” or “cottage near Settle Carlisle railway”. Search Console showed the latter at 45 for **Ruswarp**, not the holiday guide. Check whether the guide starts ranking and whether people continue to the cottages. Protect “Settle-Carlisle steam train day trips” (8).
+- The station ranked in Search Console for “nearest train station to Sedbergh” (9.9), “Garsdale train station” (13), “Garsdale station” (13.6) and “Garsdale railway station” (16.9). Also track “Garsdale station parking”, absent in this window.
+- Check “Ruswarp dog” (8.4, one click), “Ruswarp the dog” (7.9), “Garsdale station dog” (8.5) and “Ruswarp dog statue” (9). All ten non-accommodation searches were added to SerpDino on 19 December. Wait for their first snapshot.
+- Check the Little White Bus 113 and summer Sunday service before the season changes. Recheck every train example, including the Sunday service that skips Garsdale, before Northern's N7 timetable ends on 15 May 2027.
 
 ## Re-measure from 9 January 2027: Howgills walking holidays
 
