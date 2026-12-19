@@ -7,7 +7,7 @@ redirect_from:
   - /places-to-see-red-squirrels-in-garsdale-or-yorkshire-dales/
 subtitle: Stay in a Yorkshire Dales holiday cottage in one of England's last strongholds for the native red squirrel
 meta_title: Red Squirrel Holiday Cottages in Garsdale | Yorkshire Dales
-meta_description: See red squirrels in Garsdale near Sedbergh, Yorkshire Dales. Book direct. Holiday cottages, woodland walks and riverbanks in a red squirrel stronghold.
+meta_description: Red squirrels in Garsdale near Sedbergh, Yorkshire Dales. Woodland walks and riverbanks in one of England's strongholds. Book direct at our holiday cottages.
 blocks:
   - type: image-background
     parallax: true
@@ -16,7 +16,7 @@ blocks:
     content: "# Red Squirrels in Garsdale"
   - type: markdown
     content: |-
-          If you're looking for a holiday cottage where you might see red squirrels, try the woodland paths and the riverbanks along the River Clough in Garsdale. We're between Sedbergh and Hawes in the Yorkshire Dales National Park, in one of England's remaining strongholds for reds. Start early in the morning or go out again in the late afternoon.
+          The woodland paths beside Dandra Garth and the riverbanks along the River Clough in Garsdale are good places to look for red squirrels. Try an early morning walk from your holiday cottage or go out again in the late afternoon. We're between Sedbergh and Hawes in the Yorkshire Dales National Park, in one of England's remaining strongholds for reds.
 
           Two guests at [The Old Cart House](/properties/the-old-cart-house/) had rather different luck with red squirrels here in Garsdale.
 

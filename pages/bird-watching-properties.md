@@ -179,7 +179,7 @@ blocks:
     intro_content: |-
           ## Why Garsdale for Bird Watching?
 
-          The weather often decides which way you go. Our [guide to wildlife in Garsdale](/garsdale-wildlife/) covers the other animals and plants to look for on your walks.
+          From the cottages in Garsdale you can watch birds on the feeders and walk out to the woods or the River Clough without getting in the car. Our [guide to wildlife in Garsdale](/garsdale-wildlife/) covers the other animals and plants to look for on your walks.
   - type: items
     collection: properties
     intro_content: |-
