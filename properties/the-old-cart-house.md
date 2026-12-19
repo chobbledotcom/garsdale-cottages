@@ -102,6 +102,8 @@ blocks:
     # The Old Cart House
 
     ## A detached one-bedroom stone cottage sleeping two
+
+    You can book one night here. If the calendar won't open or you need to arrive late, ring [Loraine on 07905 637690](tel:07905637690) or [Jack on 07982 235493](tel:07982235493) before setting off.
 - type: freetobook
   compact: true
 - type: property-gallery
@@ -201,6 +203,19 @@ blocks:
     and you can do the whole thing online - pick your dates in the availability calendar
     on this page and it takes one-night stays the same as any other booking. If you’d
     rather speak to someone first, their numbers are at the foot of the page.
+
+
+    For an [overnight stop on the way to Scotland](/20-minutes-from-the-m6/),
+    allow about twenty minutes each way between M6 junction 37 and The Old Cart
+    House in good conditions. You come through Sedbergh on the A684, so it’s
+    worth picking up something for tea there. There’s roadside parking for one
+    car by the front door.
+
+
+    If you’re bringing a dog, the bridleway by Dandra Garth makes a good
+    [morning walk](/dog-friendly-walks-in-the-yorkshire-dales/) before the drive.
+    Keep your dog on a lead and turn back at the gate above the wood if you
+    want a short walk.
 
 
     Jack and Loraine leave a welcome basket of local treats for every guest. Guests have
