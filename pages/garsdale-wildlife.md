@@ -3,8 +3,8 @@ name: Wildlife in Garsdale
 header_text: Wildlife in Garsdale
 layout: base
 subtitle: Red squirrels, otters, upland birds and more
-meta_title: Wildlife in Garsdale near Sedbergh | Yorkshire Dales
-meta_description: Wildlife in Garsdale near Sedbergh including red squirrels, otters, brown hares, upland birds, wildflowers and dark skies for stargazing.
+meta_title: Wildlife in Garsdale near Sedbergh | Yorkshire Dales Holidays
+meta_description: Wildlife holidays in Garsdale near Sedbergh. Look for red squirrels, otters, brown hares, upland birds and wildflowers. Enjoy dark skies for stargazing.
 blocks:
   - type: image-background
     parallax: true
@@ -15,18 +15,25 @@ blocks:
           
   - type: markdown
     content: |-
-          Garsdale's combination of upland moorland, river valley, ancient woodland and hay meadows creates a surprisingly rich variety of habitats within a small area. Sitting between Sedbergh and Hawes in the Yorkshire Dales National Park, the dale has a low human population, minimal traffic and an absence of light pollution that make it a place where wildlife is easily encountered.
-          
-  - type: items
-    collection: properties
-    intro_content: |-
-          ## Holiday Cottages in Garsdale
+          For a wildlife holiday in Garsdale, you can walk from the village through ancient woodland beside Dandra Garth, watch the River Clough or head up onto the open moorland. We're between Sedbergh and Hawes in the Yorkshire Dales National Park. The hay meadows come into flower in early summer, while the bare branches make it easier to follow a red squirrel through the trees in winter.
 
-          Our three self-catering [holiday cottages](/properties/) are in Garsdale, and red squirrels, roe deer and brown hares are all seen from or near them, with red squirrels sometimes coming to the garden feeders. Book direct with the owners for the best rates.
+          If you're here for a weekend, we'd leave one morning free for the river valley. A dipper on a stone is a much more likely sight than an otter. On 13 November 2026 we shared [film of hen pheasants turning over the fallen leaves](https://www.facebook.com/reel/1562873805868930/) beside the Clough.
+          
+  - type: split-image
+    content: |-
+          ## A morning in the woods at Garsdale
+
+          Take the bridleway beside Dandra Garth and walk as far as the gate through the woods. You can come back the same way. If you've got children with you, let them stop and listen before you point anything out. You can often hear a bird working its way along a branch before you see it.
+
+          When you're looking for [red squirrels in Garsdale](/red-squirrels-in-garsdale/), try watching the gaps between the trees. From the path you can follow a squirrel quite a way without having to move. Please keep dogs close and leave the woodland floor and the feeders alone.
+    figure_src: /images/facebook-posts/2026-12-13T18-35-22Z-122113674176440278.jpg
+    figure_alt: Red squirrel beside a wooden feeder with fields and dry stone walls behind it
+    figure_caption: We shared this photograph from Garsdale on 13 December 2026.
+    reverse: true
   - type: features
     items:
           - icon: hugeicons:leaf-04
-            description: One of England's last strongholds for the native red squirrel, regularly seen from the cottage gardens.
+            description: Red squirrels use the trees along the valley and occasionally turn up in the cottage gardens.
             name: Red Squirrels
           - icon: hugeicons:droplet
             description: Naturally recolonised the River Clough, confirmed by spraints and footprints on Environment Agency surveys.
@@ -41,21 +48,28 @@ blocks:
             description: Traditionally managed meadows full of wildflowers, with hedgerows yielding sloes, hazelnuts and wild berries.
             name: Hay Meadows and Hedgerows
           - icon: hugeicons:moon-02
-            description: No street lighting and very little light pollution - the Milky Way is visible to the naked eye on clear nights.
+            description: With no street lighting here, you may see the Milky Way by eye on a clear, moonless night.
             name: Dark Skies
     intro_content: "## What You Might See"
   - type: split-video
     content: |-
           ## Mammals
-          The native red squirrel is the star resident. Garsdale is one of the key strongholds for this endangered species in England. They can be spotted along the woodland paths, by the river, and occasionally in the cottage gardens. Much of the conservation work across this corner of the dales is co-ordinated by the Sedbergh Red Squirrels group, based in the nearest town, and sightings reported by walkers help them track how the population is faring. [More about red squirrels in Garsdale](/red-squirrels-in-garsdale/).
-          Otters have returned to the River Clough. The Environment Agency confirmed their presence through spraints and footprints during surveys, and their numbers across the wider Lune catchment have increased dramatically in recent years. They recolonised naturally rather than being reintroduced, which is a good sign for the health of the river. You are unlikely to see an otter, but knowing they are there adds to the sense of a river system in good shape.
+          The [Yorkshire Dales National Park](https://www.yorkshiredales.org.uk/about-the-dales/wildlife/red-squirrel) identifies Garsdale as a refuge for the native red squirrel. The Sedbergh Red Squirrel Group would like to hear where you've seen red squirrels or greys. A note of the date and the nearest landmark helps them follow the population.
+
+          For a day out with a woodland viewing area, the [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) near Hawes is a 2.5 mile circuit. Arrange transport first. Both parking spaces need booking and the Little White Bus takes you to the start of the walk, not to the feeder.
+
+          [More about red squirrels in Garsdale](/red-squirrels-in-garsdale/)
           
     figure_video_id: https://player.mediadelivery.net/embed/639870/93e57601-3411-405a-b331-e54d1e32d6bf?autoplay=true&loop=true&muted=true&preload=true&responsive=true
     figure_alt: Red squirrel filmed in Garsdale
     reverse: false
   - type: split-image
     content: |-
-          Brown hares are seen in the fields throughout the year, and roe deer appear regularly on the hillside and in the fields. Stoats and weasels hunt along the walls and hedgerows, and the fields support large numbers of mice and voles. Badgers, foxes and hedgehogs are also present, though less frequently seen.
+          ## Brown hares and roe deer
+
+          Look across the fields from a gate or over a wall. Brown hares often sit so low you see the tips of their ears first. You can see them round Garsdale all year. Look for roe deer along the edge of the trees in the early morning and towards dusk.
+
+          Stoats and weasels hunt mice and voles along the walls and hedgerows. If you get a good enough look as one crosses the path, a black tip to the tail tells you it's a stoat. Badgers, foxes and hedgehogs live here too, though we see less of them.
           
     figure_src: /images/wildlife/brown-hare.jpeg
     figure_alt: Brown hare in a Garsdale field
@@ -63,9 +77,11 @@ blocks:
   - type: split-image
     content: |-
           ## Birds
-          The birdlife here is exceptional. Over fifty species have been recorded in and around the cottages. Garden feeders attract nuthatches, great spotted woodpeckers, several species of tit, siskins, blackcaps, redpolls, robins and treecreepers. The river is home to herons, dippers, mallards and goosander, and kingfishers have been seen on it, though only rarely.
-          In spring, curlews arrive from the coast to nest on the moorland, and their evocative calls become the soundtrack to the dale. Cuckoos visit, swallows return, and short-eared owls can be seen hunting over Grisedale in the early evening. Winter brings large flocks of redwings and fieldfares.
-          For more detail, see our [Bird Watching in Garsdale](/bird-watching-properties/) page.
+          We've recorded over 50 species in and around the cottages. Look for nuthatches, great spotted woodpeckers, several kinds of tit, siskins, blackcaps, redpolls and robins in the gardens. Watch the tree trunks for treecreepers.
+
+          In spring, curlews come inland to nest on the moor. Listen for cuckoos and watch the swallows coming back. Short-eared owls sometimes hunt above [Grisedale](/grisedale/) in the early evening. Winter brings flocks of redwings and fieldfares.
+
+          Our [Bird Watching in Garsdale](/bird-watching-properties/) guide has a seasonal calendar and a walk from Garsdale Station. If a bird keeps calling as you approach, give it room and carry on along the path.
           
     figure_src: /images/wildlife/robin.jpeg
     figure_alt: Robin on a branch
@@ -73,22 +89,55 @@ blocks:
   - type: markdown
     content: |-
           ## The River Clough
-          The Clough has benefited from conservation work in recent years. A large culvert was installed at Winterscales Farm, funded by the Lune Rivers Trust, to replace an easily blocked pipe bridge and allow migratory fish and eels to pass upstream. The return of otters and the improving fish population are signs of a river recovering well.
-          Walkers along the riverbanks may notice Himalayan Balsam, an attractive pink-flowered plant that has spread along the Clough. It is invasive but hard to miss in late summer.
+          Watch from a public path for herons, dippers, mallards and goosander. Kingfishers have been seen here but very rarely. After heavy rain the bank can give way underfoot. If the water's up, choose one of the [walks on higher ground](/walks/) instead.
+
+          ### Do otters live in the River Clough?
+
+          Yes. Otters returned naturally to the Clough. Environment Agency surveys found footprints and spraints, the droppings otters leave to mark their territory. You're much more likely to see signs of them than an otter swimming past. Please keep away from holes in the bank and don't take a dog down to investigate.
+
+          Fish and eels need a clear way upstream. At Winterscales Farm a large culvert replaced a pipe bridge that used to block easily, with funding from the Lune Rivers Trust. In late summer you'll also see the pink flowers of Himalayan balsam along the Clough. It's invasive, so leave the seed heads where they are.
           
   - type: split-image
     content: |-
           ## Wildflowers and Hedgerows
-          The hay meadows in and around Garsdale are managed in the traditional way, allowing wildflowers to flourish. Meadow buttercup, eyebright and red clover are common in the fields during spring and summer.
-          The hedgerows produce an abundance of fruit through the summer and into autumn, including wild raspberries, blackberries, sloes and hazelnuts.
+          In late spring and early summer look for meadow buttercup, eyebright and red clover in the hay meadows. The date of the hay cut depends on the weather. Once the grass has been cut you'll see far fewer flowers, even in the next field along.
+
+          Stick to the line of the footpath, walking in single file through long grass. The farmer needs the hay for winter feed. In the hedgerows look for wild raspberries and blackberries in summer, then sloes and hazelnuts into autumn.
           
-    figure_src: /images/wildlife/winter-flock.jpeg
-    figure_alt: Flock of birds in winter
+    figure_src: /images/scenery/wildflowers-in-grass.png
+    figure_alt: Wildflowers among long grass
     reverse: true
   - type: markdown
     content: |-
           ## Dark Skies
-          With no street lighting and very little light pollution, Garsdale offers remarkable stargazing. The area is Dark Sky friendly, and on a clear night the Milky Way is visible to the naked eye. Winter evenings, though cold, can be extraordinary, and our [winter cottage breaks](/winter-cottage-breaks/) page covers the long nights, the woodburning stoves and walking in snow. See our [Dark Skies in Garsdale](/dark-skies-in-garsdale/) page for more on what you can see, and our [Wellness Retreats](/wellness-retreats/) page for slow, restorative breaks under the dark sky.
+          Once it's getting too dark for the binoculars, you might hear a tawny owl calling from the trees. There's no street lighting here. Take a torch to find your way back and avoid shining it into the hedges.
+
+          For stargazing, pick a clear night when the Moon is down. You may see the Milky Way with the naked eye. [Dark Skies in Garsdale](/dark-skies-in-garsdale/) has a photograph taken from [Farrier's Cottage](/properties/farriers-cottage/). For longer evenings here, see [winter cottage breaks](/winter-cottage-breaks/) and [Wellness Retreats](/wellness-retreats/).
+  - type: markdown
+    content: |-
+          ## Wildlife holidays at our holiday cottages in Garsdale
+
+          We're roughly 6 to 7 miles from Sedbergh and 9 miles from Hawes. Our three self-catering [holiday cottages](/properties/) have separate owners. Book direct with them and ask about the paths if you're unsure which way to go after rain.
+
+          ### [Roger Pot](/properties/roger-pot/)
+
+          Paul and Karen live next door. Guests have access to the river on the four acres and there's an enclosed garden. The house sleeps six in three bedrooms. The 400 metre farm track has gates and steep, uneven sections. Check the texting arrangements with Paul before driving up or down.
+
+          > “We loved the river nearby and discovering nature all around us.”
+          >
+          > Kimberley, Roger Pot, Booking.com, 21 December 2025
+
+          ### [The Old Cart House](/properties/the-old-cart-house/)
+
+          Jack and Loraine's cottage sleeps two. The river is across the road and there's a window seat on the half-landing. Guests have spotted red squirrels in the garden.
+
+          The bedroom opens onto stone steps down to the patio. If you'd sooner carry your binoculars round the side, use the ginnel by Rose Cottage. The garden isn't fully enclosed.
+
+          ### [Farrier's Cottage](/properties/farriers-cottage/)
+
+          The French doors open onto the front garden. Look across the lawn for rabbits and towards the fields for roe deer. A public right of way crosses the front and the garden isn't enclosed. There are three bedrooms for six people and a utility room for wet boots.
+  - type: items
+    collection: properties
           
   - type: cta
     button:
@@ -96,7 +145,7 @@ blocks:
           href: /properties/
     content: |-
           ## Stay in Garsdale
-          Book direct with local cottage owners - check each cottage page for availability, current prices and booking details.
+          Book direct online through the calendars at Roger Pot and The Old Cart House. For Farrier's Cottage, [ask Phil about dates and prices](/properties/farriers-cottage/contact/). The owners aim to reply to enquiries within 72 hours.
   - type: markdown
     content: |-
           ## References
@@ -106,6 +155,6 @@ blocks:
           - Lune Rivers Trust ([luneriverstrust.org.uk](https://www.luneriverstrust.org.uk/))
           - Red squirrel - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Red_squirrel))
           - Eurasian otter - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Eurasian_otter))
-          - Yorkshire Dales National Park - Dark Skies ([yorkshiredales.org.uk](https://www.yorkshiredales.org.uk/enjoy-the-dales/dark-skies/))
+          - Yorkshire Dales National Park - Dark Skies ([yorkshiredales.org.uk](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/stargazing))
           
 ---
