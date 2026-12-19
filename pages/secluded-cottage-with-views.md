@@ -51,7 +51,7 @@ blocks:
       >
       > *Amanda, Roger Pot, October 2024*
 
-      There's a table with six chairs on the grass. From there you can see the field boundaries running up the opposite side of the dale.
+      There's a table with six chairs on the grass. From there you have views of the fields running up the opposite side of the dale.
     figure_src: /images/properties/roger-pot/an-open-window-with-a-latch-and-stone-wall-visible-with-hill.jpeg
     figure_alt: Green fields on the opposite hillside through an open window at Roger Pot
     reverse: false
@@ -193,7 +193,7 @@ blocks:
       ## References
 
       - Cottage details, photographs and house rules: [Roger Pot](/properties/roger-pot/), [The Old Cart House](/properties/the-old-cart-house/) and [Farrier's Cottage](/properties/farriers-cottage/)
-      - [Roger Pot guest reviews](/properties/roger-pot/) including Amanda on the views from the house, Steven on the valley views, Rachel on privacy and Carol and Shelley on the track
+      - [Roger Pot guest reviews](/properties/roger-pot/) including Amanda on the views, Rachel on privacy and Carol and Shelley on the track
       - [Red squirrels in Garsdale](/red-squirrels-in-garsdale/), with the Sedbergh red squirrel group at [sedberghredsquirrels.org.uk](https://sedberghredsquirrels.org.uk/)
       - Yorkshire Dales National Park - [dark skies](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/stargazing) and [wildlife](https://www.yorkshiredales.org.uk/about-the-dales/wildlife/)
       - Settle-Carlisle Railway ([settle-carlisle.co.uk](https://settle-carlisle.co.uk/))

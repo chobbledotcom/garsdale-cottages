@@ -4,7 +4,7 @@ header_text: Peace and Tranquillity in Garsdale
 layout: base
 subtitle: Quiet cottage holidays in a remote Yorkshire Dales valley
 meta_title: Peace and Tranquillity in Garsdale | Quiet Yorkshire Dales Cottages
-meta_description: Peace and tranquillity in Garsdale near Sedbergh. Quiet self-catering holiday cottages, Yorkshire Dales National Park. Wildlife and walks from the door.
+meta_description: Peace and tranquillity in remote Garsdale near Sedbergh. Quiet self-catering holiday cottages, Yorkshire Dales National Park. Wildlife and walks from the door.
 blocks:
   - type: image-background
     parallax: true
