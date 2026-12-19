@@ -91,9 +91,8 @@ review_link:
   text: Leave a Review
   href: /properties/the-old-cart-house/leave-review/
 meta_title: The Old Cart House | Holiday Cottage near Sedbergh, Garsdale
-meta_description: The Old Cart House - a charming detached holiday cottage near Sedbergh
-  in Garsdale, Yorkshire Dales. Cosy retreat for couples with countryside views. One-night
-  stays welcome and you can book online - book direct.
+meta_description: Book direct online at The Old Cart House, a holiday cottage for couples in Garsdale
+  near Sedbergh. Enjoy one-night stays under Yorkshire Dales dark skies.
 locations:
 - locations/dent.md
 blocks:
@@ -122,6 +121,9 @@ blocks:
     roadside parking and countryside views up the valley.
 
 
+    ### Inside The Old Cart House
+
+
     Downstairs is an open-plan living space with exposed wooden beams and a vaulted
     ceiling. There is an electric fire, a dining table for two, and a kitchen area
     fitted under the staircase with an oven, hob, microwave, fridge/freezer and washing
@@ -137,12 +139,27 @@ blocks:
     where you can eat outside.
 
 
+    ### Stargazing from the rear patio
+
+
+    There''s a table and two chairs on the patio behind The Old Cart House.
+    With no street lighting in the dale, you can sometimes see the Milky Way
+    with the naked eye on a clear, moonless night.
+
+
+    If you''d rather avoid the stone steps from the bedroom, the ginnel between
+    The Old Cart House and Rose Cottage leads round to the patio. Take a torch.
+    If you''re here for one night, our [dark skies in Garsdale guide](/dark-skies-in-garsdale/)
+    shows you how to check when the Moon sets and whether the cloud might clear.
+
+
+    ### Walks and days out
+
+
     [Walks start from the door](/walks/), with the Pennine Bridleway and Dales Way
     both nearby, and there are marked footpaths through the dale. The riverbanks opposite
     the cottage are a good spot for [red squirrels](/red-squirrels-in-garsdale/),
     and you may also see roe deer, brown hares and a wide range of [birds](/garsdale-wildlife/).
-    On clear nights, the [dark skies](/about/) here are remarkable, as there is no street lighting,
-    and the Milky Way is visible to the naked eye.
 
 
     Sedbergh (6.4 miles) has independent bookshops, craft shops, [pubs and cafes](/eating-and-drinking-in-garsdale/),
@@ -158,6 +175,9 @@ blocks:
     Bridge traces the ancient Dent Fault along the River Clough, and it is named after the
     geologist Adam Sedgwick, who was born in nearby Dent. The Lake District is also
     within reach for a day trip, with Ambleside roughly an hour’s drive.
+
+
+    ### One-night stays at The Old Cart House
 
 
     A lot of holiday cottages in Cumbria ask for two or three nights, at weekends
