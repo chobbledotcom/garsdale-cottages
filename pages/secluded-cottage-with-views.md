@@ -15,9 +15,9 @@ blocks:
     content: |-
       ## A Secluded Holiday Cottage in Garsdale
 
-      [Roger Pot](/properties/roger-pot/) is the most secluded of our three holiday cottages in the Yorkshire Dales National Park. It's a detached stone holiday cottage in Garsdale, a quarter of a mile up a farm track from the road, with views across the dale from the hillside above the River Clough. Paul and Karen live in the barn next door.
+      [Roger Pot](/properties/roger-pot/) is a detached stone holiday cottage in Garsdale, a quarter of a mile up a farm track from the road in the Yorkshire Dales National Park. It's a dog friendly, self-catering holiday cottage that sleeps six in three bedrooms, with a woodburning stove, an enclosed garden and room for two well-behaved dogs at no extra charge. The house stands in the owners' four acres on the hillside above the River Clough, with fields and woodland round it and views across the dale.
 
-      The enclosed side garden is for guests. The house stands in the owners' four acres, with fields and woodland round it, and you'll share the track with them. It's a dog friendly, self-catering holiday cottage that sleeps six in three bedrooms, with a woodburning stove and room for two well-behaved dogs at no extra charge.
+      Roger Pot is the most secluded of our three holiday cottages. Paul and Karen live in the barn next door and you'll share the track with them. The enclosed side garden is for guests.
 
       > “The owners couldn’t have been more helpful but they also maintained our privacy.”
       >
