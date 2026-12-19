@@ -112,7 +112,9 @@ blocks:
           ## Dark Skies
           Once it's getting too dark for the binoculars, you might hear a tawny owl calling from the trees. There's no street lighting here. Take a torch to find your way back and avoid shining it into the hedges.
 
-          For stargazing, pick a clear night when the Moon is down. You may see the Milky Way with the naked eye. [Dark Skies in Garsdale](/dark-skies-in-garsdale/) has a photograph taken from [Farrier's Cottage](/properties/farriers-cottage/). For longer evenings here, see [winter cottage breaks](/winter-cottage-breaks/) and [Wellness Retreats](/wellness-retreats/).
+          For stargazing, pick a clear night when the Moon is down. You may see the Milky Way with the naked eye. [Dark Skies in Garsdale](/dark-skies-in-garsdale/) has a photograph taken from [Farrier's Cottage](/properties/farriers-cottage/).
+
+          Farrier's Cottage and [Roger Pot](/properties/roger-pot/) have woodburning stoves. [The Old Cart House](/properties/the-old-cart-house/) has an electric fire. For advice on walking in snow and making the most of the long nights, see [winter cottage breaks](/winter-cottage-breaks/) and [Wellness Retreats](/wellness-retreats/).
   - type: markdown
     content: |-
           ## Wildlife holidays at our holiday cottages in Garsdale
