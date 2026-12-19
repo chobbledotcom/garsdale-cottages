@@ -1,32 +1,83 @@
 ---
 name: 20 Minutes from the M6
 header_text: 20 Minutes from the M6
-subtitle: Cottage stays in Garsdale via junction 37 and Sedbergh
+subtitle: An overnight stop on the way to Scotland via junction 37 and Sedbergh
 layout: base
 permalink: /20-minutes-from-the-m6/
 meta_title: 20 Minutes from the M6 | Garsdale Holiday Cottages near Sedbergh
-meta_description: Break a northbound or southbound M6 journey in Garsdale, Cumbria, via junction 37 and Sedbergh. Cottages sleep 2 or 6. Check availability and minimum stays; book direct.
+meta_description: M6 junction 37 via Sedbergh. Northbound to Scotland or southbound, Garsdale cottages in Cumbria sleep 2 or 6. Check availability and minimum stays. Book direct.
 blocks:
   - type: image-background
     image: /images/scenery/rose-cottage-and-the-cart-house.jpeg
     image_alt: Stone cottages in Garsdale near Sedbergh, reached from M6 junction 37
-    content: "# 20 Minutes from the M6"
+    content: "# 20 Minutes from the M6: An Overnight Stop on the Way to Scotland"
   - type: markdown
     content: |-
           ## A Cottage Break off the Motorway
 
-          Garsdale's holiday cottages are around twenty minutes from M6 junction 37 in favourable driving conditions, reached through Sedbergh on the A684. They are in [Cumbria](/places/cumbria/), within the Yorkshire Dales National Park, with walks and countryside around them rather than motorway services outside the door. The time is an estimate from the junction, not a guaranteed arrival time at every cottage: traffic through Sedbergh, weather, farm vehicles and the final access can all add to it.
+          For an overnight stop on the way to Scotland, [The Old Cart House](/properties/the-old-cart-house/) sleeps two and takes one-night bookings. Our [holiday cottages](/properties/) in Garsdale, [Cumbria](/places/cumbria/), are about twenty minutes from M6 junction 37 on the A684 through [Sedbergh](/locations/sedbergh/), with walks from the door in the Yorkshire Dales National Park.
 
-          If you are travelling north towards Scotland or south towards Lancashire and the Midlands, a stay here can break up the journey and leave time for a walk or a day in the Dales. These are self-catering holiday cottages, not a roadside hotel. Availability, minimum stays, arrival days and check-in times must be checked for your dates before booking. Do not assume a single-night stopover, a same-day booking or a late arrival is available.
+          That's twenty minutes **each way** in good conditions. Allow roughly forty minutes off the motorway for the driving alone, about eleven miles out and the same again in the morning. Traffic through Sedbergh, farm vehicles, bad weather and the last bit up to your cottage can all add time.
+
+          If you'll be getting in late and want to be back on the M6 at first light, you may prefer a motorway hotel. There are no services at junction 37. We'd come into the dale while there's still time for a walk before tea.
+  - type: split-image
+    content: |-
+          ## One night between southern England and Scotland
+
+          > "Our stay at The Old Cart House was sadly just a one night stop on a journey between family in the south of England and home in north Scotland but what a perfect stop!"
+          >
+          > *Liz Hunter, [Google review](https://www.google.com/maps/contrib/104607370374084390311?hl=en), 4 September 2026*
+
+          Liz took the dog out from [Garsdale Station](/places/garsdale-station/) when she arrived and from Dandra Garth the following morning. The station is a drive further up the dale. You can get to Dandra Garth on foot from [The Old Cart House](/properties/the-old-cart-house/).
+
+          If you're deciding where to stop between London and Scotland, put your final destination into your route planner first. For a drive to Glasgow up the M6 you'll already have done the longer stretch by the time you get to Sedbergh. For the north of Scotland, check how much driving you've got left beyond Glasgow or Edinburgh.
+    figure_src: /images/properties/the-old-cart-house/a-river-flowing-alongside-a-road-with-leafless-trees-and-a-h.jpeg
+    figure_alt: The River Clough beside the road near The Old Cart House in winter
+    reverse: true
   - type: markdown
     content: |-
           ## From M6 Junction 37 via Sedbergh
 
-          Leave the M6 at junction 37 and take the A684 towards Sedbergh, around five miles away. Continue through Sedbergh following the route towards Kirkby Stephen, then take the A684 right turn signposted Garsdale and Hawes shortly beyond the town. Follow the A684 east up the dale for about another six miles, using the directions supplied by your cottage owner for the final entrance.
+          You can leave and rejoin the M6 in either direction at [junction 37](https://www.roads.org.uk/motorway/m6/120). Coming from the south or down from Scotland, take the Sedbergh side of the junction, away from Kendal.
 
-          The postcode for [The Old Cart House](/properties/the-old-cart-house/) and [Roger Pot](/properties/roger-pot/) is **LA10 5PQ**, but a shared rural postcode is not a substitute for those final directions. Roger Pot is reached by a gated farm track near the village bridge. The Old Cart House is further east along the road, past the village hall and church. [Farrier's Cottage](/properties/farriers-cottage/) has its own arrival instructions; use the address and access details confirmed for that property.
+          1. Follow the A684 for about five miles to **Sedbergh**. Go through the town following signs for Kirkby Stephen.
+          2. About 500 metres out of Sedbergh, turn **right** on the A684 for Garsdale and Hawes. It's about another six miles to the cottages.
+          3. For [The Old Cart House](/properties/the-old-cart-house/), cross the bridge and go past the village hall. Round the sharp bend you'll pass the church on your left. Look for the green door on the right opposite the River Clough, about 300 yards past the church.
 
-          Roger Pot's track is about 400 metres long, single width, steep and uneven in places, with gates to open. The owner uses a texting system for movements up and down it. Very low-profile cars may need to remain by the road, so discuss access before choosing the cottage. Our [getting here](/getting-here/) page has fuller directions from both Sedbergh and Hawes.
+          In the morning go back through Sedbergh on the A684 towards Kendal. At junction 37 take the **M6 northbound** for Carlisle and Scotland or the **M6 southbound** for Lancaster, Lancashire and the Midlands.
+  - type: split-image
+    content: |-
+          ## Finding the right door after dark
+
+          [The Old Cart House](/properties/the-old-cart-house/) and [Roger Pot](/properties/roger-pot/) share the postcode **LA10 5PQ**. Save your owner's directions before you set off as mobile coverage is patchy. Take a torch as there's no street lighting.
+
+          The Old Cart House has roadside parking for one car outside. Check your arrival time and how to get the key with Jack and Loraine before booking a late stopover. If traffic holds you up, ring them when it's safe to stop.
+
+          Electric vehicle charging is available at The Old Cart House. Discuss it with Jack and Loraine on arrival as there may be a small charge. If you need a charge to get away in the morning, check with them before booking that it'll suit your car.
+    figure_src: /images/properties/the-old-cart-house/the-exterior-entrance-of-a-stone-house-with-a-green-door-and.jpeg
+    figure_alt: The green door and slate name sign at The Old Cart House
+    reverse: false
+  - type: markdown
+    content: |-
+          ## Tea in Sedbergh or at the cottage
+
+          We'd stop for tea in Sedbergh on the way in. Otherwise you've another twelve miles or so to drive there and back once you've unpacked. Try the [Black Bull](/places/black-bull-inn-sedbergh/) and ring ahead to check [food service](https://www.theblackbullsedbergh.co.uk/eat/) and where you can sit with a dog. There are more places for [eating and drinking near Garsdale](/eating-and-drinking-in-garsdale/).
+
+          If you're cooking, pick up groceries in Sedbergh or bring enough for tea and breakfast if you'll miss the shops. Jack and Loraine leave tea, coffee and a [welcome basket](/cottages-with-a-welcome-hamper/) of local treats. Bring milk.
+  - type: split-callout
+    figure_icon: hugeicons:walking
+    figure_name: A dog friendly stopover off the M6
+    figure_subtitle: The Old Cart House takes one well-behaved pet.
+    figure_variant: primary
+    reverse: true
+    content: |-
+          ## Two short walks with a dog
+
+          **Before tea**, follow one of the lower footpaths by the River Clough. These are mostly level. If you're late or the river's up, leave the riverside walk for another day.
+
+          **After breakfast**, take the bridleway beside Dandra Garth up through the woods. You might see a [red squirrel](/red-squirrels-in-garsdale/). At the gate at the top of the wood turn back the way you came, as the path beyond goes over the hill towards Dent.
+
+          Keep your dog on a lead round the sheep and on the [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/). The garden at The Old Cart House isn't fully enclosed, so stay out with your dog.
   - type: image-cards
     image_aspect_ratio: "4/3"
     items:
@@ -45,20 +96,28 @@ blocks:
     intro_content: |-
           ## Choose a Cottage for Two or Six
 
-          Each cottage is owned separately. Roger Pot and The Old Cart House show current prices and availability in their booking widgets; Farrier's Cottage takes enquiries through its contact form. The [cottage comparison](/properties/) sets out bedrooms, pets, parking and facilities, so you can choose on more than journey time alone.
+          Of our three self-catering holiday cottages, [The Old Cart House](/properties/the-old-cart-house/) is the one we'd check first for a single night. For a same-day booking, see [last minute and one night stays](/last-minute-and-one-night-stays/).
+
+          You can check current prices and availability and book [Roger Pot](/properties/roger-pot/) online too. Ask Paul about minimum stays and arrival days. For [Farrier's Cottage](/properties/farriers-cottage/), use Phil's enquiry form. Check before counting on a one-night stopover at either of the larger cottages. The [cottage comparison](/properties/) covers bedrooms, pets and parking.
   - type: markdown
     content: |-
           ## Before a Northbound or Southbound Stopover
 
-          Confirm your booking and arrival arrangements before leaving the motorway. Bring groceries for your first evening, especially if reaching Garsdale after the shops in Sedbergh have closed, and download the directions because mobile coverage in the dale can be patchy. Check current traffic and weather, and allow enough time for an unhurried final approach after dark.
+          Check your booking confirmation and check-in times before leaving home. Look at [National Highways](https://nationalhighways.co.uk/roads-and-travel/live-travel-updates/current-incidents-disruptions-and-delays/) for the M6 and [Traffic Scotland](https://www.traffic.gov.scot/travel-news/live-traffic-information) for the Scottish leg. If snow or ice is forecast, speak to your owner about the [winter roads](/winter-cottage-breaks/) before leaving the motorway.
 
-          If you have time before continuing north or south, [Sedbergh](/locations/sedbergh/) has bookshops and cafes, [Farfield Mill](/places/farfield-mill-sedbergh/) is on the approach to the dale, and our [walks page](/walks/) covers local outings. The [Howgill Fells](/places/howgill-fells/) need more time and preparation than a short roadside stroll. For a longer break, the [Lake District](/places/lake-district/) is a day-trip option to the west; Garsdale itself is outside the Lakes. Our [last minute and one night stays](/last-minute-and-one-night-stays/) page explains how one-night and short-notice bookings work at The Old Cart House.
+          The turn for [Roger Pot](/properties/roger-pot/) is on the left by the bridge if you're coming from Sedbergh. Roger Pot's gated farm track is about 400 metres long, single width, steep and uneven in places. Paul uses a texting system so cars don't meet on it. Very low cars may have to stay down by the road. Ask Paul before booking.
+
+          Use Phil's own directions for [Farrier's Cottage](/properties/farriers-cottage/). Our [getting here](/getting-here/) directions cover both Sedbergh and Hawes.
+
+          ### A morning in Sedbergh
+
+          On your way back to the M6 you'll pass [Farfield Mill](/places/farfield-mill-sedbergh/) before you reach the bookshops and cafés in [Sedbergh](/locations/sedbergh/). If you're staying another night, our [walks page](/walks/) covers longer outings in the [Howgill Fells](/places/howgill-fells/). The [Lake District](/places/lake-district/) is a day trip to the west. Garsdale itself is outside the Lakes.
   - type: cta
     button:
-      text: Compare Cottages and Check Dates
-      href: /properties/
+      text: Check Dates at The Old Cart House
+      href: /properties/the-old-cart-house/
     content: |-
           ## Book Direct with the Cottage Owner
 
-          Check the cottage page for current prices, availability and booking details, and ask the owner if your proposed stopover fits the minimum stay and arrival arrangements. No agency booking fee or commission is added on the direct route.
+          Choose your arrival date and the following day for a one-night stay at The Old Cart House. You'll see the price before you confirm your booking. No agency booking fee or commission is added when you book direct. For six people, [compare cottages and check dates](/properties/) with the owners.
 ---
