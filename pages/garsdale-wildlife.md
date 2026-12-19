@@ -15,7 +15,7 @@ blocks:
           
   - type: markdown
     content: |-
-          For a wildlife holiday in Garsdale, you can walk from the village through ancient woodland beside Dandra Garth, watch the River Clough or head up onto the open moorland. We're between Sedbergh and Hawes in the Yorkshire Dales National Park. The hay meadows come into flower in early summer, while the bare branches make it easier to follow a red squirrel through the trees in winter.
+          On a wildlife holiday in Garsdale, you can follow the bridleway through ancient woodland beside Dandra Garth, watch the River Clough or head up onto the open moorland. We're between Sedbergh and Hawes in the Yorkshire Dales National Park. The hay meadows come into flower in early summer, while the bare branches make it easier to follow a red squirrel through the trees in winter.
 
           If you're here for a weekend, we'd leave one morning free for the river valley. A dipper on a stone is a much more likely sight than an otter. On 13 November 2026 we shared [film of hen pheasants turning over the fallen leaves](https://www.facebook.com/reel/1562873805868930/) beside the Clough.
           

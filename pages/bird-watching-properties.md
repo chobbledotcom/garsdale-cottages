@@ -153,7 +153,7 @@ blocks:
 
           Leave the sound off when you're out. Playing calls to bring a bird closer can disturb it, especially in the breeding season. If a bird keeps calling at you, move on and keep away from nests and barn entrances.
 
-          ### Walking with a dog
+          ## Walking with a dog
 
           On [open access land](https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam) you must use a lead no longer than two metres from 1 March to 31 July to protect ground-nesting birds, and at any time of year around livestock. Check the signs for local restrictions. Our [dog friendly walks in the Yorkshire Dales](/dog-friendly-walks-in-the-yorkshire-dales/) include alternatives to the open moor.
   - type: features
