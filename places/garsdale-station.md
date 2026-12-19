@@ -53,7 +53,7 @@ blocks:
 
           ### Garsdale Station parking
 
-          National Rail lists no station car park. In July 2026 the [Darlington & Stockton Times](https://www.darlingtonandstocktontimes.co.uk/news/26260166.remote-settle-carlisle-stop-marks-milestone-anniversary/) reported free visitor parking through the railway bridge on the far side of the station, away from the railway houses.
+          For the car park, drive under the railway bridge to the far side of the station, away from the railway houses. The [Darlington & Stockton Times](https://www.darlingtonandstocktontimes.co.uk/news/26260166.remote-settle-carlisle-stop-marks-milestone-anniversary/) reported in July 2026 that visitors could park there free of charge.
 
           Check the signs before leaving the car for a day out. Keep private access to the cottages clear. If you're getting a lift back, agree which side of the bridge to meet on.
 
