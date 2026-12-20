@@ -63,6 +63,10 @@ First person is more honest than corporate "we", and small owners talk like that
 
 ### 2. Specifics over abstractions
 
+For walking and driving directions, link the current route or access guide from the land manager, National Park, local authority or specialist body beside the advice. Check the date and any closures, reroutes, weather or dog restrictions. Replace outdated links rather than leaving competing directions. Distinguish the full walk from a section of it.
+
+Measure drives from the named start, via the junctions in the written order, back to the stated finish. Check where each point lands on the road and inspect the turns for unintended detours or U-turns. Don't use a pub, shop or car park as a waypoint unless the directions actually take drivers there. Add the legs before rounding, then update the route text, table, summary, metadata and links from other pages together.
+
 A grandfather clock in the dining room, not "characterful interiors". The River Clough, not "a nearby river". Wensleydale Creamery, Farfield Mill, Danny Bridge, real years (1675, the 1845 survey), real distances (Sedbergh 7 miles). The voice gets its credibility from being specific. The property photos are full of usable specifics - look at them before writing.
 
 ### 3. Plain word choice

@@ -14,11 +14,15 @@ blocks:
     content: |-
           ## Family Holidays in Garsdale
 
-          Garsdale is a quiet valley in the Yorkshire Dales National Park, between Sedbergh and Hawes, and it works well for a family holiday. There is a river to paddle in below Roger Pot, red squirrels in the woodland at Dandra Garth, footpaths that start at the door, and a station on the Settle-Carlisle line a few minutes up the dale. In spring the curlews arrive from the coast to nest and you can hear them calling from the fields.
+          Garsdale is a quiet valley in the Yorkshire Dales National Park, between Sedbergh and Hawes, and it works well for a family holiday. There is a stretch of the River Clough below Roger Pot, red squirrels in the woodland at Dandra Garth, footpaths that start at the door, and a station on the Settle-Carlisle line a few minutes up the dale. In spring the curlews arrive from the coast to nest and you can hear them calling from the fields.
 
           Our self-catering holiday cottages sleep from two to six people, so a larger family or two families sharing have somewhere to stay without splitting up. [Roger Pot](/properties/roger-pot/) and [Farrier's Cottage](/properties/farriers-cottage/) both sleep six across three bedrooms. [The Old Cart House](/properties/the-old-cart-house/) sleeps two and is the one for a couple.
 
-          The three cottages are owned separately, so you deal with the person who owns and runs the house rather than a call centre. Paul, who owns Roger Pot, lives in the barn next door, which is handy if a gate is stuck or the stove needs explaining. That matters more than usual with children, because the questions tend to be practical ones about gates, stairs, cot space and how far the nearest shop is.
+          The three cottages are owned separately, so you deal with the person who owns and runs the house rather than a call centre. Paul, who owns Roger Pot with Karen, lives in the barn next door, which is handy if a gate is stuck or the stove needs explaining. That matters more than usual with children, because the questions tend to be practical ones about gates, stairs, cot space and how far the nearest shop is.
+
+          > “As a bonus the kids (and adults) will love the sheep and two horses around the site.”
+          >
+          > *Paul, a guest at Roger Pot, August 2023*
   - type: features
     intro_content: "## At a Glance"
     items:
@@ -27,7 +31,7 @@ blocks:
         description: "[Roger Pot](/properties/roger-pot/) and [Farrier's Cottage](/properties/farriers-cottage/) each have three bedrooms, so there is room for a larger family or two families sharing."
       - icon: hugeicons:droplet
         name: River Paddling
-        description: Guests at Roger Pot have access to a stretch of the River Clough within the owner's four acres, which is shallow enough for paddling in normal conditions.
+        description: Guests at Roger Pot have access to a stretch of the River Clough within the owner's four acres. Always supervise children by the river. Avoid paddling after heavy rain.
       - icon: hugeicons:tree-01
         name: Wildlife on the Doorstep
         description: Red squirrels, roe deer, brown hares and birds at the feeders. The paths beside Dandra Garth are the reliable place for [red squirrels](/red-squirrels-in-garsdale/).
@@ -36,7 +40,7 @@ blocks:
         description: "[Garsdale Station](/places/garsdale-station/) is a few minutes up the dale, and the journey over the viaducts to Dent, Ribblehead or Carlisle is a day out in itself."
       - icon: hugeicons:umbrella
         name: Wet Weather Plans
-        description: "[White Scar Cave](/places/white-scar-cave/), the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/), [Farfield Mill](/places/farfield-mill-sedbergh/) and the cinema at the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) all work on a rainy day, and there are more on our [rainy day things to do](/rainy-day-things-to-do-in-the-yorkshire-dales/) page."
+        description: "Try the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/), [Farfield Mill](/places/farfield-mill-sedbergh/) and the cinema at the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) on a rainy day. Check the weather before heading to [White Scar Cave](/places/white-scar-cave/). See our [rainy day things to do](/rainy-day-things-to-do-in-the-yorkshire-dales/) page."
       - icon: hugeicons:home-01
         name: Room to Spread Out
         description: A separate dining room at both six-berth cottages, a utility room for wet coats and boots, and an enclosed side garden at Roger Pot.
@@ -61,9 +65,15 @@ blocks:
 
           [The Forbidden Corner](/places/the-forbidden-corner-middleham/) at Middleham, near Leyburn, is a garden of tunnels, chambers, follies and surprises set in four acres. Pushchair and wheelchair access is very limited and large parts of it are not accessible, so bring a carrier for very small children. It sits across the dale from Hawes, so a visit can be combined with [Aysgarth Falls](/places/aysgarth-falls/) or [Bolton Castle](/places/bolton-castle/) on the same day.
 
-          [White Scar Cave](/places/white-scar-cave/) near Ingleton is the longest show cave in Britain, with guided tours of about eighty minutes through a mile of passages. The cave stays at 8°C all year, so take a jumper even in July, and the electric lighting and guide make it a reasonable outing with children who are not keen on the dark. It pairs well with the [Ingleton Waterfalls Trail](/places/ingleton-waterfalls-trail/), which is a four and a half mile circular route taking between two and a half and four hours. That one is for older children with decent boots.
+          [White Scar Cave](/places/white-scar-cave/) near Ingleton is the longest show cave in Britain, with guided tours of about eighty minutes through a mile of passages. It's 8°C in the cave, so take a jumper even in July. There are 97 steps and low sections where you need to bend down. You can't take a buggy or carry a baby in a backpack on the tour.
 
-          [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) in Hawes runs cheesemaking demonstrations and lets you taste the cheeses, and the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) in the same town has family events through the year. [Bolton Castle](/places/bolton-castle/) is worth the drive for the Mary Queen of Scots connection and the views. [Brough Castle](/places/brough-castle/) is a free English Heritage ruin at Church Brough near Stainmore, and [Pendragon Castle](/places/pendragon-castle/) is a privately owned ruin in Mallerstang with public access to the outside only. For older children who want something faster, [Go Ape](/places/go-ape-grizedale-forest/) at Grizedale Forest and the zip line at [Honister Slate Mine](/places/honister-slate-mine/) are both in the Lake District.
+          For a longer walk, try the [Ingleton Waterfalls Trail](/places/ingleton-waterfalls-trail/). Allow two and a half to four hours for the four and a half mile circuit. We'd save that one for older children with decent boots.
+
+          [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) in Hawes runs cheesemaking demonstrations and offers samples of selected cheeses. The [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) in the same town has family events through the year. Check before going in January as the museum closes for much of the month.
+
+          [Bolton Castle](/places/bolton-castle/) is worth the drive for the Mary Queen of Scots connection and the views. [Brough Castle](/places/brough-castle/) is a free English Heritage ruin at Church Brough near Stainmore, and [Pendragon Castle](/places/pendragon-castle/) is a privately owned ruin in Mallerstang. View it from the gate as there's no public access beyond it.
+
+          For older children who want something faster, [Go Ape](/places/go-ape-grizedale-forest/) at Grizedale Forest and the zip line at [Honister Slate Mine](/places/honister-slate-mine/) are both in the Lake District.
     figure_src: /images/places/the-forbidden-corner-middleham.jpg
     figure_alt: Tunnels and stone follies at The Forbidden Corner near Middleham
     reverse: false
@@ -71,18 +81,34 @@ blocks:
     content: |-
           ## Rainy Days with Children
 
-          Rain is part of the deal in the Dales, so it is worth having somewhere indoors in mind before you set off. [Farfield Mill](/places/farfield-mill-sedbergh/) is on the road between Garsdale and Sedbergh, with exhibitions, craft work and a cafe, and it fills a wet morning without a long drive. Hawes has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) and the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/), both of which have something for children to watch. Kendal has the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) with its cinema, music, comedy and family theatre.
+          Rain is part of the deal in the Dales, so it is worth having somewhere indoors in mind before you set off.
 
-          [White Scar Cave](/places/white-scar-cave/) is underground and lit, so the weather does not matter once you are inside. [Hardraw Force](/places/hardraw-force/) is a short walk on laid-out paths behind the [Green Dragon](/places/green-dragon-inn-hardraw/), with a small entrance fee, and the paths there are level and gravelled.
+          [Farfield Mill](/places/farfield-mill-sedbergh/) is on the road between Garsdale and Sedbergh, with exhibitions, craft studios and a tea room. The mill closes on Tuesdays and takes a winter break. Check dates around Christmas and New Year.
+
+          Hawes has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) and the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/), both of which have something for children to watch. Kendal has the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) with its cinema, music, comedy and family theatre.
+
+          [White Scar Cave](/places/white-scar-cave/) is lit, but tours depend on the weather. Check [today's tours](https://whitescarcave.co.uk/) before you set off.
+
+          [Hardraw Force](/places/hardraw-force/) is a short walk on level gravel paths behind the [Green Dragon](/places/green-dragon-inn-hardraw/). There's an entrance charge. Ring ahead for winter opening times.
   - type: split-image
     content: |-
           ## Walks and Outdoor Days
 
-          There are [walks from the door](/walks/) that work with children. The [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) along the River Clough at Danny Bridge is short and follows the river, with rocks and a fault line to look at; keep to the marked path, as the trail crosses private farmland. [Cotter Force](/places/cotter-force/) has a parking area nearby and a flat pathway beside the river to the waterfall. [Hardraw Force](/places/hardraw-force/) is similarly easy underfoot, on a level gravelled path. [Cautley Spout](/places/cautley-spout/) is a longer walk, with some steep sections if you go up beside the fall, so it is one for older legs and a dry day.
+          There are [walks from the door](/walks/) that work with children.
 
-          The two local caves, [Tom Croft Cave](/places/tom-croft-cave/) and [Dovecote Cave](/places/dovecote-cave/), are unlit natural caves to visit with a torch, and the ground inside is uneven. [Semerwater](/places/semerwater/) is the closest lake, in Raydale, with footpaths around the shore and space for a picnic.
+          For a walk by the river, [Cotter Force](/places/cotter-force/) has a parking area nearby and a flat pathway beside the river to the waterfall. [Hardraw Force](/places/hardraw-force/) is similarly easy underfoot, on a level gravelled path. [Cautley Spout](/places/cautley-spout/) is a longer walk, with some steep sections if you go up beside the fall, so it is one for older legs and a dry day.
 
-          The river below Roger Pot is shallow enough for paddling and for fishing, and children need supervising there at all times. The red squirrels are easiest to see on the path beside Dandra Garth and on the riverbank opposite, and they occasionally come to the garden feeders at the cottages. On a clear night the [dark skies](/dark-skies-in-garsdale/) are worth staying up for, since there is no street lighting in the dale and the Milky Way is visible to the naked eye.
+          The [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) on the River Clough at Danny Bridge is a 1.5 km walk with steep riverbanks, steps and stiles. Allow about 90 minutes and wear walking boots. Keep to the marked route over private farmland beside the river. No dogs on the trail. Skip it in wet weather when the river can rise quickly.
+
+          Don't go into the two natural caves, [Tom Croft Cave](/places/tom-croft-cave/) and [Dovecote Cave](/places/dovecote-cave/). Neither has a visitor route like White Scar Cave.
+
+          For a picnic by the lake try [Semerwater](/places/semerwater/) in Raydale.
+
+          Always supervise children by the river below Roger Pot, whether you're paddling or fishing. Ask Paul or Karen about the riverbank and keep out of the water when the river is high or running fast.
+
+          The red squirrels are easiest to see on the path beside Dandra Garth and on the riverbank opposite, and they occasionally come to the garden feeders at the cottages.
+
+          On a clear, moonless night between autumn and spring you may see the Milky Way with the naked eye. Our [dark skies](/dark-skies-in-garsdale/) guide has tips for stargazing with children.
 
           [Garsdale Station](/places/garsdale-station/) on the Settle-Carlisle line is a few minutes up the dale. The run north over the viaducts to Kirkby Stephen and Carlisle, or south towards Settle, is one of the great railway journeys in England and needs no planning beyond checking the timetable.
     figure_src: /images/places-of-interest/grisedale-valley.jpeg
@@ -95,7 +121,7 @@ blocks:
 
           A few things are worth knowing before you arrive with children.
 
-          **The farm track at Roger Pot** is 400 metres long, single width, with two or three gates to open for the owner's horses, and it is steep and uneven in places because of the drainage channels. A normal car manages it, but very low profile cars are better left on the road. Because the track is single width, the owner runs a simple texting system so that guests and the owner know when someone is coming up or down.
+          **The farm track at Roger Pot** is 400 metres long, single width, with two or three gates to open for the owner's horses, and it is steep and uneven in places because of the drainage channels. A normal car manages it, but very low profile cars are better left on the road. Paul and Karen use a texting system for the uphill journey. Text before you drive up to Roger Pot to avoid meeting a car coming down.
 
           **The garden at Farrier's Cottage** is not enclosed, and there is a public right of way across the front of the house, so small children and dogs need watching. Roger Pot's side garden is enclosed.
 
@@ -119,7 +145,13 @@ blocks:
     content: |-
           ## Eating Out with Children
 
-          The pubs, cafes and tea rooms within easy reach are listed in full on our [eating and drinking page](/eating-and-drinking-in-garsdale/). The nearest place to eat is the [Moorcock Inn](/places/moorcock-inn/) at Garsdale Head, at the top of the dale, which is now a licensed tea room rather than a pub and does cakes, sandwiches and ice cream. Others within an easy drive are the [Green Dragon](/places/green-dragon-inn-hardraw/) at Hardraw, which serves food and has a music night on Wednesdays, the [White Hart](/places/white-hart-inn-hawes/) and the [Board Inn](/places/board-inn-hawes/) in Hawes, and the [Red Lion](/places/red-lion-sedbergh/) in Sedbergh. The [Cross Keys](/places/cross-keys-temperance-inn-cautley/) at Cautley is a temperance inn, so there is no alcohol, and [Stone Close tea room](/places/stone-close-tea-room-dent/) in Dent is a good stop after a day out.
+          The pubs, cafes and tea rooms within easy reach are listed in full on our [eating and drinking page](/eating-and-drinking-in-garsdale/).
+
+          The [Moorcock Inn](/places/moorcock-inn/) at Garsdale Head is a licensed tea room, rather than a pub. Check opening days before driving up for sandwiches, cakes or ice cream.
+
+          For a pub meal try the [Green Dragon](/places/green-dragon-inn-hardraw/) at Hardraw, the [White Hart](/places/white-hart-inn-hawes/) or the [Board Inn](/places/board-inn-hawes/) in Hawes, or the [Red Lion](/places/red-lion-sedbergh/) in Sedbergh. Check with the Green Dragon for music nights and ask the Board Inn about winter food service.
+
+          The [Cross Keys](/places/cross-keys-temperance-inn-cautley/) at Cautley is a temperance inn, so there's no alcohol. The [Stone Close tea room](/places/stone-close-tea-room-dent/) in Dent usually opens Wednesday to Sunday. Check the day's hours before counting on a late tea.
 
           Food service times move about with the season round here, so it is worth ringing ahead if you are driving over specially with hungry children in the car.
   - type: cta
@@ -129,7 +161,7 @@ blocks:
     content: |-
           ## Book a Family Holiday Cottage in Garsdale
 
-          Book direct with the owners - no agency booking fee is added on the direct route - and ask them about cots, highchairs and the farm track.
+          Book direct with the owners and there's no agency booking fee. Ask about cots, highchairs and the farm track before you choose. You can complete your booking online for Roger Pot or The Old Cart House. For Farrier's Cottage, [ask Phil about dates and prices](/properties/farriers-cottage/contact/).
   - type: icon-links
     intro_content: "## Before You Book"
     items:
@@ -149,7 +181,7 @@ blocks:
     content: |-
           ## References
 
-          - Yorkshire Dales National Park - [Garsdale](https://www.yorkshiredales.org.uk/places/garsdale/), [breeding waders](https://www.yorkshiredales.org.uk/about/wildlife/species/animals/birds/waders/) and [dark sky](https://www.yorkshiredales.org.uk/park-authority/looking-after/dark-sky/)
+          - Yorkshire Dales National Park - [Garsdale](https://www.yorkshiredales.org.uk/points-of-interest/garsdale), [breeding waders](https://www.yorkshiredales.org.uk/our-work/nature/nature-projects/breeding-waders) and [dark sky](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/stargazing)
           - Cottage details and house rules: [Roger Pot](/properties/roger-pot/), [Farrier's Cottage](/properties/farriers-cottage/) and [The Old Cart House](/properties/the-old-cart-house/) (information supplied by the owners)
           - [Getting Here](/getting-here/) - distances to Sedbergh and Hawes
           - [The Forbidden Corner, Middleham](https://www.theforbiddencorner.co.uk/) ([access information](https://www.theforbiddencorner.co.uk/booking/))
@@ -159,21 +191,21 @@ blocks:
           - [Wensleydale Creamery](https://www.wensleydale.co.uk/)
           - [Bolton Castle](https://boltoncastle.co.uk/)
           - [Brough Castle, English Heritage](https://www.english-heritage.org.uk/visit/places/brough-castle/)
-          - [Pendragon Castle, Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1007156) ([access](https://en.wikipedia.org/wiki/Pendragon_Castle))
+          - [Pendragon Castle, Yorkshire Dales National Park](https://www.yorkshiredales.org.uk/points-of-interest/pendragon-castle) and [Visit Eden's access advice](https://www.visiteden.co.uk/outdoor-adventures/cycling-in-eden/cycle-routes-appleby-and-kirkby-stephen/mallerstang-and-pendragon-castle-ride/)
           - [Go Ape Grizedale](https://goape.co.uk/locations/grizedale/)
           - [Honister Slate Mine](https://honister.com/)
           - [Farfield Mill](https://www.farfieldmill.org/)
           - [Brewery Arts Centre, Kendal](https://www.breweryarts.co.uk/)
-          - [Hardraw Force](http://www.hardrawforce.com/waterfall.html) and [The Green Dragon at Hardraw](https://thegreendragonhardraw.co.uk/) ([Wednesday live music](https://www.facebook.com/GreenDragonInnHardraw/))
+          - [Hardraw Force](http://www.hardrawforce.com/waterfall.html) and [The Green Dragon at Hardraw](https://thegreendragonhardraw.co.uk/) (check dates for [Wednesday live music](https://www.facebook.com/GreenDragonInnHardraw/))
           - [Sedbergh Market](https://www.sedbergh.org.uk/locations/sedbergh-market/) and [Hawes market](https://www.yorkshire.com/hawes/guides/visiting/tourist-questions-when-is-hawes-market-on)
           - [Cross Keys Temperance Inn](https://www.cautleyspout.co.uk/)
           - [Stone Close Tea Room, Dent](https://stoneclose.com/)
           - [Powells, Sedbergh](https://www.sedbergh.org.uk/locations/powells/) and [Spar, Sedbergh](/places/spar-sedbergh/)
-          - [Sedgwick Geological Trail](https://www.kgg.org.uk/sedgwick.html)
+          - [Sedgwick Geological Trail and current access advice (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) from Cumbria GeoConservation
           - Local caves: [Tom Croft Cave](/places/tom-croft-cave/) and [Dovecote Cave](/places/dovecote-cave/)
           - Local pubs and tea rooms: [Moorcock Inn](/places/moorcock-inn/) (tea room), [White Hart](/places/white-hart-inn-hawes/), [Board Inn](/places/board-inn-hawes/) and [Red Lion](/places/red-lion-sedbergh/)
-          - [Cotter Force](https://www.yorkshiredales.org.uk/places/cotter_force/) and [Semerwater](https://www.yorkshiredales.org.uk/places/semer_water/) - Yorkshire Dales National Park
-          - [Cautley Spout](https://www.yorkshiredales.org.uk/places/cautley_spout/) and [the Cautley walk](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/)
+          - [Cotter Force](https://www.yorkshiredales.org.uk/points-of-interest/cotter-force) and [Semerwater](https://www.yorkshiredales.org.uk/points-of-interest/semer-water) - Yorkshire Dales National Park
+          - [Cautley Spout](https://www.yorkshiredales.org.uk/points-of-interest/cautley-spout) and [the Cautley walk](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/)
           - Settle-Carlisle Railway ([settle-carlisle.co.uk](https://settle-carlisle.co.uk/))
 ---
 

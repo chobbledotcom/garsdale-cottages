@@ -93,7 +93,11 @@ blocks:
 
           For shorter walks near Hawes, there's a graded path from a lay-by on the A684 to Cotter Force, called Cotterdale Force in some of our guides. The falls are on Cotterdale Beck. For a walk through old farmsteads and open fell, read [Grisedale: The Dale That Died](/grisedale/). Our [farming in Garsdale](/farming-in-garsdale/) guide explains the Swaledale sheep you'll see and how the farming year shapes life in the dale. Keep dogs on a lead around stock.
 
-          You don't need a long walk to see the Dent Fault. The [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) follows the Clough from Danny Bridge for about 600 metres. At the Dent Fault you go from limestone to older mudstone. There are information boards along the Sedgwick Geological Trail, which is named after Adam Sedgwick, who was born in Dent. Take care on the steep riverbank after rain. Our [caves and geological features](/caves-and-geological-features/) guide has more on the Dent Fault and trips such as White Scar Cave, near Ingleton.
+          You don't need a long walk to see the Dent Fault. The [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) follows the Clough from Danny Bridge. The 12 stops cover about 600 metres of the valley. Allow 90 minutes for the whole 1.5 km walk, including the paths from and back to the car park.
+
+          At the Dent Fault you go from limestone to older mudstone. The Sedgwick Geological Trail takes its name from Adam Sedgwick, who was born in Dent. Take walking boots for the steep riverbank and download [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) before you go. No dogs on the trail. Avoid it in wet weather.
+
+          Our [caves and geological features](/caves-and-geological-features/) guide has more on the Dent Fault and trips such as White Scar Cave, near Ingleton.
   - type: split-image
     dark: false
     reverse: true

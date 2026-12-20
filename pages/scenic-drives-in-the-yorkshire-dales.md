@@ -4,7 +4,7 @@ header_text: Scenic Drives in the Yorkshire Dales
 subtitle: Five circular drives from Garsdale, with places to park and a short walk on each route
 layout: base
 meta_title: Scenic Drives in the Yorkshire Dales | Five Garsdale Routes
-meta_description: Plan a Yorkshire Dales driving holiday from Garsdale. Five round trips from 36 to 71 miles, with Buttertubs Pass, Dentdale, the Eden Valley and Windermere.
+meta_description: Plan a Yorkshire Dales driving holiday from Garsdale. Five round trips from 35 to 69 miles, with Buttertubs Pass, Dentdale, the Eden Valley and Windermere.
 blocks:
   - type: image-background
     parallax: true
@@ -23,11 +23,11 @@ blocks:
 
           | Drive | Round trip |
           | --- | --- |
-          | Buttertubs Pass, Muker and Keld | 45 miles, a day |
+          | Buttertubs Pass, Muker and Keld | 43 miles, a day |
           | Wensleydale and Aysgarth Falls | 39 miles, half a day |
-          | Dentdale and Ribblehead | 44 miles, a day |
-          | Kirkby Stephen and the Eden Valley | 36 miles, half a day |
-          | Bowness and the south end of Windermere | 71 miles, a day |
+          | Dentdale and Ribblehead | 42 miles, a day |
+          | Kirkby Stephen and the Eden Valley | 35 miles, half a day |
+          | Bowness and the south end of Windermere | 69 miles, a day |
 
           Put the stops into your sat nav in order. If you ask for the quickest way back from Muker, for instance, you might well find yourself coming over the same pass twice.
   - type: split-image
@@ -56,16 +56,20 @@ blocks:
 
           ## 2. Wensleydale and Aysgarth Falls
 
-          Take the A684 through Hawes and Bainbridge. Stay on it past Aysgarth village, then turn down towards the river for [Aysgarth Falls](/places/aysgarth-falls/). Park at the [National Park visitor centre](https://www.yorkshiredales.org.uk/visit/plan-your-visit/national-park-visitor-centres/aysgarth-falls-visitor-centre), DL8 3TH. The centre itself has shorter opening hours in winter.
+          Take the A684 through Hawes and Bainbridge. Stay on it past Aysgarth village, then turn down towards the river for [Aysgarth Falls](/places/aysgarth-falls/). Park at the [National Park visitor centre](https://www.yorkshiredales.org.uk/visit/plan-your-visit/national-park-visitor-centres/aysgarth-falls-visitor-centre), DL8 3TH.
+
+          The centre itself opens at weekends only in winter. If you're going midweek, download the walk before you leave the cottage.
 
           The [Middle and Lower Falls walk](https://www.yorkshiredales.org.uk/routes/aysgarth-lower-middle-falls) through Freeholders' Wood is about a mile altogether. Allow half an hour, longer if you're stopping at the viewpoints. The last loop isn't suitable for pushchairs or wheelchairs. Stay on the paths, particularly after rain when the Ure rises quickly.
 
-          Come back on the north side of the river through [Askrigg](/places/askrigg-village/), then cross back to Bainbridge for the A684. If you don't fancy the smaller roads, return by the A684 both ways. In Hawes you can park by the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) and walk into the Market Place for lunch at the [Board Inn](/places/board-inn-hawes/).
+          Come back on the north side of the river through [Askrigg](/places/askrigg-village/), then cross back to Bainbridge for the A684. If you don't fancy the smaller roads, return by the A684 both ways.
+
+          In Hawes you can park by the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) and walk into the Market Place for lunch. There are cafés as well as pubs. If you fancy the [Board Inn](/places/board-inn-hawes/), check whether the kitchen's open before you count on a meal, particularly in winter.
   - type: split-image
     content: |-
           ## 3. Dentdale and Ribblehead Viaduct
 
-          From Sedbergh follow signs for [Dent village](/places/dent-village/). Use the main car park on the way into Dent and go on foot through the cobbled streets. You can walk down to the River Dee and come back for tea at [Stone Close](/places/stone-close-tea-room-dent/).
+          From Sedbergh follow signs for [Dent village](/places/dent-village/). Use the main car park on the way into Dent and go on foot through the cobbled streets. You can walk down to the River Dee and come back for tea and cake at [Stone Close](/places/stone-close-tea-room-dent/). The tea room normally opens Wednesday to Sunday. Check [opening times](https://stoneclose.com/) before you go.
 
           Follow the valley up past Cowgill and the [Sportsman's Inn](/places/sportsmans-inn-cowgill/). Stay on the road for Newby Head rather than turning up to [Dent Station](/places/dent-station/). The road narrows and climbs out of the dale. Be ready to reverse to a passing place.
 
@@ -87,7 +91,7 @@ blocks:
 
           Park at [Christian Head](https://www.westmorlandandfurness.gov.uk/parking-streets-and-transport/parking/find-car-park-near-you/christian-head-car-park-free-parking), CA17 4HA. There's a 2.1 metre height restriction, worth checking if you've got a roof box. Walk down from the Market Square to Frank's Bridge over the Eden and back into town for the [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/).
 
-          Leave Kirkby Stephen on the A685 towards Tebay and take the A683 for Sedbergh. You come down the Rawthey valley with the [Howgill Fells](/places/howgill-fells/) on your right. Turn back up the A684 towards Hawes for the last six miles or so to the cottages.
+          Leave Kirkby Stephen on the A685 towards Tebay and take the A683 for Sedbergh. Stay on the A683 through Cautley. You come down the Rawthey valley with the [Howgill Fells](/places/howgill-fells/) on your right. In Sedbergh turn back up the A684 towards Hawes. It's about six miles to the church and six to seven miles to the cottages.
     figure_src: /images/places/pendragon-castle.jpg
     figure_alt: Remains of the stone walls at Pendragon Castle in Mallerstang
     reverse: false
@@ -99,7 +103,7 @@ blocks:
 
           The [walk to Cockshott Point and back](https://lakedistrict.gov.uk/route/bowness-to-cockshott-point/) takes about an hour. You can have a picnic by the lake or walk back towards the piers for lunch. If you want to add a boat trip, our [Lake District and Yorkshire Dales holiday guide](/lake-district-and-yorkshire-dales-holidays/) covers the sailings to Ambleside.
 
-          Head south on the A592 down the east side of the lake to Newby Bridge. Follow the A590 east towards the M6, join the motorway north at junction 36 and leave at [junction 37 for Sedbergh](/20-minutes-from-the-m6/). The A684 takes you home through Sedbergh.
+          Head south on the A592 down the east side of the lake. At the roundabout at Newby Bridge take the A590 east towards the M6. Join the motorway north at junction 36 and leave at [junction 37 for Sedbergh](/20-minutes-from-the-m6/). The A684 takes you home through Sedbergh.
   - type: callout
     variant: info
     icon: hugeicons:information-circle
@@ -121,7 +125,7 @@ blocks:
 
           - [The Old Cart House](/properties/the-old-cart-house/) sleeps two. You park on the road outside, alongside the A684. Jack and Loraine take one pet. Keep your dog on the lead when you get out of the car.
           - [Farrier's Cottage](/properties/farriers-cottage/) sleeps six. You can leave two cars off the road and there's a utility room off the garden for wet boots. The garden isn't enclosed.
-          - [Roger Pot](/properties/roger-pot/) sleeps six. The 400 metre farm track has gates and drainage channels. Paul and Karen live next door and use a texting system to keep cars from meeting on the track. Speak to Paul before booking if you have a low car.
+          - [Roger Pot](/properties/roger-pot/) sleeps six. The 400 metre farm track has gates and drainage channels. Paul and Karen live next door and ask you to text one of the numbers on the gate before driving up, not on the way down. That helps avoid meeting a car where there's nowhere to pass. Speak to Paul before booking if you have a low car.
 
-          For Roger Pot and The Old Cart House, check availability and book direct on the cottage pages. For Farrier's Cottage, [send Phil your dates](/properties/farriers-cottage/contact/) for availability and a price. We reply to enquiries within 72 hours.
+          For Roger Pot and The Old Cart House, check availability and book direct on the cottage pages. For Farrier's Cottage, [send Phil your dates](/properties/farriers-cottage/contact/) for availability and a price. We aim to reply within 72 hours.
 ---

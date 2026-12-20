@@ -103,7 +103,11 @@ blocks:
     content: |-
           ## Things to Do Over Christmas and New Year
 
-          A Boxing Day walk can start at the door. The bridleway beside Dandra Garth goes up through the woods towards Dent and the River Clough has paths along it, and the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge, a few miles down the A684 towards Sedbergh, is a riverside walk of about 600 metres that suits a short winter day. Our [walks page](/walks/) has more, and our [winter cottage breaks](/winter-cottage-breaks/) page covers walking in snow and short daylight.
+          A Boxing Day walk can start at the door. The bridleway beside Dandra Garth goes up through the woods towards Dent and the River Clough has paths along it.
+
+          On a dry winter day the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge is a few miles down the A684 towards Sedbergh. Allow about 90 minutes for the full 1.5 km walk. Wear boots for the steep riverbank, check [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) and turn back well before dusk. No dogs on the trail. Skip it in wet weather.
+
+          Our [walks page](/walks/) has more, and our [winter cottage breaks](/winter-cottage-breaks/) page covers walking in snow and short daylight.
 
           Sedbergh holds a Christmas late-night shopping evening each December, and the Dentdale Choir sings carol concerts in Dent and Cowgill in the run-up to Christmas. Our [local events](/events/local-events/) page has more, with links to this year's Sedbergh and Dentdale Choir listings. [Hardraw Force](/places/hardraw-force/) is worth seeing after heavy rain, the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) in Hawes sells cheese for the Christmas board, and the [Settle-Carlisle railway](/places/garsdale-station/) runs from Garsdale Station over the holidays, though there are no trains on Christmas Day, usually none on Boxing Day, and engineering work sometimes puts buses on in place of trains between Christmas and New Year, so check the timetable.
 
@@ -146,5 +150,5 @@ blocks:
           - [Home deliveries](/places/home-deliveries/) and [The Meat Hook, Sedbergh](/places/the-meat-hook-sedbergh/)
           - Settle-Carlisle Railway ([settle-carlisle.co.uk](https://settle-carlisle.co.uk/))
           - [Wensleydale Creamery](https://www.wensleydale.co.uk/)
-          - Yorkshire Dales National Park - [dark skies](https://www.yorkshiredales.org.uk/enjoy-the-dales/dark-skies/)
+          - Yorkshire Dales National Park - [dark skies](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/stargazing)
 ---

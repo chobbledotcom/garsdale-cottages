@@ -190,7 +190,10 @@ blocks:
 
     The nearby [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny
     Bridge traces the ancient Dent Fault along the River Clough, and it is named after the
-    geologist Adam Sedgwick, who was born in nearby Dent. The Lake District is also
+    geologist Adam Sedgwick, who was born in nearby Dent. Allow about 90 minutes for
+    the 1.5 km walk. No dogs on the trail. Take walking boots for the steep banks and
+    avoid the walk in wet weather. Download the [Cumbria GeoConservation trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf)
+    before setting off. The Lake District is also
     within reach for a day trip, with Ambleside roughly an hour’s drive.
 
 

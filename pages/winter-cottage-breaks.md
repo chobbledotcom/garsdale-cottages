@@ -29,7 +29,7 @@ blocks:
         description: "Underfloor heating downstairs at Roger Pot, gas central heating at Farrier's Cottage and electric central heating at The Old Cart House."
       - icon: hugeicons:walking
         name: Winter Walks from the Door
-        description: "Woodland at Dandra Garth and paths along the River Clough from the door, and the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge a few miles down the A684."
+        description: "Woodland at Dandra Garth and paths along the River Clough from the door, and the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge a few miles down the A684 on dry days without dogs."
       - icon: hugeicons:stars
         name: Long Dark Nights
         description: "It is dark by about four in December, and with no street lighting the [dark skies](/dark-skies-in-garsdale/) start early."
@@ -63,7 +63,11 @@ blocks:
     content: |-
           ## Winter Walks from the Cottages
 
-          You do not need to go far for a winter walk. The bridleway beside Dandra Garth climbs through the woods from the middle of the dale and on towards Dent, and the woodland there is one of the better places to see [red squirrels](/red-squirrels-in-garsdale/). The paths along the River Clough are low level, and the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge, a short drive down the A684, is short enough for an afternoon when it gets dark early. [Cotter Force](/places/cotter-force/), towards Hawes, has a flat path beside the river to the waterfall, and [Hardraw Force](/places/hardraw-force/) is at its best after a few days of rain.
+          You do not need to go far for a winter walk. The bridleway beside Dandra Garth climbs through the woods from the middle of the dale and on towards Dent, and the woodland there is one of the better places to see [red squirrels](/red-squirrels-in-garsdale/). The paths along the River Clough are low level.
+
+          For the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge, a short drive down the A684, allow 90 minutes for 1.5 km and leave time to get back before dark. Take walking boots and use [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf). The banks are steep. No dogs on the trail. Avoid it in wet weather.
+
+          [Cotter Force](/places/cotter-force/), towards Hawes, has a flat path beside the river to the waterfall, and [Hardraw Force](/places/hardraw-force/) is at its best after a few days of rain.
 
           The higher ground is another matter in winter. The [Howgill Fells](/places/howgill-fells/), Baugh Fell and the Pennine Bridleway above Garsdale Head are good walking in snow for people with the right gear and experience, though the paths across Rise Hill can be boggy after rain. The weather on the tops changes quickly and the daylight is short, so check the mountain forecast before you go, and see the weather section on our [walks page](/walks/).
 
@@ -127,9 +131,9 @@ blocks:
 
           - Cottage details and house rules: [Roger Pot](/properties/roger-pot/), [The Old Cart House](/properties/the-old-cart-house/) and [Farrier's Cottage](/properties/farriers-cottage/) (information supplied by the owners)
           - Guest quotes are taken from the reviews published on each cottage page
-          - Mountain Weather Information Service - [Yorkshire Dales and North Pennines forecast](https://www.mwis.org.uk/forecast/english-and-welsh/yorkshire-dales-and-north-pennines)
-          - Yorkshire Dales National Park - [dark skies](https://www.yorkshiredales.org.uk/enjoy-the-dales/dark-skies/) and [Cotter Force](https://www.yorkshiredales.org.uk/places/cotter_force/)
-          - [Snaizeholme red squirrel trail](https://www.yorkshiredales.org.uk/things-to-do/get-outdoors/red-squirrel-trail/)
+          - Mountain Weather Information Service - [Yorkshire Dales and North Pennines forecast](https://www.mwis.org.uk/forecasts/english-and-welsh/yorkshire-dales-and-north-pennines)
+          - Yorkshire Dales National Park - [dark skies](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/stargazing) and [Cotter Force](https://accesshub.yorkshiredales.org.uk/places/cotter-force/)
+          - [Snaizeholme red squirrel trail](https://littlewhitebus.co.uk/red-squirrels/)
           - [White Scar Cave](https://whitescarcave.co.uk/), [Dales Countryside Museum](https://www.dalescountrysidemuseum.org.uk/), [Wensleydale Creamery](https://www.wensleydale.co.uk/), [Farfield Mill](https://www.farfieldmill.org/) and [Brewery Arts Centre](https://www.breweryarts.co.uk/)
           - Settle-Carlisle Railway ([settle-carlisle.co.uk](https://settle-carlisle.co.uk/))
 ---

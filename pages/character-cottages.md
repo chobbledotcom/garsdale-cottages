@@ -35,7 +35,7 @@ blocks:
         description: "Stone fireplaces with woodburning stoves at Farrier's Cottage and Roger Pot."
       - icon: hugeicons:path
         name: Walks from the Door
-        description: "Footpaths from each cottage door, and the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge nearby."
+        description: "Footpaths from each cottage door, and the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge for a dry day without dogs."
       - icon: hugeicons:discount-tag-02
         name: Book Direct
         description: "Deal with the owners and no agency booking fee or commission is added on the direct route."
@@ -93,7 +93,9 @@ blocks:
 
           Garsdale is old farming country, with Norse place names, a medieval church site, three Methodist chapels and the Settle-Carlisle railway running across the top of the dale. Our [history of Garsdale](/garsdale-history/) page covers it in more detail, from the Vikings to the Great Flood of 1889, and [Garsdale house names and local places](/garsdale-house-names-and-local-places/) goes through the old names of the farms and cottages from one end of the dale to the other. [Farming in Garsdale](/farming-in-garsdale/) explains the sheep and the farming year, and [Churches and Chapels](/churches-and-chapels/) covers St John the Baptist and the chapels.
 
-          For a walk with some history in it, the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge follows the Dent Fault along the River Clough and is named after Adam Sedgwick, the geologist, who was born in nearby Dent. [Grisedale](/grisedale/), the next valley along, was filmed in 1975 as The Dale That Died and is a short drive or a longer walk away.
+          For a walk with some history in it, the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge crosses the Dent Fault beside the River Clough and is named after Adam Sedgwick, the geologist, who was born in nearby Dent. Allow 90 minutes for the 1.5 km walk. Take walking boots for the steep riverbank and download [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) before you set off. No dogs on the trail. Avoid it in wet weather.
+
+          [Grisedale](/grisedale/), the next valley along, was filmed in 1975 as The Dale That Died and is a short drive or a longer walk away.
     figure_src: /images/scenery/rose-cottage-and-the-cart-house.jpeg
     figure_alt: Rose Cottage and The Old Cart House, two old stone buildings beside the road in Garsdale
     figure_caption: Rose Cottage and The Old Cart House in Garsdale
@@ -132,6 +134,6 @@ blocks:
           - Cottage details and history: [The Old Cart House](/properties/the-old-cart-house/), [Farrier's Cottage](/properties/farriers-cottage/) and [Roger Pot](/properties/roger-pot/) (information supplied by the owners)
           - Guest quotes are taken from the reviews published on each cottage page
           - [Garsdale house names and local places](/garsdale-house-names-and-local-places/) and [the history of Garsdale](/garsdale-history/)
-          - Yorkshire Dales National Park - [Garsdale](https://www.yorkshiredales.org.uk/places/garsdale/)
+          - Yorkshire Dales National Park - [Garsdale](https://www.yorkshiredales.org.uk/points-of-interest/garsdale)
           - [Sedbergh and District History Society](https://www.sedberghhistory.org/)
 ---

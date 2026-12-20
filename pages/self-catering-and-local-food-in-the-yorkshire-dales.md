@@ -13,7 +13,7 @@ blocks:
     content: "# Self-Catering and Local Food in the Yorkshire Dales"
   - type: markdown
     content: |-
-          If you're self-catering in one of our [holiday cottages in Garsdale](/properties/) in the Yorkshire Dales, bring supper for your first night and enough milk for the morning. The nearest food shops are in [Sedbergh](/locations/sedbergh/), about six miles down the dale. In the other direction it's about ten miles to [Hawes](/locations/hawes/).
+          If you're self-catering in one of our [holiday cottages in Garsdale](/properties/) in the Yorkshire Dales, bring supper for your first night and enough milk for the morning. For a grocery shop, head down the dale to [Sedbergh](/locations/sedbergh/), about six to seven miles from the cottages. In the other direction it's about nine miles to [Hawes](/locations/hawes/).
 
           All three cottages have an oven and hob, a microwave and somewhere to freeze food. Two have a separate dining room with room for six. You can eat outside at all three.
 
@@ -45,7 +45,9 @@ blocks:
     content: |-
           ## Wednesday morning in Sedbergh
 
-          The [Wednesday market](/places/sedbergh-market/) takes up part of Joss Lane car park. Go in the morning. The [market traders](https://www.sedbergh.org.uk/locations/sedbergh-market/) usually start about 8.30am and some have packed up by lunchtime. Most weeks there's bread, fish, eggs and local meat. The weather can put paid to an outdoor market in winter.
+          The [Wednesday market](/places/sedbergh-market/) takes up part of Joss Lane car park. We'd park at Loftus Hill and go along Main Street to the stalls in the middle of the morning. Most weeks there's bread, fish, eggs and local meat.
+
+          The [market traders](https://www.sedbergh.org.uk/locations/sedbergh-market/) usually start about 8.30am and finish between 12.30pm and 1.30pm, depending on the season, the weather and how much stock they have left. In winter, check before setting off in bad weather or between Christmas and New Year.
 
           If you're here on a different day, [Sedbergh's shops](https://www.sedbergh.org.uk/eat-drink-shop/shops/) are close enough together to do the shopping on foot once you've parked.
 
@@ -57,7 +59,9 @@ blocks:
     content: |-
           ## Cooking for two at The Old Cart House
 
-          At [The Old Cart House](/properties/the-old-cart-house/), Jack and Loraine fitted the kitchen under the wooden staircase. It's part of the sitting room, with a dining table for two. There's an electric oven and hob, a microwave, fridge/freezer and washing machine. Allow for washing up by hand.
+          At [The Old Cart House](/properties/the-old-cart-house/), the kitchen is tucked under the wooden staircase at one end of the cottage's sitting room. The dining table seats two.
+
+          There's an electric oven and hob, a microwave, fridge/freezer and washing machine. Allow for washing up by hand.
 
           The cottage sleeps two and takes one pet. You can get to the table and two chairs on the back patio along the ginnel beside Rose Cottage. There's no need to carry your plates down the stone steps from the bedroom. The garden isn't fully enclosed.
 
@@ -71,9 +75,9 @@ blocks:
     content: |-
           ## Cooking for six at Roger Pot
 
-          [Roger Pot](/properties/roger-pot/) sleeps six and takes up to two dogs. Paul and Karen's kitchen has an electric oven, induction hob, air fryer, microwave, fridge/freezer and dishwasher. If you like to bring your own coffee pot for the hob, check it'll work on induction.
+          [Roger Pot](/properties/roger-pot/) sleeps six and takes up to two dogs. Paul and Karen's kitchen has an electric oven, induction hob, air fryer, microwave and dishwasher. If you like to bring your own coffee pot for the hob, check it'll work on induction.
 
-          There's an extendable table in the separate dining room and a table with six chairs outside in the enclosed side garden. You can leave muddy boots in the utility room when you get back from a walk.
+          The fridge/freezer stands beside the extendable table in the separate dining room. There's a table with six chairs outside in the enclosed side garden. You can leave muddy boots in the utility room when you get back from a walk.
 
           > “We had a great four night stay with friends. The house is beautiful and very comfortable. We catered for ourselves and the kitchen was well equipped.”
           >
@@ -116,5 +120,5 @@ blocks:
     intro_content: |-
           ## Book a self-catering holiday cottage in Garsdale
 
-          Our three cottages are independently owned. You can check dates and book direct online for Roger Pot and The Old Cart House. For Farrier's Cottage, [ask Phil about availability and prices](/properties/farriers-cottage/contact/). We reply to enquiries within 72 hours.
+          Our three cottages are independently owned. You can check dates and book direct online for Roger Pot and The Old Cart House. For Farrier's Cottage, [ask Phil about availability and prices](/properties/farriers-cottage/contact/). We aim to reply within 72 hours.
 ---

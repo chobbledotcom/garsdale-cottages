@@ -16,7 +16,7 @@ google:
   address: Main St, Dent, Sedbergh LA10 5QL, United Kingdom
   phone: +44 15396 25231
   phone_unformatted: +441539625231
-  website: http://www.stoneclose.com/
+  website: https://stoneclose.com/
   location:
       lat: 54.278249
       lng: -2.455197
@@ -34,14 +34,38 @@ blocks:
     content: "# Stone Close Tea Room, Dent"
   - type: split-html
     reverse: true
-    content: Stone Close is a tea room in Dent village, a small town in the next valley, Dentdale, reached from Garsdale over what is locally called the Coal Road past Garsdale Station. Dent has a cobbled main street, lovely walks from the village, and a good range of cafes, pubs and tea rooms - Stone Close is one of the favourites. A useful stop on a day out exploring Dentdale or as a base for a walk before or after the Sedgwick Geological Trail at Danny Bridge, which sits a few miles east along the A684. Dent itself has a memorial to Adam Sedgwick, born in the village in 1785, who became one of the founders of modern geology; the Sedgwick Museum in Cambridge is named after him. The tea room is in easy walking distance of the cobbled main street.
+    content: |-
+          Stone Close Tea Room in Dent village serves lunch, tea and cake on the cobbled main street in Dentdale. The tea room welcomes dogs. If you're walking before lunch, aim to be back well before 2.30 pm for last lunch orders.
+
+          ## When is Stone Close Tea Room open?
+
+          The tea room usually opens Wednesday to Sunday from 10.30 am to 3.30 pm. Check [Stone Close's opening times](https://stoneclose.com/) for holiday changes or ring [01539 625231](tel:01539625231) before driving over from Garsdale.
+
+          For a morning out we'd park in the village car park and follow the [Dentdale walk through Gawthrop](https://www.countryfile.com/go-outdoors/walks/dentdale) before lunch. Allow about an hour and a half for the 2.5 mile circuit back along the River Dee. On the way to the tea room look for the memorial fountain to Adam Sedgwick, the geologist born in Dent in 1785.
     figure_html: "{% include \"business-details.html\", place_slug: \"stone-close-tea-room-dent\" %}"
+  - type: markdown
+    content: |-
+          ## Getting to Dent village from Garsdale
+
+          Take the A684 down to Sedbergh and follow the signs for Dent. The other route into Dentdale is over the Coal Road past Garsdale Station and Dent Station. It's steep and exposed so we'd avoid that crossing in snow or ice.
+
+          If you're coming by train, [Dent Station is about five miles from Dent village](https://www.yorkshiredales.org.uk/points-of-interest/dent). The last mile back up to the station is steep. Check connections before you plan a day of walking.
+
+          ## Where's the Sedgwick Geological Trail?
+
+          It's at Danny Bridge in Garsdale, a separate stop on the way home via Sedbergh. From the viewpoint on the A684 allow about 90 minutes for the 1.5 km [Sedgwick Geological Trail](/the-sedgwick-geological-trail/). Wear walking boots and follow [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf).
+
+          The riverbank is steep, so save this walk for a dry day. Dogs aren't allowed on the trail. For walks where you can take the dog, see our [dog walking guide](/dog-friendly-walks-in-the-yorkshire-dales/).
   - type: items
     collection: properties
     intro_content: |-
           ## Stay Near Stone Close Tea Room
           
-          We have three [holiday cottages](/properties/) in Garsdale you can use as a base for visiting Stone Close Tea Room.
+          From our three independently owned [holiday cottages](/properties/) in Garsdale it's 6 to 7 miles to Sedbergh, where you turn for Dent and Stone Close Tea Room.
+
+          For two, you can book Jack and Loraine's cottage, [The Old Cart House](/properties/the-old-cart-house/), online. There's roadside parking on the A684 and a low doorway out to the patio.
+
+          For six, Paul and Karen's [Roger Pot](/properties/roger-pot/) takes online bookings. Text before driving up the 400 metre single-width farm track. [Farrier's Cottage](/properties/farriers-cottage/) also sleeps six and has a flagged utility room for muddy boots after a walk. [Send Phil your dates](/properties/farriers-cottage/contact/).
   - type: markdown
     content: |-
           ## See Also
