@@ -71,7 +71,7 @@ blocks:
 
           [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) in Hawes runs cheesemaking demonstrations and offers samples of selected cheeses. The [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) in the same town has family events through the year. Check before going in January as the museum closes for much of the month.
 
-          [Bolton Castle](/places/bolton-castle/) is worth the drive for the Mary Queen of Scots connection and the views. [Brough Castle](/places/brough-castle/) is a free English Heritage ruin at Church Brough near Stainmore, and [Pendragon Castle](/places/pendragon-castle/) is a privately owned ruin in Mallerstang in Mallerstang. View it from the gate as there's no public access beyond it.
+          [Bolton Castle](/places/bolton-castle/) is worth the drive for the Mary Queen of Scots connection and the views. [Brough Castle](/places/brough-castle/) is a free English Heritage ruin at Church Brough near Stainmore, and [Pendragon Castle](/places/pendragon-castle/) is a privately owned ruin in Mallerstang. View it from the gate as there's no public access beyond it.
 
           For older children who want something faster, [Go Ape](/places/go-ape-grizedale-forest/) at Grizedale Forest and the zip line at [Honister Slate Mine](/places/honister-slate-mine/) are both in the Lake District.
     figure_src: /images/places/the-forbidden-corner-middleham.jpg
