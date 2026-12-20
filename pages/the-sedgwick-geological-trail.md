@@ -86,11 +86,9 @@ blocks:
     content: |-
           ## References
           
-          - Adam Sedgwick - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Adam_Sedgwick))
-          - Dent Fault - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Dent_Fault))
-          - Cambrian period - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Cambrian))
-          - Devonian period - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Devonian))
-          - Roderick Murchison - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Roderick_Murchison))
+          - [Adam Sedgwick and his work with Roderick Murchison](https://explore.trin.cam.ac.uk/assets/sedgwick-2/) at Trinity College, Cambridge
+          - [Dent Fault, Danny Bridge and the 12 stops on the Sedgwick Trail (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) from Cumbria GeoConservation
+          - [Cambrian period, Devonian period and the geological timechart](https://www.bgs.ac.uk/discovering-geology/fossils-and-geological-time/geological-timechart/) from the British Geological Survey
           - Sedgwick Museum of Earth Sciences, Cambridge ([sedgwickmuseum.cam.ac.uk](https://sedgwickmuseum.cam.ac.uk/))
           
 ---
