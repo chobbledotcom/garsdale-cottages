@@ -26,7 +26,7 @@ blocks:
         description: "Woodland by Dandra Garth, paths along the River Clough and the bridleway towards Dent, with no driving needed."
       - icon: hugeicons:droplet
         name: Waterfall Dog Walks
-        description: "[Cotter Force](/places/cotter-force/) on a flat path, [Cautley Spout](/places/cautley-spout/) from the Cross Keys, and [Hardraw Force](/places/hardraw-force/) through the Green Dragon."
+        description: "[Cotter Force](/places/cotter-force/) on a flat path, [Cautley Spout](/places/cautley-spout/) from the Cross Keys, and [Hardraw Force](/places/hardraw-force/) behind the Green Dragon."
       - icon: hugeicons:mountain
         name: Fell Walks
         description: "Winder and The Calf on the [Howgill Fells](/places/howgill-fells/) above Sedbergh, on short grass rather than rock."
@@ -45,7 +45,15 @@ blocks:
 
           The walk most of our guests do on the first evening is the bridleway beside Dandra Garth, which climbs through the woods from the middle of the dale. It is one of the better places in Garsdale for [red squirrels](/red-squirrels-in-garsdale/), so keep the dog close in the trees if you want to see one. Past the gate at the top, the path carries on over towards Cowgill and Dent, or you can turn right onto Rise Hill towards Langstone Fell. Rise Hill is open moor with big views over Dentdale and the Howgills, and it can be very boggy after rain, so it is a walk for a dog that does not mind getting wet up to the belly.
 
-          The paths along the River Clough are low and mostly level, and they are the easiest dog walks in Garsdale on a wet day. A few miles down the A684 at Danny Bridge, the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) is a short riverside walk that works well with an older dog. In the other direction, the path behind the Moorcock Inn at Garsdale Head crosses a bridge and climbs up to the Pennine Bridleway, where you can head north towards Kirkby Stephen or south towards Cotter Force. Our [walks page](/walks/) has the full list of routes from the dale, and the [Grisedale](/grisedale/) page covers the walk into the quiet valley above Garsdale Head.
+          For short dog walks in Garsdale, stick to the lower paths along the River Clough when the ground is dry and the river is low. Keep away from the banks after heavy rain.
+
+          **No dogs on the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/)** at Danny Bridge, a few miles down the A684. [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) asks walkers to keep to the marked route across private farmland and avoid the trail in wet weather. For an older dog we'd choose the level gravel path at [Hardraw Force](/places/hardraw-force/) instead.
+
+          In the other direction, the path behind the Moorcock Inn at Garsdale Head crosses a bridge and climbs up to the Pennine Bridleway, where you can head north towards Kirkby Stephen or south towards Cotter Force. Our [walks page](/walks/) has the full list of routes from the dale, and the [Grisedale](/grisedale/) page covers the walk into the quiet valley above Garsdale Head.
+
+          > “Both us & our two large hounds enjoyed the stay & the local walks.”
+          >
+          > *Neil, Roger Pot, September 2025*
     figure_src: /images/paul-and-karen/stream-through-trees.webp
     figure_alt: A shallow stony stream running past a wooded bank in the Yorkshire Dales, a good spot for a dog to cool off
     reverse: false
@@ -55,7 +63,7 @@ blocks:
 
           [Cotter Force](/places/cotter-force/), between Garsdale Head and Hawes, is the easiest waterfall walk round here, with a parking area by the road and a flat, tidy path beside the beck to the falls. It is short enough for a puppy or an older dog and it is at its best after a few days of rain.
 
-          [Hardraw Force](/places/hardraw-force/), a mile or so north of Hawes, is reached on a level gravel path through the grounds of the [Green Dragon Inn](/places/green-dragon-inn-hardraw/), and there is a small entry fee. The Green Dragon is a dog friendly pub, so it is easy to make an afternoon of it. Ask at the entrance about dogs on the falls path before you pay, since the waterfall is privately run.
+          [Hardraw Force](/places/hardraw-force/), a mile or so north of Hawes, has a level gravel path behind the [Green Dragon Inn](/places/green-dragon-inn-hardraw/). The Green Dragon is a dog friendly pub. Pay the entrance fee for the falls at the Heritage Centre. The [waterfall owners](http://www.hardrawforce.com/waterfall.html) welcome well-controlled dogs. Ring ahead in winter to check opening times.
 
           [Cautley Spout](/places/cautley-spout/) is a longer dog walk up the Rawthey from the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/), about a mile each way to the foot of the falls on a mostly flat path, with a steep climb beside the falls if you want to go higher. Dogs are welcome in the lounge at the Cross Keys but not in the restaurant area, so ask for the lounge when you come in. Further east, [Aysgarth Falls](/places/aysgarth-falls/) has woodland paths between the Upper, Middle and Lower Falls, and it makes a good half-day with a dog.
     figure_src: /images/places/cotter-force.jpg
@@ -116,7 +124,7 @@ blocks:
     content: |-
           ## References
 
-          - Yorkshire Dales National Park - [walking on open access land](https://archive.yorkshiredales.org.uk/visit-the-dales/get-outdoors-dales/where-can-i-go/open-access)
+          - Yorkshire Dales National Park - [walking on open access land](https://www.yorkshiredales.org.uk/visit/access-and-safety/rights-and-restrictions/open-access) and [advice for dog walkers](https://www.yorkshiredales.org.uk/visit/access-and-safety/take-care/dogs)
           - GOV.UK - [open access land: dogs on a short lead from 1 March to 31 July and near livestock](https://www.gov.uk/guidance/open-access-land-management-rights-and-responsibilities)
           - Northern - [Ribblehead Viaduct walk](https://www.northernrailway.co.uk/destinations/country-walks/ribblehead-walk)
           - Visit Sedbergh - [Winder from Sedbergh](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/short-walks/walk-winder-from-sedbergh/)
