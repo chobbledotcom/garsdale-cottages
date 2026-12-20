@@ -26,7 +26,7 @@ blocks:
           ## Planning your days out from Garsdale
 
           - **A few days in each national park.** Our [Lake District and Yorkshire Dales holiday itineraries](/lake-district-and-yorkshire-dales-holidays/) cover three, five or seven days out, including a boat trip on Windermere.
-          - **A day out by car.** Our [five scenic drives from Garsdale](/scenic-drives-in-the-yorkshire-dales/) include a 36-mile round trip through the Eden Valley and a day over Buttertubs Pass and back by Keld.
+          - **A day out by car.** Our [five scenic drives from Garsdale](/scenic-drives-in-the-yorkshire-dales/) include a 35-mile round trip through the Eden Valley and a day over Buttertubs Pass and back by Keld.
           - **Shopping for supper.** Hawes has its market on Tuesday and Sedbergh on Wednesday. Our [guide to self-catering and local food](/self-catering-and-local-food-in-the-yorkshire-dales/) covers where to buy bread, meat and cheese and what you'll find in each kitchen.
 
           > “A great location to get away from it all, but also be close to attractions in the Dales and the Lake District.”
@@ -98,18 +98,20 @@ blocks:
 
           Red squirrels are the thing a lot of our guests most want to see, and Garsdale is one of the better places in England to see them. The dale is part of the core area for red squirrels around Sedbergh, where the local volunteers have kept greys out for years, and reds turn up in the cottage gardens, in the woods by Dandra Garth and along the River Clough. Our [red squirrels in Garsdale](/red-squirrels-in-garsdale/) page has the best spots, the best times of year and how to report a sighting.
 
-          If they are not obliging round the cottages, the [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) near Hawes has a public viewing area with feeders in the Widdale Red Squirrel Reserve. Parking there is very limited and has to be booked, so most people go on the Little White Bus from Hawes and walk in, which is about 2.5 miles there and back.
+          If they are not obliging round the cottages, the [Snaizeholme Red Squirrel Trail](/places/snaizeholme-red-squirrel-trail/) near Hawes has a public viewing area with feeders in the Widdale Red Squirrel Reserve. Parking there is very limited and has to be booked. You can also book the [Little White Bus from Hawes](https://littlewhitebus.co.uk/red-squirrels/) to the start of the 2.5-mile circular walk. Allow at least 40 minutes to walk in and 45 minutes back, plus time to watch the squirrels.
   - type: markdown
     content: |-
           ## The Nearby Towns
 
-          **[Sedbergh](/locations/sedbergh/)** is the nearest town and is about 6 miles away. Sedbergh has a range of shops, cafes, pubs and has a small weekly market on Wednesday mornings. Over summer there are artisan markets each month and these are well worth a visit. Groceries can be bought from the Spar shop and also [Powells](/places/powells-sedbergh/) has a good selection along with fruit and vegetables. There are craft and gift shops as well as book shops, hardware and charity shop. The [Half and Half](/places/half-and-half-sedbergh/) bar has an acoustic night once a month and regular music and other events.
+          **[Sedbergh](/locations/sedbergh/)** is the nearest town, about 6 to 7 miles from the cottages. Sedbergh has shops, cafes, pubs and a small weekly market on Wednesday mornings. Check [local events](https://www.sedbergh.org.uk/events/) for summer artisan markets and music nights at the [Half and Half](/places/half-and-half-sedbergh/) bar.
+
+          You can buy groceries at the [Spar shop](https://www.google.com/maps/search/?api=1&query=SPAR%20Sedbergh&query_place_id=ChIJDYuJUPZhfEgRkRKIEWLs4VE) and [Powells](/places/powells-sedbergh/) has a good selection of fruit and vegetables. There are craft and gift shops as well as book shops, a hardware shop and a charity shop.
 
           **[Hawes](/locations/hawes/)** is about 9 miles away and it is well worth a visit. There are many cafes, pubs and restaurants as well as craft and art shops, antiques and clothing. The small market is on Tuesday mornings and often there are craft fairs in the market hall. Hawes also has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/)) and the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) ([wensleydale.co.uk](https://www.wensleydale.co.uk/)) where you can see cheesemaking demonstrations at the cheese experience, there is a cafe, cheese and gift shop. [W.R. Outhwaite & Son](/places/wr-outhwaite-and-son-hawes/), the traditional rope makers on the high street, are also well worth a visit.
 
           ### Kirkby Stephen, Kirkby Lonsdale and Dent
 
-          **[Kirkby Stephen](/locations/kirkby-stephen/)** is an old market town with a good range of shops, cafes and pubs. The [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/) has an acoustic night once a month open to musicians, singers and poets to attend and take part.
+          **[Kirkby Stephen](/locations/kirkby-stephen/)** is an old market town with a good range of shops, cafes and pubs. The [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/) has held acoustic nights for musicians, singers and poets. Ask the cafe about the next one if you'd like to take part.
 
           **[Kirkby Lonsdale](/locations/kirkby-lonsdale/)** is a lovely town with some great shops, bakery, clothes shops and several good pubs and restaurants. It also has the famous [Devils Bridge](/places/devils-bridge-kirkby-lonsdale/) and [Ruskins View](/places/ruskins-view-kirkby-lonsdale/) ([kirkbylonsdale.co.uk](https://www.kirkbylonsdale.co.uk/discover/)).
 
@@ -135,17 +137,17 @@ blocks:
           There are a number of good [eating and drinking places](/eating-and-drinking-in-garsdale/) in and around Sedbergh but some that we use more often are:
           
           *   The Cross Keys at Cautley (a no alcohol temperance inn)
-          *   [The Green Dragon at Hardraw](/places/green-dragon-inn-hardraw/) - also has regular events and a music night every Wednesday
+          *   [The Green Dragon at Hardraw](/places/green-dragon-inn-hardraw/) has hosted live acoustic music on Wednesdays. Check with the pub before making a trip for the music.
           *   The [White Hart](/places/white-hart-inn-hawes/) in Hawes
           *   The Sportsman in Cowgill, Dent
           *   [Stone Close tea room](/places/stone-close-tea-room-dent/) in Dent
           *   [Zeffirellis](/places/zeffirellis-ambleside/) ([zeffirellis.com](https://www.zeffirellis.com/film)) in Ambleside - vegetarian restaurant
           *   [Doi Intanon](/places/doi-intanon-ambleside/) Thai restaurant in Ambleside
-          *   The [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/) in Kirkby Stephen - also has an acoustic night once a month
-          *   [Half and Half](/places/half-and-half-sedbergh/) in Sedbergh - has a variety of events and a music night once a month
+          *   The [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/) in Kirkby Stephen is on Market Street, a short walk from the Market Square.
+          *   [Half and Half](/places/half-and-half-sedbergh/) in Sedbergh has held music nights where visitors can join in.
           *   The [Red Lion](/places/red-lion-sedbergh/) in Sedbergh - meals and drinks, and dog friendly
           *   The [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) in Sedbergh - drinks, and dog friendly
-          *   The [Board Inn](/places/board-inn-hawes/) in Hawes - meals and drinks, and dog friendly
+          *   The [Board Inn](/places/board-inn-hawes/) in Hawes is dog friendly. Check with the pub about meals before you go, especially in winter.
           
           If you are bringing the dog, our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) page lists which of the local pubs and cafes will take them, village by village.
   - type: markdown
@@ -154,7 +156,9 @@ blocks:
 
           Some favourite places of ours to visit with friends and family
 
-          **[Hardraw Force](/places/hardraw-force/)** in Hardraw near to Hawes. The walk to the falls is behind the [Green Dragon](/places/green-dragon-inn-hardraw/) Pub, which is also well worth a visit for food and their regular Wednesday music night. There is a small entrance fee to go to the waterfall but it can be lovely particularly if there has been rain. The walk to the falls is fairly flat and is well laid out with pathways, some seating and lovely views as well as the waterfall itself.
+          **[Hardraw Force](/places/hardraw-force/)** is in Hardraw near Hawes. The walk to the falls starts behind the [Green Dragon](/places/green-dragon-inn-hardraw/) pub. There's a separate entrance fee for the waterfall. Phone ahead in winter to check when the falls are open.
+
+          We particularly like Hardraw Force after there's been rain. The walk to the falls is fairly flat, with paths, some seating and views along the way as well as the waterfall itself.
 
           **[Cautley Spout](/places/cautley-spout/)** is another waterfall, again behind a temperance pub called the Cross Keys in Cautley ([cautleyspout.co.uk](https://www.cautleyspout.co.uk/)), which also has good food. Cautley is a longer walk and some inclines, but it can be seen without climbing too high, though you can climb to the top if you are enthusiastic. For some reason, on a number of our visits to Cautley Spout, the weather has changed mid walk and turned to rain or snow, so be prepared.
 
@@ -219,13 +223,13 @@ blocks:
           There is plenty to discover in and around Garsdale itself without driving anywhere:
           
           *   **Otters on the River Clough** - otters have naturally recolonised the river. You are unlikely to see one, but look for spraints (otter droppings) on rocks at the waterside.
-          *   **Dark skies** - with no street lighting, the stargazing from Garsdale is remarkable. On a clear night, the Milky Way is visible to the naked eye. Baugh Fell, visible to the north, is a particularly good backdrop. See our [Dark Skies in Garsdale](/dark-skies-in-garsdale/) page for more on stargazing, and our [Wellness Retreats](/wellness-retreats/) page for slow, restorative breaks in the dale.
-          *   **Dry stone walls** - Garsdale has a fine collection of walls, all visible from the road. Each has a distinctive style that identifies the waller who built it.
+          *   **Dark skies** - For stargazing in Garsdale, look for a clear, moonless night. You may see the Milky Way with the naked eye once it's properly dark. The [National Park recommends mid-August to early May](https://www.yorkshiredales.org.uk/documents/stargazing-leaflet/html) as the nights are too light in high summer. Look north for the outline of Baugh Fell. See [Dark Skies in Garsdale](/dark-skies-in-garsdale/) for more on stargazing and [Wellness Retreats](/wellness-retreats/) for a quiet break in the dale.
+          *   **Dry stone walls** - You can see the field walls from the road through Garsdale. On a walk, look at how the stones fit together without mortar, especially where a wall meets a gate or crosses a slope.
           *   **[Garsdale dialect](/garsdale-dialect/)** - the dale has its own traditional vocabulary, rooted in Old Norse. Ask a local what "thrang" or "heeaf" means.
-          *   **[Tom Croft Cave](/places/tom-croft-cave/) and [Dovecote Cave](/places/dovecote-cave/)** - local caves to explore with a torch.
-          *   **[The Sedgwick Geological Trail](/the-sedgwick-geological-trail/)** - a short walk along the River Clough at Danny Bridge tracing the ancient Dent Fault, named after the geologist Adam Sedgwick who was born in nearby Dent.
+          *   **[Tom Croft Cave](/places/tom-croft-cave/) and [Dovecote Cave](/places/dovecote-cave/)** are natural caves, not show caves. Don't go inside. For a first trip underground, choose a guided tour at [White Scar Cave](/places/white-scar-cave/) or go with a [qualified caving instructor](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/caving).
+          *   **[The Sedgwick Geological Trail](/the-sedgwick-geological-trail/)** takes you along the River Clough at Danny Bridge to see the rocks around the Dent Fault. The trail takes its name from Adam Sedgwick, the geologist born in nearby Dent. Keep to the marked paths on the private farmland.
           *   **[Grisedale](/grisedale/)** - the neighbouring valley known as "The Dale that Died," which has quietly come back to life. A walk into Grisedale is one of the most atmospheric things you can do from here.
-          *   **[Churches and Chapels](/churches-and-chapels/)** - Garsdale has an Anglican church, Quaker meeting houses and three Methodist chapels, reflecting centuries of faith and independent thinking.
+          *   **[Churches and Chapels](/churches-and-chapels/)** - Garsdale has an Anglican church and three Methodist chapels. Both [Quaker meeting houses](https://www.cumbriacountyhistory.org.uk/township/garsdale) closed long ago. The one at Birkrigg closed in 1900. The one at Stubstacks in Grisedale closed in 1870 and was demolished around 1888.
           *   **[The History of Garsdale](/garsdale-history/)** - from Viking settlement and medieval monasteries to the Great Flood of 1889 and the building of the Settle-Carlisle railway.
           *   **[House Names and Local Places](/garsdale-house-names-and-local-places/)** - historic farm names, cottage names and local place names from Garsdale Foot to The Street, Hawes Junction and Grisedale.
           *   **[Farming in Garsdale](/farming-in-garsdale/)** - the dale is a working hill farming community with Swaledale sheep and a farming calendar that shapes the rhythm of life here.
@@ -236,9 +240,11 @@ blocks:
 
           As you know, the Lake District has so many lakes because of the ample rainfall, so there are some lovely indoor places to visit on a rainy day.
 
-          Close to Garsdale is [Farfield Mill](/places/farfield-mill-sedbergh/) ([farfieldmill.org](https://www.farfieldmill.org/)), this is on the road to Sedbergh and is an interesting place to spend a few hours and has exhibitions and art and craft work as well as a good cafe.
+          Close to Garsdale on the road to Sedbergh, [Farfield Mill](/places/farfield-mill-sedbergh/) ([farfieldmill.org](https://www.farfieldmill.org/)) has exhibitions, art and craft studios and a tea room. The mill closes on Tuesdays. Check the dates of the winter break if you're here around Christmas or New Year.
 
-          Hawes has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/)) and the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) ([wensleydale.co.uk](https://www.wensleydale.co.uk/)) which has a cafe and cheese shop, where you can taste all of the cheeses and the cheesemaking experience.
+          In Hawes you can spend a wet morning at the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/)). Check before going in January as the museum closes for much of the month.
+
+          At the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) ([wensleydale.co.uk](https://www.wensleydale.co.uk/)) there's a cafe and you can try free samples in the cheese shop. The [cheesemaking experience](https://www.wensleydale.co.uk/yorkshire-wensleydale-cheese-experience-i122) includes a demonstration and a guided tasting.
 
           Kendal has the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) ([breweryarts.co.uk](https://www.breweryarts.co.uk/)), which has a cinema, holds music and comedy nights and also has children's daytime events.
 
@@ -259,7 +265,9 @@ blocks:
 
           Hawes also has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/)) which has many family friendly events throughout the year.
 
-          The [Ingleton Waterfalls Trail](/places/ingleton-waterfalls-trail/) ([ingletonwaterfallstrail.co.uk](https://ingletonwaterfallstrail.co.uk/)) is a 4 and a half mile circular route and can take between two and a half hours to 4 hours to complete. It is suitable for older children and requires sturdy footwear. The more adventurous might consider a trip to [Honister Slate Mine](/places/honister-slate-mine/) for a mine experience or a go at their new zip line or you might consider a [Go Ape](/places/go-ape-grizedale-forest/) experience at Grisedale Forest or even challenge yourself on their woodland Orienteering course.
+          The [Ingleton Waterfalls Trail](/places/ingleton-waterfalls-trail/) ([ingletonwaterfallstrail.co.uk](https://ingletonwaterfallstrail.co.uk/)) is a circular walk of four and a half miles. Allow two and a half to four hours. We'd take older children and wear sturdy footwear.
+
+          For a longer day in the Lake District, you could visit [Honister Slate Mine](/places/honister-slate-mine/) for a mine tour or the zip wire. At Grizedale Forest there's [Go Ape](/places/go-ape-grizedale-forest/) and a [woodland orienteering course](https://www.forestryengland.uk/grizedale/orienteering-grizedale). That's Grizedale with a z, not the Grisedale you can walk into from Garsdale Head.
   - type: markdown
     content: |-
           ## Waterfalls, Castles and Villages
