@@ -179,9 +179,11 @@ blocks:
     cafes and a weekly market](/eating-and-drinking-in-garsdale/). Farfield Mill arts
     centre is on the road in. Hawes (9 miles) has the Wensleydale Creamery, the Dales
     Countryside Museum and the ropemakers. Our [things to do](/things-to-do/) page
-    covers waterfalls, castles, caves and family days out, and the [Sedgwick Geological
-    Trail](/the-sedgwick-geological-trail/) at Danny Bridge is a short and interesting
-    walk if the weather turns.
+    covers waterfalls, castles, caves and family days out. For a dry day, the [Sedgwick Geological
+    Trail](/the-sedgwick-geological-trail/) at Danny Bridge is a short walk across the Dent Fault.
+    Allow 90 minutes for 1.5 km. The riverbank is steep and slippery, so take walking boots
+    and avoid the trail in wet weather. No dogs on the trail. Download the
+    [Cumbria GeoConservation trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) before you go.
 
 
     [Garsdale Station](/places/garsdale-station/) on the Settle-Carlisle line is a few
