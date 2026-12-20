@@ -83,7 +83,7 @@ blocks:
           - [White Scar Cave](/places/white-scar-cave/), Ingleton ([whitescarcave.co.uk](https://whitescarcave.co.uk/))
           - [Ingleborough Cave](/places/ingleborough-cave/), Clapham ([ingleboroughcave.co.uk](https://ingleboroughcave.co.uk/))
           - [Dales Countryside Museum, Hawes](/places/dales-countryside-museum-hawes/) ([museum opening dates](https://www.dalescountrysidemuseum.org.uk/))
-          - Dent Fault - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Dent_Fault))
-          - Adam Sedgwick - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Adam_Sedgwick))
-          - J. M. W. Turner - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/J._M._W._Turner))
+          - [Dent Fault and the Sedgwick Geological Trail (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) from Cumbria GeoConservation
+          - [Adam Sedgwick](https://explore.trin.cam.ac.uk/assets/sedgwick-2/) at Trinity College, Cambridge
+          - [J. M. W. Turner, Cotter Force near Hawes, Wensleydale, 1816](https://www.tate.org.uk/art/artworks/turner-cotter-force-near-hawes-wensleydale-d11455) at Tate
 ---
