@@ -18,16 +18,17 @@ blocks:
           The [trail guide from the Kent Geologists' Group](https://kgg.org.uk/sedgwick.html) shows a photograph of calcite crystals on the limestone at Tom Croft Cave, site 7. Take the guide with you to compare the rocks along the path on either side of the Dent Fault.
 
           - Start at the gravel car park on the north side of the A684, the road from Sedbergh to Garsdale, about 3.5 km east of Sedbergh.
-          - Follow the path downhill to the River Clough at Danny Bridge. Turn left just before the bridge across the river for the trail.
+          - Download [Cumbria GeoConservation's revised route (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) before you go. Riverbank erosion in 2024 changed the route, so follow the signs from the car park (SD 694 912) to Danny Bridge and the numbered posts from there.
+          - Allow about 90 minutes for the 1.5 km walk. You'll need walking boots for the steep banks, steps and stiles. No dogs on this trail. Skip it in wet weather as the river can rise quickly.
           - Keep to the marked paths across the private farmland. The riverbank is steep and the rocks can be slippery, particularly after rain. Don't climb down to the river or go into the cave.
 
   - type: markdown
     content: |-
           ## Where does the Dent Fault cross the trail?
 
-          Look at sites 9 and 10 in the trail guide. At site 9 the limestone has broken into pieces. A little further downstream at site 10 the rock is quite different. It's a fine-grained mudstone called the Brathay Flags, laid down about 425 million years ago.
+          Look downstream at stop 8, just beyond Tom Croft Cave. The steep limestone gorge opens out into a wider valley where the River Clough cuts through softer mudstone. At stop 9 you're still on the limestone side of the fault. Look at how the rock has broken into pieces.
 
-          The Dent Fault runs between those two points. If you're taking children, give them the two pictures to compare as you walk. Look for the change in the shape of the valley too. It opens out downstream of Tom Croft Cave.
+          At stop 10 you can see marsh grass and heather growing above the mudstone. You won't see the rock itself until stop 11. It's a black mudstone from the Brathay Formation, laid down in a deep ocean about 430 million years ago.
 
           For a closer look at the cave itself, the [Old Cumbria Gazetteer photographs of Tom Croft Cave](https://www.lakesguides.co.uk/html/lgaz/lk29412.htm) show the upper and lower entrances. You don't need to leave the footpath to follow the geology.
   - type: markdown
