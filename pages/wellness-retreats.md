@@ -3,7 +3,7 @@ name: Wellness and Retreat Breaks in the Yorkshire Dales
 header_text: Wellness and Retreat Breaks in the Yorkshire Dales
 subtitle: Wellness and retreat breaks at our holiday cottages in Garsdale, one of England's quietest valleys
 meta_title: Wellness Retreat Cottages in Garsdale | Yorkshire Dales
-meta_description: Garsdale holiday cottages near Sedbergh, Yorkshire Dales National Park. Wellness and retreat breaks, dark-sky stargazing, waterfalls and forest bathing.
+meta_description: Garsdale holiday cottages near Sedbergh, Yorkshire Dales National Park. Wellness and retreat breaks, dark-sky stargazing, waterfalls, forest bathing and slow travel by train.
 layout: base
 permalink: /wellness-retreats/
 eleventyNavigation:
