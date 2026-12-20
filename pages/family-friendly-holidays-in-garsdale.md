@@ -71,7 +71,7 @@ blocks:
 
           [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) in Hawes runs cheesemaking demonstrations and offers samples of selected cheeses. The [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) in the same town has family events through the year. Check before going in January as the museum closes for much of the month.
 
-          [Bolton Castle](/places/bolton-castle/) is worth the drive for the Mary Queen of Scots connection and the views. [Brough Castle](/places/brough-castle/) is a free English Heritage ruin at Church Brough near Stainmore, and [Pendragon Castle](/places/pendragon-castle/) is a privately owned ruin in Mallerstang with public access to the outside only.
+          [Bolton Castle](/places/bolton-castle/) is worth the drive for the Mary Queen of Scots connection and the views. [Brough Castle](/places/brough-castle/) is a free English Heritage ruin at Church Brough near Stainmore, and [Pendragon Castle](/places/pendragon-castle/) is a privately owned ruin in Mallerstang in Mallerstang. View it from the gate as there's no public access beyond it.
 
           For older children who want something faster, [Go Ape](/places/go-ape-grizedale-forest/) at Grizedale Forest and the zip line at [Honister Slate Mine](/places/honister-slate-mine/) are both in the Lake District.
     figure_src: /images/places/the-forbidden-corner-middleham.jpg
@@ -181,7 +181,7 @@ blocks:
     content: |-
           ## References
 
-          - Yorkshire Dales National Park - [Garsdale](https://www.yorkshiredales.org.uk/places/garsdale/), [breeding waders](https://www.yorkshiredales.org.uk/about/wildlife/species/animals/birds/waders/) and [dark sky](https://www.yorkshiredales.org.uk/park-authority/looking-after/dark-sky/)
+          - Yorkshire Dales National Park - [Garsdale](https://www.yorkshiredales.org.uk/points-of-interest/garsdale), [breeding waders](https://www.yorkshiredales.org.uk/our-work/nature/nature-projects/breeding-waders) and [dark sky](https://www.yorkshiredales.org.uk/visit/things-to-do/outdoor-activities/stargazing)
           - Cottage details and house rules: [Roger Pot](/properties/roger-pot/), [Farrier's Cottage](/properties/farriers-cottage/) and [The Old Cart House](/properties/the-old-cart-house/) (information supplied by the owners)
           - [Getting Here](/getting-here/) - distances to Sedbergh and Hawes
           - [The Forbidden Corner, Middleham](https://www.theforbiddencorner.co.uk/) ([access information](https://www.theforbiddencorner.co.uk/booking/))
@@ -191,7 +191,7 @@ blocks:
           - [Wensleydale Creamery](https://www.wensleydale.co.uk/)
           - [Bolton Castle](https://boltoncastle.co.uk/)
           - [Brough Castle, English Heritage](https://www.english-heritage.org.uk/visit/places/brough-castle/)
-          - [Pendragon Castle, Historic England](https://historicengland.org.uk/listing/the-list/list-entry/1007156) ([access](https://en.wikipedia.org/wiki/Pendragon_Castle))
+          - [Pendragon Castle, Yorkshire Dales National Park](https://www.yorkshiredales.org.uk/points-of-interest/pendragon-castle) and [Visit Eden's access advice](https://www.visiteden.co.uk/outdoor-adventures/cycling-in-eden/cycle-routes-appleby-and-kirkby-stephen/mallerstang-and-pendragon-castle-ride/)
           - [Go Ape Grizedale](https://goape.co.uk/locations/grizedale/)
           - [Honister Slate Mine](https://honister.com/)
           - [Farfield Mill](https://www.farfieldmill.org/)
@@ -201,11 +201,11 @@ blocks:
           - [Cross Keys Temperance Inn](https://www.cautleyspout.co.uk/)
           - [Stone Close Tea Room, Dent](https://stoneclose.com/)
           - [Powells, Sedbergh](https://www.sedbergh.org.uk/locations/powells/) and [Spar, Sedbergh](/places/spar-sedbergh/)
-          - [Sedgwick Geological Trail](https://www.kgg.org.uk/sedgwick.html) and [the revised route and access advice (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf)
+          - [Sedgwick Geological Trail and current access advice (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) from Cumbria GeoConservation
           - Local caves: [Tom Croft Cave](/places/tom-croft-cave/) and [Dovecote Cave](/places/dovecote-cave/)
           - Local pubs and tea rooms: [Moorcock Inn](/places/moorcock-inn/) (tea room), [White Hart](/places/white-hart-inn-hawes/), [Board Inn](/places/board-inn-hawes/) and [Red Lion](/places/red-lion-sedbergh/)
-          - [Cotter Force](https://www.yorkshiredales.org.uk/places/cotter_force/) and [Semerwater](https://www.yorkshiredales.org.uk/places/semer_water/) - Yorkshire Dales National Park
-          - [Cautley Spout](https://www.yorkshiredales.org.uk/places/cautley_spout/) and [the Cautley walk](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/)
+          - [Cotter Force](https://www.yorkshiredales.org.uk/points-of-interest/cotter-force) and [Semerwater](https://www.yorkshiredales.org.uk/points-of-interest/semer-water) - Yorkshire Dales National Park
+          - [Cautley Spout](https://www.yorkshiredales.org.uk/points-of-interest/cautley-spout) and [the Cautley walk](https://www.sedbergh.org.uk/activities/outdoor-activities/walking/visit-sedbergh-walks/walk-9-cautley-spout/)
           - Settle-Carlisle Railway ([settle-carlisle.co.uk](https://settle-carlisle.co.uk/))
 ---
 
