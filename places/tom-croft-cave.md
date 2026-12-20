@@ -15,7 +15,7 @@ blocks:
 
           ## What to look for on the Sedgwick Geological Trail
 
-          The [trail guide from the Kent Geologists' Group](https://kgg.org.uk/sedgwick.html) shows a photograph of calcite crystals on the limestone at Tom Croft Cave, site 7. Take the guide with you to compare the rocks along the path on either side of the Dent Fault.
+          Look across the river at Danny Bridge for the tilted layers of limestone. Further along at stop 7, near Tom Croft Cave, look for round potholes in the riverbed. Small stones swirling in the current have worn these hollows in the rock. Stay on the marked trail to compare the rocks on either side of the Dent Fault.
 
           - Start at the gravel car park on the north side of the A684, the road from Sedbergh to Garsdale, about 3.5 km east of Sedbergh.
           - Download [Cumbria GeoConservation's revised route (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) before you go. Riverbank erosion in 2024 changed the route, so follow the signs from the car park (SD 694 912) to Danny Bridge and the numbered posts from there.
