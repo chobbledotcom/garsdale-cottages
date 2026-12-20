@@ -18,14 +18,28 @@ blocks:
   - type: markdown
     content: |-
           ## Things To Do Near Garsdale
-          From wildlife watching to market towns, waterfalls to rainy day retreats
+          From wildlife watching to market towns, waterfalls to rainy day retreats.
+
           Garsdale is set in the Yorkshire Dales National Park in the county of Cumbria. It is good walking country, and there are walks directly from the hamlet on many marked footpaths. For detailed walking routes, see our [Walks](/walks/) page.
+  - type: markdown
+    content: |-
+          ## Planning your days out from Garsdale
+
+          - **A few days in each national park.** Our [Lake District and Yorkshire Dales holiday itineraries](/lake-district-and-yorkshire-dales-holidays/) cover three, five or seven days out, including a boat trip on Windermere.
+          - **A day out by car.** Our [five scenic drives from Garsdale](/scenic-drives-in-the-yorkshire-dales/) include a 36-mile round trip through the Eden Valley and a day over Buttertubs Pass and back by Keld.
+          - **Shopping for supper.** Hawes has its market on Tuesday and Sedbergh on Wednesday. Our [guide to self-catering and local food](/self-catering-and-local-food-in-the-yorkshire-dales/) covers where to buy bread, meat and cheese and what you'll find in each kitchen.
+
+          > “A great location to get away from it all, but also be close to attractions in the Dales and the Lake District.”
+          >
+          > *James, [Roger Pot](/properties/roger-pot/), Airbnb, June 2026*
   - type: items
     collection: properties
     intro_content: |-
           ## Holiday Cottages in Garsdale
 
-          We have three self-catering [holiday cottages](/properties/) in Garsdale, between Sedbergh and Hawes in the Yorkshire Dales National Park, and most of what is on this page is within half an hour's drive of them. Depending on who is coming, see our pages on [romantic cottages for couples](/romantic-cottages-for-couples/), [cottages for groups of friends](/cottages-for-groups-of-friends/), [family friendly holidays](/family-friendly-holidays-in-garsdale/) and [winter cottage breaks](/winter-cottage-breaks/). Book direct with the owners for the best rates.
+          We have three self-catering [holiday cottages](/properties/) in Garsdale, between Sedbergh and Hawes in the Yorkshire Dales National Park, and most of what is on this page is within half an hour's drive of them. Depending on who is coming, see our pages on [romantic cottages for couples](/romantic-cottages-for-couples/), [cottages for groups of friends](/cottages-for-groups-of-friends/), [family friendly holidays](/family-friendly-holidays-in-garsdale/) and [winter cottage breaks](/winter-cottage-breaks/).
+
+          Book direct with the owners. You can see rates and book online for [Roger Pot](/properties/roger-pot/) and [The Old Cart House](/properties/the-old-cart-house/). For [Farrier's Cottage](/properties/farriers-cottage/), [send Phil your dates](/properties/farriers-cottage/contact/) for a price and availability.
   - type: features
     items:
       - icon: hugeicons:bird
@@ -61,7 +75,9 @@ blocks:
     content: |-
           ## Wildlife
           Garsdale is a haven for [wildlife](/garsdale-wildlife/) - in particular, the red squirrel. They are frequently spotted if you follow the path beside Dandra Garth into the woodland, or on the bank of the river opposite Dandra Garth, or on the banks of the river opposite the Old Cart House, or below Roger Pot. We do have occasional red squirrel visitors to the gardens and they enjoy the nuts and seeds in the feeders.
+
           We are fortunate to be able to see brown hares in the fields nearby throughout the year and often will see roe deer in the fields and on the hillside. Stoats and weasels can also be seen along with the very many mice and voles and occasionally badgers, foxes and hedgehogs.
+
           Sedbergh Red Squirrels ([sedberghredsquirrels.org.uk](https://sedberghredsquirrels.org.uk/))
     figure_src: /images/wildlife/red-squirrel-2.jpeg
     figure_alt: Red squirrel
@@ -91,11 +107,15 @@ blocks:
 
           **[Hawes](/locations/hawes/)** is about 9 miles away and it is well worth a visit. There are many cafes, pubs and restaurants as well as craft and art shops, antiques and clothing. The small market is on Tuesday mornings and often there are craft fairs in the market hall. Hawes also has the [Dales Countryside Museum](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/)) and the [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) ([wensleydale.co.uk](https://www.wensleydale.co.uk/)) where you can see cheesemaking demonstrations at the cheese experience, there is a cafe, cheese and gift shop. [W.R. Outhwaite & Son](/places/wr-outhwaite-and-son-hawes/), the traditional rope makers on the high street, are also well worth a visit.
 
+          ### Kirkby Stephen, Kirkby Lonsdale and Dent
+
           **[Kirkby Stephen](/locations/kirkby-stephen/)** is an old market town with a good range of shops, cafes and pubs. The [White Hare Cafe](/places/white-hare-cafe-kirkby-stephen/) has an acoustic night once a month open to musicians, singers and poets to attend and take part.
 
           **[Kirkby Lonsdale](/locations/kirkby-lonsdale/)** is a lovely town with some great shops, bakery, clothes shops and several good pubs and restaurants. It also has the famous [Devils Bridge](/places/devils-bridge-kirkby-lonsdale/) and [Ruskins View](/places/ruskins-view-kirkby-lonsdale/) ([kirkbylonsdale.co.uk](https://www.kirkbylonsdale.co.uk/discover/)).
 
           **[Dent](/places/dent-village/)** is a small town in the next valley Dentdale. It has a cobbled main street and some lovely walks directly from the village. There are a good range of cafes and pubs and tea rooms. [Dent station](/places/dent-station/) is some distance from Dent but is said to be the highest main line station in England and is on the Settle-Carlisle line.
+
+          ### West to Kendal or east to Wensleydale
 
           **[Kendal](/locations/kendal/)** is the closest 'big town' with many shops, large supermarkets, cafes and eating places and a weekly market on Wednesday and Saturdays. It also has a castle and the [Brewery Arts Centre](/places/brewery-arts-centre-kendal/) ([breweryarts.co.uk](https://www.breweryarts.co.uk/)) has cinema, music, theatre and comedy events. Kendal is also home to the famous Kendal Mint Cake, first made in 1869 by Joseph Wiper. Prized for its energy-giving properties, it was carried on the 1953 Everest expedition and remains a favourite with walkers and climbers.
 
@@ -107,6 +127,11 @@ blocks:
   - type: markdown
     content: |-
           ## Food and Drink
+
+          > “We had a gorgeous week in the cottage. The location is stunning and great walks and pub lunches nearby.”
+          >
+          > *Abi, Roger Pot, Airbnb, November 2026*
+
           There are a number of good [eating and drinking places](/eating-and-drinking-in-garsdale/) in and around Sedbergh but some that we use more often are:
           
           *   The Cross Keys at Cautley (a no alcohol temperance inn)
@@ -135,6 +160,8 @@ blocks:
 
           **[Cotter Force](/places/cotter-force/)** is another easy walk to a waterfall on the way to Hawes. There is a parking area nearby, and the walk to the waterfall is flat, on a tidy path.
 
+          ### Days out by car
+
           **[Dent](/places/dent-village/)** can be visited by driving over what is locally called the Coal Road, passing [Garsdale Station](/places/garsdale-station/). The Coal Road is a scenic route that passes [Dent Station](/places/dent-station/), and Dent itself is a pretty village with some lovely cafes and walks.
 
           **Ambleside** is roughly an hour's drive but is lovely to visit, has some great eating places, particularly we enjoy [Zeffirellis](/places/zeffirellis-ambleside/), which has the cinema and vegetarian restaurant and always good food.
@@ -148,22 +175,44 @@ blocks:
 
           [Ribblehead Viaduct](/places/ribblehead-viaduct/) is probably the best known sight in this part of the Yorkshire Dales, with 24 stone arches carrying the Settle-Carlisle line 104 feet above Batty Moss, between Whernside and Ingleborough. It was built between 1870 and 1875 by navvies who lived with their families in shanty towns on the moor, and you can still make out the remains of the Batty Green camp near the track to the viaduct.
 
-          The nicest way to get there from our cottages is by train. [Garsdale Station](/places/garsdale-station/) is on the Settle-Carlisle line, and southbound trains stop at [Dent](/places/dent-station/), which is the highest main line station in England, and then cross Ribblehead Viaduct before pulling into Ribblehead station around a quarter of an hour later. From there it is a short walk to the foot of the arches, and the dog friendly Station Inn is across the road. By car it is around forty minutes via Hawes and the B6255, with free roadside parking near the viaduct. Closer to home, the [Dandrymire Viaduct](/places/dandrymire-viaduct/) crosses the head of Garsdale itself, and our [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) page tells the story of how the line was saved from closure in 1989. Ribblehead is only one of the stops worth getting off at, and our [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) page covers the rest, from Settle to Appleby and Carlisle, with walks between stations. Whernside, the highest of the [Yorkshire Three Peaks](/yorkshire-three-peaks/), starts from the foot of the viaduct.
+          The nicest way to get there from our cottages is by train. [Garsdale Station](/places/garsdale-station/) is on the Settle-Carlisle line, and southbound trains stop at [Dent](/places/dent-station/), which is the highest main line station in England, and then cross Ribblehead Viaduct before pulling into Ribblehead station around a quarter of an hour later.
+
+          From there it is a short walk to the foot of the arches, and the dog friendly [Station Inn](https://www.thestationinnribblehead.co.uk/pet-policy/) is across the road. By car it is around forty minutes via Hawes and the B6255, with free roadside parking near the viaduct. The walk up Whernside, the highest of the [Yorkshire Three Peaks](/yorkshire-three-peaks/), starts from the foot of the viaduct.
+
+          Closer to home, the [Dandrymire Viaduct](/places/dandrymire-viaduct/) crosses the head of Garsdale itself, and our [Ruswarp and the Settle-Carlisle](/ruswarp-and-the-settle-carlisle/) page tells the story of how the line was saved from closure in 1989. Ribblehead is only one of the stops worth getting off at, and our [Settle-Carlisle Railway days out](/settle-carlisle-railway-days-out/) page covers the rest, from Settle to Appleby and Carlisle, with walks between stations.
   - type: markdown
     content: |-
           ## Walking the Howgill Fells
 
-          The [Howgill Fells](/places/howgill-fells/) rise straight up behind Sedbergh, about fifteen minutes from Garsdale, and they are the closest real fell walking to our cottages. They are grassy, rounded and quiet, very different from the limestone in the rest of the Dales, and they are grazed by sheep and herds of semi-wild Fell ponies. The shortest worthwhile walk is up Winder from the centre of Sedbergh, around 3.4 miles there and back with views over to the Lake District, and the classic day is the 10.5 mile loop over Winder and Arant Haw to The Calf, the highest point at 676 metres. On the Cautley side, the walk from the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/) to the foot of [Cautley Spout](/places/cautley-spout/) is mostly flat and suits most ages.
+          The [Howgill Fells](/places/howgill-fells/) rise straight up behind Sedbergh, about fifteen minutes from Garsdale, and they are the closest real fell walking to our cottages. They are grassy, rounded and quiet, very different from the limestone in the rest of the Dales, and they are grazed by sheep and herds of semi-wild Fell ponies.
+
+          The shortest worthwhile walk is up Winder from the centre of Sedbergh, around 3.4 miles there and back with views over to the Lake District, and the classic day is the 10.5 mile loop over Winder and Arant Haw to The Calf, the highest point at 676 metres.
+
+          On the Cautley side, allow 2 to 2½ miles there and back for the walk from the [Cross Keys Temperance Inn](/places/cross-keys-temperance-inn-cautley/) to see [Cautley Spout](/places/cautley-spout/) from below. You don't need to climb the steep steps beside the falls for the view.
   - type: markdown
     content: |-
           ## Wensleydale Creamery
 
-          The [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) on Gayle Lane in Hawes is about nine miles east of the cottages, and it is the home of Yorkshire Wensleydale cheese. You can watch cheese being made, go round the cheese experience and taste your way along the counter in the shop, and there is a coffee shop and restaurant. The creamery was closed by Dairy Crest in 1992 and bought back by its own managers six months later, and Wallace and Gromit helped a lot after that. Dogs are not allowed inside the visitor centre apart from assistance dogs, but they are welcome in the coffee shop garden outside. It is a good one for a wet day, and it combines well with the Snaizeholme red squirrels or a drive on to Ribblehead.
+          The [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) on Gayle Lane in Hawes is about nine miles east of the cottages, and it is the home of Yorkshire Wensleydale cheese. You can watch cheese being made, go round the cheese experience and taste your way along the counter in the shop, and there is a coffee shop and restaurant. The creamery was closed by Dairy Crest in 1992 and bought back by its own managers six months later, and Wallace and Gromit helped a lot after that.
+
+          [Dogs are welcome in the coffee shop and garden](https://www.wensleydale.co.uk/helpdesk). Use the garden entrance. Only assistance dogs can go into the rest of the visitor centre.
+
+          It is a good one for a wet day, and it combines well with the [Snaizeholme red squirrels](/places/snaizeholme-red-squirrel-trail/) or a drive on to Ribblehead.
   - type: markdown
     content: |-
           ## Things To Do With Your Dog
 
-          All three of our holiday cottages in Garsdale are dog friendly, so a lot of what is on this page is planned around a dog. Most of the walking round here is dog friendly, from the riverside paths along the Clough to the Howgill Fells, as long as dogs are on a lead near sheep and lambs, which is most of the time. Ribblehead Viaduct is a good dog friendly day out, and dogs travel free on the train from Garsdale Station. In Sedbergh, the [Red Lion](/places/red-lion-sedbergh/) and the [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) take dogs, as does the [Board Inn](/places/board-inn-hawes/) in Hawes and the Station Inn at Ribblehead. The places that do not take dogs inside are mostly the indoor attractions, such as the Wensleydale Creamery visitor centre and the show caves. Our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) page has the full list of dog friendly pubs and vets, and our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) page has the walks we suggest most, from riverside paths to the Howgills.
+          All three of our holiday cottages in Garsdale are dog friendly, so a lot of what is on this page is planned around a dog. Most of the walking round here is dog friendly, from the riverside paths along the Clough to the Howgill Fells, as long as dogs are on a lead near sheep and lambs, which is most of the time.
+
+          Ribblehead Viaduct is a good dog friendly day out, and up to two dogs per adult travel free on the train from Garsdale Station. [Northern asks you to keep dogs on leads or in carriers](https://www.northernrailway.co.uk/travel/advice/can-you-take-dogs-trains) and off the seats.
+
+          ### Pubs and cafés with dogs
+
+          In Sedbergh, the [Red Lion](/places/red-lion-sedbergh/) and the [Thirsty Rambler](/places/thirsty-rambler-sedbergh/) take dogs, as does the [Board Inn](/places/board-inn-hawes/) in Hawes and the Station Inn at Ribblehead.
+
+          Check before taking a dog to indoor attractions such as the show caves. At the Wensleydale Creamery visitor centre you can take turns to visit the cheese shop while one of you stays in the coffee shop with the dog.
+
+          Our [dog friendly holiday cottages](/dog-friendly-cottages-in-garsdale-or-yorkshire-dales-stays/) page has the full list of dog friendly pubs and vets, and our [dog friendly walks](/dog-friendly-walks-in-the-yorkshire-dales/) page has the walks we suggest most, from riverside paths to the Howgills.
   - type: markdown
     content: |-
           ## Exploring the Dale
@@ -235,7 +284,7 @@ blocks:
           
           - Yorkshire Dales National Park ([yorkshiredales.org.uk](https://www.yorkshiredales.org.uk/))
           - Sedbergh Red Squirrels ([sedberghredsquirrels.org.uk](https://sedberghredsquirrels.org.uk/))
-          - [Dales Countryside Museum, Hawes](/places/dales-countryside-museum-hawes/) ([dalescountrysidemuseum.org.uk](https://www.dalescountrysidemuseum.org.uk/))
+          - [Dales Countryside Museum, Hawes](/places/dales-countryside-museum-hawes/) ([dalescountryside<wbr>museum.org.uk](https://www.dalescountrysidemuseum.org.uk/))
           - [Wensleydale Creamery](/places/wensleydale-creamery-hawes/) ([wensleydale.co.uk](https://www.wensleydale.co.uk/))
           - [Devils Bridge](/places/devils-bridge-kirkby-lonsdale/) and [Ruskins View, Kirkby Lonsdale](/places/ruskins-view-kirkby-lonsdale/) ([kirkbylonsdale.co.uk](https://www.kirkbylonsdale.co.uk/discover/))
           - [Brewery Arts Centre, Kendal](/places/brewery-arts-centre-kendal/) ([breweryarts.co.uk](https://www.breweryarts.co.uk/))

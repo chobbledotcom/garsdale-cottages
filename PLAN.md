@@ -8,6 +8,16 @@ eleventyExcludeFromCollections: true
 
 Compare Google Search Console page clicks over matching periods, then use query data and SerpDino to see which searches moved. Check the landing pages, recrawl dates and seasonality before drawing conclusions.
 
+## Re-measure from 9 January 2027: guest-led holiday guides
+
+All three URLs are new. None of the ten exact searches below appeared in Search Console from 19 November to 16 December 2026. SerpDino had no ranking for the two existing cottage terms on 19 December. The other eight searches were added that day, so have no earlier ranking baseline.
+
+- `/lake-district-and-yorkshire-dales-holidays/`: “cottage near lake district and yorkshire dales” (existing), “where to stay to visit lake district and yorkshire dales”, “lake district and yorkshire dales itinerary”. Check that `/places/lake-district/` still serves day trips (0 Google clicks in those 28 days).
+- `/scenic-drives-in-the-yorkshire-dales/`: “scenic drives in the yorkshire dales”, “yorkshire dales driving holiday”, “buttertubs pass circular drive”. Compare visits from search with visits via `/things-to-do/` (4 Google clicks before the new links).
+- `/self-catering-and-local-food-in-the-yorkshire-dales/`: “self catering cottage yorkshire dales” (existing), “self catering cottages near hawes”, “local food yorkshire dales”, “food shopping in sedbergh”. Check for gains across the group, including `/eating-and-drinking-in-garsdale/` (3 clicks) and `/cottages-with-a-welcome-hamper/` (1 click).
+
+Check when Google first indexed each guide. Compare complete periods after indexing and look for onward visits to the cottages and Farrier's enquiry form.
+
 ## Re-measure from 9 January 2027: Settle-Carlisle railway holidays
 
 - In the 28 days to 16 December 2026, `/settle-carlisle-railway-days-out/` had 0 Google clicks, `/places/garsdale-station/` had 3 and `/ruswarp-and-the-settle-carlisle/` had 4. In the year to the same date the former station URL received 29 clicks, the current listing 21 and the Ruswarp story 35. Keep both station redirects.
