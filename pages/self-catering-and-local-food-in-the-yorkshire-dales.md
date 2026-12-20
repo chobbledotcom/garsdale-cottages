@@ -100,9 +100,9 @@ blocks:
     content: |-
           ## Can I get a supermarket delivery to the cottage?
 
-          Yes. For [grocery deliveries](/places/home-deliveries/), try Tesco, Morrisons, Asda or Sainsbury's. Check the exact cottage address and available slots with the supermarket before you order. Choose a time after you've arrived so you're there to take the bags in.
+          Tesco, Morrisons, Asda and Sainsbury's deliver to all three cottages. Give the supermarket the name of your cottage as well as the postcode. If you're booking [grocery deliveries](/places/home-deliveries/) for your first evening, choose a slot that gives you time to get here and unpack before the van arrives.
 
-          At Roger Pot the lane up from the A684 is a 400 metre single track with gates. The usual arrangement is to meet the van at the bottom with your car. Check with Paul where to meet the driver rather than asking the driver to come up.
+          At Roger Pot, delivery vans usually stop at the gate at the bottom of the track. It's a short walk down to collect your shopping. The track runs for about 400 metres from the A684 to the cottage, with gates along the way.
 
           For The Old Cart House, tell the driver you're on the A684 opposite the River Clough. For Farrier's Cottage, confirm the delivery address with Phil. There's off-road parking for two cars there.
 
