@@ -66,6 +66,8 @@ blocks:
 
           Heading back up Garsdale to Paul and Karen's cottage, Roger Pot? The last 400 metres are up a single-width farm track with two or three gates. Text before driving up as there's little room to pass.
 
+          > “Location and house was lovely with great views and good walks from the door.”
+          >
           > “The drive access was a little hairy, probably because of the time of year and the weather conditions.”
           >
           > *Pennington, Roger Pot, March 2026*
