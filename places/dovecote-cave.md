@@ -35,7 +35,9 @@ blocks:
 
           We'd take the [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) at Danny Bridge for a look at the Dent Fault above ground. The path follows the River Clough across private farmland. Stay on the marked footpaths and keep back from the steep riverbank, particularly after rain.
 
-          If you're driving down the A684 from Garsdale towards Sedbergh, the gravel car park is on the north side of the road. You can follow the [numbered stops on the trail](https://kgg.org.uk/sedgwick.html) without going into a cave.
+          If you're driving down the A684 from Garsdale towards Sedbergh, the gravel car park is on the north side of the road (SD 694 912). Follow the [numbered stops on the trail](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) from Danny Bridge. You won't need to enter a cave.
+
+          Choose a dry day and take walking boots for the steep sections and stiles. Allow about 90 minutes for 1.5 km. Dogs aren't allowed on the trail.
   - type: items
     collection: properties
     intro_content: |-
