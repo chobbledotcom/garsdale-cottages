@@ -22,13 +22,13 @@ google:
       lng: -2.9638787
   plus_code: C2JP+QC Ambleside, United Kingdom
   rating: 4.6
-  reviews_count: 2250
+  reviews_count: 2252
   image_url: /images/places/zeffirellis-ambleside.jpg
   url: https://www.google.com/maps/search/?api=1&query=Zeffirellis&query_place_id=ChIJ07782e_qfEgRW5_-tSuTNPI
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:45:01.675Z"
-last_fetched: "2026-12-15T06:45:02.399Z"
+  scraped_at: "2026-12-28T20:12:18.864Z"
+last_fetched: "2026-12-28T20:12:19.417Z"
 blocks:
   - type: markdown
     content: "# Zeffirellis, Ambleside"

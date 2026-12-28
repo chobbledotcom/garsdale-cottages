@@ -76,6 +76,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Water%20Lily&query_place_id=ChIJgd7L0EyGfEgRornEx7kO_Gs
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:43:42.350Z"
-last_fetched: "2026-12-15T06:43:42.896Z"
+  scraped_at: "2026-12-28T20:11:21.152Z"
+last_fetched: "2026-12-28T20:11:21.784Z"
 ---

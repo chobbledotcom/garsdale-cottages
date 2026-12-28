@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Ruskin's%20View&query_place_id=ChIJY106eQCHfEgR7ufslQiRl8E
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:39:40.339Z"
-last_fetched: "2026-12-15T06:39:40.932Z"
+  scraped_at: "2026-12-28T20:07:27.325Z"
+last_fetched: "2026-12-28T20:07:27.985Z"
 blocks:
   - type: markdown
     content: "# Ruskin's View, Kirkby Lonsdale"

@@ -53,10 +53,10 @@ google:
       lng: -2.1977022
   plus_code: "8R32+GW Hawes, United Kingdom"
   rating: 5
-  reviews_count: 7
+  reviews_count: 8
   opening_hours:
       - day: Monday
-        hours: "9 AM to 5:30 PM"
+        hours: Closed
       - day: Tuesday
         hours: "9 AM to 5:30 PM"
       - day: Wednesday
@@ -64,15 +64,15 @@ google:
       - day: Thursday
         hours: "9 AM to 5:30 PM"
       - day: Friday
-        hours: "9 AM to 5:30 PM"
+        hours: Closed
       - day: Saturday
-        hours: "9 AM to 2 PM"
+        hours: Closed
       - day: Sunday
         hours: Closed
   image_url: /images/places/central-dales-pharmacy-hawes.jpg
   url: https://www.google.com/maps/search/?api=1&query=Central%20Dales%20Pharmacy&query_place_id=ChIJyRaaD0BsfEgRx392hJ2n1JE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:32:22.497Z"
-last_fetched: "2026-12-15T06:32:23.246Z"
+  scraped_at: "2026-12-28T19:59:24.303Z"
+last_fetched: "2026-12-28T19:59:25.150Z"
 ---

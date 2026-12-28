@@ -30,7 +30,7 @@ google:
       lng: -3.199314
   plus_code: GR62+G7 Keswick, United Kingdom
   rating: 4.7
-  reviews_count: 1581
+  reviews_count: 1602
   opening_hours:
       - day: Monday
         hours: "8:30 AM to 5 PM"
@@ -39,19 +39,19 @@ google:
       - day: Wednesday
         hours: "8:30 AM to 5 PM"
       - day: Thursday
-        hours: "8:30 AM to 5 PM"
+        hours: Closed
       - day: Friday
-        hours: "8:30 AM to 5 PM"
+        hours: Closed
       - day: Saturday
-        hours: "8:30 AM to 5 PM"
+        hours: Closed
       - day: Sunday
-        hours: "8:30 AM to 5 PM"
+        hours: Closed
   image_url: /images/places/honister-slate-mine.jpg
   url: https://www.google.com/maps/search/?api=1&query=Honister%20Slate%20Mine&query_place_id=ChIJCXjj2VHEfEgRhzr314q0cR8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:35:38.990Z"
-last_fetched: "2026-12-15T06:35:39.477Z"
+  scraped_at: "2026-12-28T20:04:19.555Z"
+last_fetched: "2026-12-28T20:04:20.313Z"
 blocks:
   - type: markdown
     content: "# Honister Slate Mine"

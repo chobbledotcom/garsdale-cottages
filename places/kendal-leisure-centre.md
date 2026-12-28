@@ -63,18 +63,18 @@ google:
       lng: -2.7385858
   plus_code: "8786+5H Kendal, United Kingdom"
   rating: 4.1
-  reviews_count: 489
+  reviews_count: 490
   opening_hours:
       - day: Monday
-        hours: "6:30 to 10 AM"
+        hours: "9 AM to 5 PM"
       - day: Tuesday
-        hours: "6:30 AM to 9:30 PM"
+        hours: "9 AM to 5 PM"
       - day: Wednesday
-        hours: "6:30 AM to 9:30 PM"
+        hours: "9 AM to 5 PM"
       - day: Thursday
-        hours: "6:30 AM to 9:30 PM"
+        hours: "9 AM to 12 AM"
       - day: Friday
-        hours: "6:30 AM to 9:30 PM"
+        hours: Closed
       - day: Saturday
         hours: "7 AM to 5:30 PM"
       - day: Sunday
@@ -83,6 +83,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Kendal%20Leisure%20Centre&query_place_id=ChIJi3zFjXWOfEgRnbMEhbbKmOg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:36:54.330Z"
-last_fetched: "2026-12-15T06:36:54.808Z"
+  scraped_at: "2026-12-28T20:05:37.872Z"
+last_fetched: "2026-12-28T20:05:38.381Z"
 ---

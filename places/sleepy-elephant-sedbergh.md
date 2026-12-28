@@ -55,7 +55,7 @@ google:
       lng: -2.5274949
   plus_code: "8FFF+C2 Sedbergh, United Kingdom"
   rating: 4.7
-  reviews_count: 17
+  reviews_count: 18
   opening_hours:
       - day: Monday
         hours: "10 AM to 3 PM"
@@ -75,6 +75,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sleepy%20Elephant%20Books%20and%20Country%20Walking&query_place_id=ChIJ22Uk3fRhfEgRpSF4JpF5egE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:41:08.223Z"
-last_fetched: "2026-12-15T06:41:08.772Z"
+  scraped_at: "2026-12-28T20:08:38.887Z"
+last_fetched: "2026-12-28T20:08:39.462Z"
 ---

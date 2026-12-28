@@ -21,8 +21,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Muker&query_place_id=ChIJSS3aUO9qfEgRIzEVkIYjSgI
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:37:35.467Z"
-last_fetched: "2026-12-15T06:37:36.305Z"
+  scraped_at: "2026-12-28T20:06:32.013Z"
+last_fetched: "2026-12-28T20:06:33.025Z"
 blocks:
   - type: markdown
     content: "# Muker Village"

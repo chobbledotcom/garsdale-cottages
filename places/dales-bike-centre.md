@@ -58,11 +58,11 @@ google:
   plus_code: "93M9+WQ Fremington, Richmond, UK"
   rating: 4.8
   reviews_count: 701
-  price: $86
+  price: $85
   image_url: /images/places/dales-bike-centre.jpg
   url: https://www.google.com/maps/search/?api=1&query=Dales%20Bike%20Centre&query_place_id=ChIJdwIExJkXfEgRF-TUOgpI7j8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:33:08.172Z"
-last_fetched: "2026-12-15T06:33:08.685Z"
+  scraped_at: "2026-12-28T20:00:57.971Z"
+last_fetched: "2026-12-28T20:00:58.896Z"
 ---

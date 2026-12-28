@@ -62,6 +62,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Haddock%20Paddock&query_place_id=ChIJUyn60fRhfEgRZKC_qEXsNkU
   permanently_closed: false
   temporarily_closed: true
-  scraped_at: "2026-12-15T06:42:55.336Z"
-last_fetched: "2026-12-15T06:42:55.860Z"
+  scraped_at: "2026-12-28T20:10:00.333Z"
+last_fetched: "2026-12-28T20:10:00.904Z"
 ---

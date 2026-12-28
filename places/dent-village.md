@@ -22,22 +22,21 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Dent&query_place_id=ChIJQ3ZPdIJjfEgR5p9d2wzy8EM
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:33:45.682Z"
-last_fetched: "2026-12-15T06:33:47.454Z"
+  scraped_at: "2026-12-28T20:01:31.620Z"
+last_fetched: "2026-12-28T20:01:32.824Z"
 blocks:
   - type: markdown
     content: "# Dent Village"
   - type: split-html
     reverse: true
-    content: |-
-          Dent is a village in neighbouring Dentdale, the next dale south of Garsdale. There are walks from the cobbled main street, stone cottages, pubs and cafes including [Stone Close tea room](/places/stone-close-tea-room-dent/). The [Sportsman's Inn at Cowgill](/places/sportsmans-inn-cowgill/) is further up Dentdale, on the way towards Dent Station. Dent Brewery began brewing in a converted barn at Cowgill in 1990.
+    content: Dent is a village in neighbouring Dentdale, the next dale south of Garsdale. There are walks from the cobbled main street, stone cottages, pubs and cafes including [Stone Close tea room](/places/stone-close-tea-room-dent/). The [Sportsman's Inn at Cowgill](/places/sportsmans-inn-cowgill/) is further up Dentdale, on the way towards Dent Station. Dent Brewery began brewing in a converted barn at Cowgill in 1990.
     figure_html: "{% include \"business-details.html\", place_slug: \"dent-village\" %}"
   - type: split-image
     content: |-
           ## Getting There over the Coal Road
           
           For a walk and lunch in Dent we'd take the A684 down to Sedbergh, then follow the signs to Dent village. Use the village car park and go on foot from there. If you want lunch at Stone Close, it's usually open Wednesday to Sunday with last lunch orders at 2.30 pm. Check [the tea room's hours](https://stoneclose.com/) before you go.
-
+          
           The other way from Garsdale to Dentdale takes you over the Coal Road past [Garsdale Station](/places/garsdale-station/) and [Dent Station](/places/dent-station/). Dent Station on the [Settle-Carlisle line](/places/garsdale-station/) is about five miles from the village and the last mile up to the station is steep. Don't count on walking back in time for a train after lunch.
           
           The Coal Road climbs steeply out of Garsdale and can be a difficult crossing in snow, so in winter it is worth checking before you set off and going round through Sedbergh instead if the tops look bad. The Coal Road crosses open moorland before it drops down into Dentdale, and Dent Station itself sits at over 1,150 feet, which gives some idea of how high the crossing gets.
@@ -49,7 +48,7 @@ blocks:
           ## Adam Sedgwick and the Dent Knitters
           
           Adam Sedgwick was born in Dent in 1785, the son of the village vicar. Look for the memorial fountain in Dent village. [Trinity College, Cambridge](https://explore.trin.cam.ac.uk/assets/sedgwick-2/) has a short account of his work as a geologist.
-
+          
           The [Sedgwick Geological Trail](/the-sedgwick-geological-trail/) crosses the Dent Fault at Danny Bridge in Garsdale, not in Dent village. If you're driving back via Sedbergh you'll pass the viewpoint car park on the A684. Allow 90 minutes for the 1.5 km walk. Take walking boots and download [Cumbria GeoConservation's trail guide (PDF)](https://www.cbdc.org.uk/wp-content/uploads/2026/07/8_001-Sedgwick-pf-geo-trail-Juky-2026-CG-v2-2.pdf) before you go. No dogs on the trail. Avoid the steep riverbanks in wet weather.
           
           The village is also famous for its knitters, who in earlier centuries made stockings to supplement their farming income, and the [Dent Village Heritage Centre and Museum](https://dentvillageheritagecentre.com/) tells the story.
@@ -61,7 +60,7 @@ blocks:
           ## The Dentdale Walk
           
           Dentdale itself is a U-shaped glacial valley running east from the village, and it contains some of Britain's surviving upland hay meadows - traditionally farmed to allow wildlife to thrive, and blanketed in wildflowers in spring and summer.
-
+          
           This short circular walk starts from the narrow, cobbled streets of Dent village, climbs to Gawthrop with views across the dale, then returns along the banks of the River Dee, following a section of the Dales Way through riverside pastures and hay meadows. The walk is easy enough for families, and the hay meadows are at their best in June and July.
           
           - **Start point:** Dent village
@@ -101,11 +100,11 @@ blocks:
           ## Holiday Cottages Near Dent village
           
           We have three independently owned self-catering [holiday cottages](/properties/) in Garsdale, the next dale north of Dentdale. From Garsdale it's about 6 to 7 miles to Sedbergh. We'd take the road through Sedbergh for Dent village if the tops are in cloud.
-
+          
           Book direct with Jack and Loraine at [The Old Cart House](/properties/the-old-cart-house/) for two or Paul and Karen at [Roger Pot](/properties/roger-pot/) for six. Both take online bookings. [Farrier's Cottage](/properties/farriers-cottage/) sleeps six and has a utility room for muddy boots. [Send Phil your dates](/properties/farriers-cottage/contact/).
-
+          
           If you're bringing two cars, Farrier's Cottage has two off-road parking spaces. At The Old Cart House you park on the road. At Roger Pot, text before driving up the 400 metre farm track to help avoid meeting a car coming down.
-
+          
           > “By the same token, it is relatively remote, requires the use of a car to come and go, and to venture further afield for groceries, pubs, attractions and other needs.”
           >
           > *John, Farrier's Cottage, October 2026*

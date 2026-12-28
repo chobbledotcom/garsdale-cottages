@@ -61,6 +61,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=The%20Market%20House%20Hawes&query_place_id=ChIJnQkus4FtfEgRD32E0azfQoE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:43:00.753Z"
-last_fetched: "2026-12-15T06:43:01.379Z"
+  scraped_at: "2026-12-28T20:10:14.950Z"
+last_fetched: "2026-12-28T20:10:15.560Z"
 ---

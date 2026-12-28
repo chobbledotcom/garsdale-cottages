@@ -54,6 +54,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sedbergh&query_place_id=ChIJVUC3v_VhfEgR4-kZb4ykM40
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:40:12.582Z"
-last_fetched: "2026-12-15T06:40:21.742Z"
+  scraped_at: "2026-12-28T20:07:45.343Z"
+last_fetched: "2026-12-28T20:07:46.550Z"
 ---

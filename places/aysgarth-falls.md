@@ -23,16 +23,16 @@ google:
       lng: -1.9834121
   plus_code: "72V8+RJ Leyburn, United Kingdom"
   rating: 4.7
-  reviews_count: 7388
+  reviews_count: 7396
   opening_hours:
       - day: Monday
-        hours: Closed
+        hours: "10 AM to 3:30 PM"
       - day: Tuesday
-        hours: Closed
+        hours: "10 AM to 3:30 PM"
       - day: Wednesday
-        hours: Closed
+        hours: "10 AM to 3:30 PM"
       - day: Thursday
-        hours: Closed
+        hours: "10 AM to 3:30 PM"
       - day: Friday
         hours: Closed
       - day: Saturday
@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Aysgarth%20Falls%20Yorkshire%20Dales%20National%20Park%20Visitor%20Centre&query_place_id=ChIJ_au8eHMRfEgRVBnPn1h1HTk
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:30:50.105Z"
-last_fetched: "2026-12-15T06:30:50.937Z"
+  scraped_at: "2026-12-28T19:58:06.213Z"
+last_fetched: "2026-12-28T19:58:07.016Z"
 blocks:
   - type: markdown
     content: "# Aysgarth Falls"

@@ -29,21 +29,21 @@ google:
       - day: Tuesday
         hours: Closed
       - day: Wednesday
-        hours: "10:30 AM to 4 PM"
+        hours: Closed
       - day: Thursday
         hours: "10:30 AM to 4 PM"
       - day: Friday
         hours: "10:30 AM to 4 PM"
       - day: Saturday
-        hours: "10:30 AM to 4 PM"
+        hours: Closed
       - day: Sunday
-        hours: "10:30 AM to 4 PM"
+        hours: Closed
   image_url: /images/places/farfield-mill-sedbergh.jpg
   url: https://www.google.com/maps/search/?api=1&query=Farfield%20Mill&query_place_id=ChIJzzUxIYBhfEgRQFxUBq0tK8E
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:34:20.983Z"
-last_fetched: "2026-12-15T06:34:21.626Z"
+  scraped_at: "2026-12-28T20:02:21.275Z"
+last_fetched: "2026-12-28T20:02:22.348Z"
 blocks:
   - type: markdown
     content: "# Farfield Mill, Sedbergh"

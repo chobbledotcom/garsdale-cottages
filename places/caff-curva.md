@@ -57,11 +57,11 @@ google:
       lng: -2.1975851
   plus_code: "8R32+JX Hawes, United Kingdom"
   rating: 4.6
-  reviews_count: 539
+  reviews_count: 541
   price: £10–20
   opening_hours:
       - day: Monday
-        hours: "9 AM to 3 PM"
+        hours: "10 AM to 3 PM"
       - day: Tuesday
         hours: "9 AM to 3 PM"
       - day: Wednesday
@@ -78,6 +78,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Caff%C3%A8%20Curva&query_place_id=ChIJeRpfEEBsfEgRXeEYmujk7Ps
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:32:12.033Z"
-last_fetched: "2026-12-15T06:32:12.653Z"
+  scraped_at: "2026-12-28T19:59:10.794Z"
+last_fetched: "2026-12-28T19:59:11.428Z"
 ---

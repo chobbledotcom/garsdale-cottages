@@ -23,28 +23,13 @@ google:
       lng: -2.7762677
   plus_code: "765F+JF Kendal, United Kingdom"
   rating: 4.7
-  reviews_count: 2011
-  opening_hours:
-      - day: Monday
-        hours: Closed
-      - day: Tuesday
-        hours: Closed
-      - day: Wednesday
-        hours: Closed
-      - day: Thursday
-        hours: Closed
-      - day: Friday
-        hours: "10:30 AM to 4 PM"
-      - day: Saturday
-        hours: "10:30 AM to 4 PM"
-      - day: Sunday
-        hours: "10:30 AM to 4 PM"
+  reviews_count: 2016
   image_url: /images/places/levens-hall.jpg
   url: https://www.google.com/maps/search/?api=1&query=Levens%20Hall&query_place_id=ChIJATGBQCWQfEgRzZPryWHgNWk
   permanently_closed: false
-  temporarily_closed: false
-  scraped_at: "2026-12-15T06:37:01.487Z"
-last_fetched: "2026-12-15T06:37:02.153Z"
+  temporarily_closed: true
+  scraped_at: "2026-12-28T20:05:45.768Z"
+last_fetched: "2026-12-28T20:05:46.398Z"
 blocks:
   - type: markdown
     content: "# Levens Hall"

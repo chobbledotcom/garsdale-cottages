@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Ribblehead%20Viaduct&query_place_id=ChIJiStM0w17fEgR3BljuAMg5Rc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:39:20.243Z"
-last_fetched: "2026-12-15T06:39:20.852Z"
+  scraped_at: "2026-12-28T20:07:15.280Z"
+last_fetched: "2026-12-28T20:07:16.114Z"
 blocks:
   - type: markdown
     content: "# Ribblehead Viaduct"

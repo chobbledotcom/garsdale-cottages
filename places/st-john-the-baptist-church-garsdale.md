@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=St%20John%20the%20Baptist%2C%20Garsdale&query_place_id=ChIJmb22gEpkfEgRT1NdRp8sfbY
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:42:26.489Z"
-last_fetched: "2026-12-15T06:42:27.314Z"
+  scraped_at: "2026-12-28T20:09:34.599Z"
+last_fetched: "2026-12-28T20:09:35.477Z"
 blocks:
   - type: markdown
     content: "# St John the Baptist Church, Garsdale"

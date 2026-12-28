@@ -14,7 +14,6 @@ google:
   category_name: Tourist attraction
   categories:
       - Tourist attraction
-      - Education center
       - Hiking area
       - Nature preserve
       - Tour agency
@@ -27,28 +26,13 @@ google:
       lng: -2.3774873
   plus_code: "4JPF+32 Lancaster, United Kingdom"
   rating: 4.7
-  reviews_count: 1102
-  opening_hours:
-      - day: Monday
-        hours: "10 AM to 3 PM"
-      - day: Tuesday
-        hours: Closed
-      - day: Wednesday
-        hours: Closed
-      - day: Thursday
-        hours: Closed
-      - day: Friday
-        hours: Closed
-      - day: Saturday
-        hours: "10 AM to 3 PM"
-      - day: Sunday
-        hours: "10 AM to 3 PM"
+  reviews_count: 1107
   image_url: /images/places/ingleborough-cave.jpg
   url: https://www.google.com/maps/search/?api=1&query=Ingleborough%20Cave&query_place_id=ChIJ50IjHER-fEgRaY-wIxVL_P8
   permanently_closed: false
-  temporarily_closed: false
-  scraped_at: "2026-12-15T06:35:53.614Z"
-last_fetched: "2026-12-15T06:35:54.323Z"
+  temporarily_closed: true
+  scraped_at: "2026-12-28T20:04:44.867Z"
+last_fetched: "2026-12-28T20:04:45.458Z"
 blocks:
   - type: markdown
     content: "# Ingleborough Cave"

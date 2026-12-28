@@ -44,8 +44,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Hardraw%20Force&query_place_id=ChIJU4cpOkJtfEgR95tiJUe-irc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:35:29.193Z"
-last_fetched: "2026-12-15T06:35:29.969Z"
+  scraped_at: "2026-12-28T20:04:11.143Z"
+last_fetched: "2026-12-28T20:04:12.005Z"
 blocks:
   - type: markdown
     content: "# Hardraw Force"

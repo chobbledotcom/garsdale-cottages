@@ -63,19 +63,19 @@ google:
       - day: Tuesday
         hours: "8:30 AM to 4:30 PM"
       - day: Wednesday
-        hours: "8:30 AM to 4:30 PM"
+        hours: "8:30 AM to 12:30 PM"
       - day: Thursday
-        hours: "8:30 AM to 4:30 PM"
+        hours: Closed
       - day: Friday
         hours: "8:30 AM to 4:30 PM"
       - day: Saturday
-        hours: "8:30 AM to 3 PM"
+        hours: Closed
       - day: Sunday
         hours: Closed
   image_url: /images/places/the-meat-hook-sedbergh.jpg
   url: https://www.google.com/maps/search/?api=1&query=The%20Meat%20Hook%20Sedbergh&query_place_id=ChIJQ3fE2PlhfEgR9VCEN6IP6TE
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:43:06.983Z"
-last_fetched: "2026-12-15T06:43:07.467Z"
+  scraped_at: "2026-12-28T20:10:22.678Z"
+last_fetched: "2026-12-28T20:10:23.250Z"
 ---

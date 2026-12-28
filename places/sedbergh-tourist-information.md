@@ -76,6 +76,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Sedbergh%20Tourist%20Information&query_place_id=ChIJVS0MMothfEgRNcj492tx1SI
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:40:48.737Z"
-last_fetched: "2026-12-15T06:40:49.333Z"
+  scraped_at: "2026-12-28T20:08:24.266Z"
+last_fetched: "2026-12-28T20:08:24.986Z"
 ---

@@ -28,13 +28,13 @@ google:
   plus_code: "8R33+H6 Hawes, United Kingdom"
   rating: 4.6
   reviews_count: 1180
-  price: $125
+  price: $123
   image_url: /images/places/white-hart-inn-hawes.jpg
   url: https://www.google.com/maps/search/?api=1&query=The%20White%20Hart%20Inn%2C%20Hawes&query_place_id=ChIJG2g7OkBsfEgR3xW76Pb4JjQ
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:44:13.753Z"
-last_fetched: "2026-12-15T06:44:14.503Z"
+  scraped_at: "2026-12-28T20:11:53.256Z"
+last_fetched: "2026-12-28T20:11:53.882Z"
 blocks:
   - type: markdown
     content: "# The White Hart Inn, Hawes"

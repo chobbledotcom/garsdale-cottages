@@ -22,8 +22,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Kendal%20Castle&query_place_id=ChIJM_Q4b9uNfEgRrV6LCqFVhFA
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:36:48.850Z"
-last_fetched: "2026-12-15T06:36:49.761Z"
+  scraped_at: "2026-12-28T20:05:30.090Z"
+last_fetched: "2026-12-28T20:05:32.179Z"
 blocks:
   - type: markdown
     content: "# Kendal Castle"

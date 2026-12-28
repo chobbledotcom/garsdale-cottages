@@ -49,9 +49,9 @@ blocks:
 google_place_id: ChIJyRaaD0BsfEgR7qx5uGoZ3P0
 google:
   name: The Board Inn
-  category_name: Inn
+  category_name: Hotel
   categories:
-      - Inn
+      - Hotel
   address: Market Place Hawes, Market Pl, Hawes DL8 3RD, United Kingdom
   phone: +44 1969 667223
   phone_unformatted: +441969667223
@@ -61,11 +61,11 @@ google:
       lng: -2.1991136
   plus_code: "8R32+P9 Hawes, United Kingdom"
   rating: 4.3
-  reviews_count: 464
+  reviews_count: 465
   image_url: /images/places/board-inn-hawes.jpg
   url: https://www.google.com/maps/search/?api=1&query=The%20Board%20Inn&query_place_id=ChIJyRaaD0BsfEgR7qx5uGoZ3P0
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:31:46.070Z"
-last_fetched: "2026-12-15T06:31:46.689Z"
+  scraped_at: "2026-12-28T19:58:37.003Z"
+last_fetched: "2026-12-28T19:58:37.664Z"
 ---

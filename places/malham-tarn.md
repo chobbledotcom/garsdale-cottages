@@ -61,11 +61,11 @@ google:
       lat: 54.096715
       lng: -2.1636791
   rating: 4.8
-  reviews_count: 265
+  reviews_count: 264
   image_url: /images/places/malham-tarn.jpg
   url: https://www.google.com/maps/search/?api=1&query=Malham%20Tarn&query_place_id=ChIJa68M9qR1fEgRqdZt_aR1fEg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:37:08.102Z"
-last_fetched: "2026-12-15T06:37:08.713Z"
+  scraped_at: "2026-12-28T20:05:53.224Z"
+last_fetched: "2026-12-28T20:05:53.857Z"
 ---

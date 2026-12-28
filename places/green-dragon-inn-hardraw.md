@@ -27,14 +27,14 @@ google:
       lng: -2.2048897
   plus_code: "8Q8W+H2 Hawes, United Kingdom"
   rating: 4.3
-  reviews_count: 1521
+  reviews_count: 1528
   price: $70
   image_url: /images/places/green-dragon-inn-hardraw.jpg
   url: https://www.google.com/maps/search/?api=1&query=The%20Green%20Dragon%20Inn%20at%20Hardraw&query_place_id=ChIJv01a5Q1sfEgRTTCAxKR1vSc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:35:09.412Z"
-last_fetched: "2026-12-15T06:35:09.950Z"
+  scraped_at: "2026-12-28T20:03:58.591Z"
+last_fetched: "2026-12-28T20:03:59.154Z"
 blocks:
   - type: markdown
     content: "# The Green Dragon Inn, Hardraw"

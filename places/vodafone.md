@@ -62,7 +62,7 @@ google:
   reviews_count: 50
   opening_hours:
       - day: Monday
-        hours: "9 AM to 5:30 PM"
+        hours: "10 AM to 4 PM"
       - day: Tuesday
         hours: "9 AM to 5:30 PM"
       - day: Wednesday
@@ -70,7 +70,7 @@ google:
       - day: Thursday
         hours: "9 AM to 5:30 PM"
       - day: Friday
-        hours: "9 AM to 5:30 PM"
+        hours: Closed
       - day: Saturday
         hours: "9 AM to 5:30 PM"
       - day: Sunday
@@ -79,6 +79,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=VodafoneThree&query_place_id=ChIJpxcAS-iNfEgRDGIJQkGkJ9s
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:43:26.848Z"
-last_fetched: "2026-12-15T06:43:27.530Z"
+  scraped_at: "2026-12-28T20:10:44.372Z"
+last_fetched: "2026-12-28T20:10:44.952Z"
 ---

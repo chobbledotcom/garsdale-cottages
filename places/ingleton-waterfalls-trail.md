@@ -19,8 +19,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Ingleton%20Waterfalls%20Trail&query_place_id=ChIJkZeL3z58fEgRGQO_l2r5970
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:36:20.234Z"
-last_fetched: "2026-12-15T06:36:24.165Z"
+  scraped_at: "2026-12-28T20:04:59.273Z"
+last_fetched: "2026-12-28T20:05:00.431Z"
 blocks:
   - type: markdown
     content: "# Ingleton Waterfalls Trail"

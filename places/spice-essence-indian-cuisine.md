@@ -57,7 +57,7 @@ google:
   price: £10–50
   opening_hours:
       - day: Monday
-        hours: Closed
+        hours: "5:30 to 11 PM"
       - day: Tuesday
         hours: "5:30 to 10:30 PM"
       - day: Wednesday
@@ -74,6 +74,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Spice%20Essence%20Indian%20Bangla%20Restaurant&query_place_id=ChIJz_ZdxkyGfEgRekDfz4ggko8
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:41:57.722Z"
-last_fetched: "2026-12-15T06:41:58.278Z"
+  scraped_at: "2026-12-28T20:09:22.004Z"
+last_fetched: "2026-12-28T20:09:22.903Z"
 ---

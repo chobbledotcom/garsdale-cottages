@@ -23,7 +23,7 @@ google:
       lng: -2.0891938
   plus_code: "8W76+78 Leyburn, United Kingdom"
   rating: 4.9
-  reviews_count: 53
+  reviews_count: 54
   opening_hours:
       - day: Monday
         hours: "8:30 AM to 6 PM"
@@ -43,8 +43,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Bainbridge%20Vets&query_place_id=ChIJ9T9mwEkTfEgRlUNM56FEKwo
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:30:58.444Z"
-last_fetched: "2026-12-15T06:30:59.148Z"
+  scraped_at: "2026-12-28T19:58:14.203Z"
+last_fetched: "2026-12-28T19:58:14.821Z"
 blocks:
   - type: markdown
     content: "# Bainbridge Vets, Askrigg"
@@ -52,9 +52,9 @@ blocks:
     reverse: true
     content: |-
           Bainbridge Vets is at Station Surgery in Askrigg, in Wensleydale. If your pet needs emergency treatment while you're on holiday in Garsdale, ring [01969 650263](tel:01969650263) before you set off and ask which surgery to go to.
-
+          
           For Askrigg, take the A684 east from Garsdale through Hawes. [Bainbridge Vets asks visitors](https://bainbridgevets.co.uk/services/pets/) to bring any medicine their dog's taking and the contact details for their usual vet.
-
+          
           If you're on the Sedbergh side of Garsdale, [Farm Gate Vets](https://www.google.com/maps/search/?api=1&query=Farm%20Gate%20Vets%20Sedbergh&query_place_id=ChIJofPHBIthfEgRQwDrripEM2I) is at 14 Long Lane in Sedbergh, in the opposite direction from Hawes. Ring [015396 20335](tel:01539620335) first.
     figure_html: "{% include \"business-details.html\", place_slug: \"bainbridge-vets-askrigg\" %}"
   - type: split-image

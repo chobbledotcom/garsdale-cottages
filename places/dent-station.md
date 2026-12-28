@@ -26,8 +26,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Dent&query_place_id=ChIJZQHT_KBlfEgRoHDr3UxYUTs
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:33:37.833Z"
-last_fetched: "2026-12-15T06:33:38.420Z"
+  scraped_at: "2026-12-28T20:01:23.688Z"
+last_fetched: "2026-12-28T20:01:24.701Z"
 blocks:
   - type: markdown
     content: "# Dent Station"

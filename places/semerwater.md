@@ -24,8 +24,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Semerwater&query_place_id=ChIJSbM1AyltfEgRZFHfBjorT8U
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:40:53.906Z"
-last_fetched: "2026-12-15T06:40:54.436Z"
+  scraped_at: "2026-12-28T20:08:31.237Z"
+last_fetched: "2026-12-28T20:08:31.808Z"
 blocks:
   - type: markdown
     content: "# Semerwater"

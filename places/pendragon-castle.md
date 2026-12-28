@@ -22,8 +22,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Pendragon%20Castle&query_place_id=ChIJczHSI6xCfEgRDtevOKZgbqc
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:38:50.435Z"
-last_fetched: "2026-12-15T06:38:51.343Z"
+  scraped_at: "2026-12-28T20:06:54.440Z"
+last_fetched: "2026-12-28T20:06:55.591Z"
 blocks:
   - type: markdown
     content: "# Pendragon Castle"

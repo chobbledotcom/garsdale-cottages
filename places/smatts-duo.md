@@ -66,13 +66,13 @@ google:
       - day: Monday
         hours: "9 AM to 4 PM"
       - day: Tuesday
-        hours: Closed
+        hours: "9 AM to 4 PM"
       - day: Wednesday
         hours: "9 AM to 4 PM"
       - day: Thursday
         hours: "9 AM to 4 PM"
       - day: Friday
-        hours: "9 AM to 4 PM"
+        hours: Closed
       - day: Saturday
         hours: "9 AM to 5 PM"
       - day: Sunday
@@ -81,6 +81,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Smatt's%20Duo&query_place_id=ChIJp6ua5_RhfEgRw1I8-384410
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:41:19.940Z"
-last_fetched: "2026-12-15T06:41:20.620Z"
+  scraped_at: "2026-12-28T20:08:51.106Z"
+last_fetched: "2026-12-28T20:08:51.925Z"
 ---

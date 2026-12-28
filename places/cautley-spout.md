@@ -21,7 +21,7 @@ google:
       lng: -2.493006
   plus_code: "9GC4+WQ Sedbergh, United Kingdom"
   rating: 4.9
-  reviews_count: 314
+  reviews_count: 315
   opening_hours:
       - day: Monday
         hours: Open 24 hours
@@ -41,8 +41,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Cautley%20Spout&query_place_id=ChIJpxAFCPtgfEgRAPgqcs3b6ws
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:32:17.368Z"
-last_fetched: "2026-12-15T06:32:17.939Z"
+  scraped_at: "2026-12-28T19:59:16.563Z"
+last_fetched: "2026-12-28T19:59:17.129Z"
 blocks:
   - type: markdown
     content: "# Cautley Spout"

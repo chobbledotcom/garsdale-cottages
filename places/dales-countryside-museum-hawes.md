@@ -24,7 +24,7 @@ google:
       lng: -2.1922861
   plus_code: "8R35+R3 Hawes, United Kingdom"
   rating: 4.5
-  reviews_count: 1285
+  reviews_count: 1286
   opening_hours:
       - day: Monday
         hours: "10 AM to 4 PM"
@@ -35,7 +35,7 @@ google:
       - day: Thursday
         hours: "10 AM to 4 PM"
       - day: Friday
-        hours: "10 AM to 4 PM"
+        hours: Closed
       - day: Saturday
         hours: "10 AM to 4 PM"
       - day: Sunday
@@ -44,8 +44,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Dales%20Countryside%20Museum&query_place_id=ChIJnZHI-EFsfEgR5PJ4PLEysew
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:33:13.763Z"
-last_fetched: "2026-12-15T06:33:14.249Z"
+  scraped_at: "2026-12-28T20:01:06.376Z"
+last_fetched: "2026-12-28T20:01:06.997Z"
 blocks:
   - type: markdown
     content: "# Dales Countryside Museum, Hawes"

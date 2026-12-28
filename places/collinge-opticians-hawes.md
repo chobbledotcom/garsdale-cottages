@@ -52,8 +52,8 @@ google:
       lat: 54.203159
       lng: -2.5974359
   plus_code: "6C33+72 Carnforth, United Kingdom"
-  rating: 4.3
-  reviews_count: 4
+  rating: 4.4
+  reviews_count: 5
   opening_hours:
       - day: Monday
         hours: "9 AM to 5 PM"
@@ -73,6 +73,6 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Collinge%20Opticians&query_place_id=ChIJ669yvEyGfEgRARtgkHOWGrU
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:32:28.379Z"
-last_fetched: "2026-12-15T06:32:28.908Z"
+  scraped_at: "2026-12-28T19:59:29.975Z"
+last_fetched: "2026-12-28T19:59:30.581Z"
 ---

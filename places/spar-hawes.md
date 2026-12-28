@@ -53,23 +53,23 @@ google:
   reviews_count: 41
   opening_hours:
       - day: Monday
-        hours: "7:30 AM to 6 PM"
+        hours: "9 AM to 3 PM"
       - day: Tuesday
-        hours: "7:30 AM to 6 PM"
+        hours: "9 AM to 3 PM"
       - day: Wednesday
-        hours: "7:30 AM to 6 PM"
+        hours: "9 AM to 3 PM"
       - day: Thursday
-        hours: "7:30 AM to 6 PM"
+        hours: "9 AM to 3 PM"
       - day: Friday
-        hours: "8 AM to 6 PM"
+        hours: Closed
       - day: Saturday
-        hours: "7:30 AM to 6 PM"
+        hours: "8 AM to 2 PM"
       - day: Sunday
         hours: "9 AM to 3 PM"
   image_url: /images/places/spar-hawes.jpg
   url: https://www.google.com/maps/search/?api=1&query=SPAR%20Hawes&query_place_id=ChIJf-MjDEBsfEgRK53O2_PNg-M
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:41:44.541Z"
-last_fetched: "2026-12-15T06:41:45.342Z"
+  scraped_at: "2026-12-28T20:09:06.758Z"
+last_fetched: "2026-12-28T20:09:07.741Z"
 ---

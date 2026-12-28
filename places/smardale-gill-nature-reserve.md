@@ -27,8 +27,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Smardale%20Gill%20Nature%20Reserve%20Parking&query_place_id=ChIJaT_rW9FdfEgRwWIiupHRvNg
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:41:13.174Z"
-last_fetched: "2026-12-15T06:41:13.873Z"
+  scraped_at: "2026-12-28T20:08:45.289Z"
+last_fetched: "2026-12-28T20:08:45.943Z"
 blocks:
   - type: markdown
     content: "# Smardale Gill Nature Reserve"

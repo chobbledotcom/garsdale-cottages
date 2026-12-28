@@ -44,8 +44,8 @@ google:
   url: https://www.google.com/maps/search/?api=1&query=Powells%20Fruit%20Merchants&query_place_id=ChIJp6ua5_RhfEgRPLwpQKPdY_c
   permanently_closed: false
   temporarily_closed: false
-  scraped_at: "2026-12-15T06:39:07.143Z"
-last_fetched: "2026-12-15T06:39:07.768Z"
+  scraped_at: "2026-12-28T20:07:01.479Z"
+last_fetched: "2026-12-28T20:07:02.138Z"
 blocks:
   - type: markdown
     content: "# Powells, Sedbergh"
