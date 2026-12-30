@@ -1,0 +1,36 @@
+{%- comment -%}
+  Slim "Book a cottage" strip at the top of every page (included from
+  design-system/hoisted-banner.html, which base.html renders straight after
+  the menu). One button per cottage, going straight to its booking route:
+  the Freetobook widget where there is one, otherwise the enquiry page.
+  Hidden on the cottages page (it has its own "How to Book" section) and on
+  enquiry pages.
+{%- endcomment -%}
+{%- unless page.url == "/properties/" or page.url contains "/contact/" -%}
+  {%- assign strip_order = "/properties/roger-pot/,/properties/the-old-cart-house/,/properties/farriers-cottage/" | split: "," -%}
+  <aside class="booking-strip" aria-label="Book a cottage" data-pagefind-ignore>
+    <div class="booking-strip-inner">
+      <p class="booking-strip-label"><strong>Book a cottage</strong> direct with the owners</p>
+      <ul class="booking-strip-links" role="list">
+        {%- for wanted_url in strip_order -%}
+          {%- for cottage in collections.properties -%}
+            {%- if cottage.url == wanted_url -%}
+              {%- if cottage.data.freetobook_token -%}
+                {%- if page.url == cottage.url -%}
+                  {%- assign strip_href = "#freetobook" -%}
+                {%- else -%}
+                  {%- assign strip_href = cottage.url | append: "#freetobook" -%}
+                {%- endif -%}
+              {%- else -%}
+                {%- assign strip_href = cottage.url | append: "contact/" -%}
+              {%- endif -%}
+              <li>
+                <a class="btn btn--primary" href="{{ strip_href }}" data-book-link="top">{{ cottage.data.name }} <span>sleeps {{ cottage.data.sleeps }}</span></a>
+              </li>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+  </aside>
+{%- endunless -%}

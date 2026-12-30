@@ -1,5 +1,6 @@
 <footer class="site-footer" data-pagefind-ignore>
   <div class="footer-inner">
+    {%- include "booking-band.html" -%}
     {%- assign facebook_posts = "social-posts" | loadSocials -%}
     {%- if facebook_posts.size > 0 -%}
       <section class="footer-feed" aria-labelledby="footer-feed-heading">

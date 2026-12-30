@@ -1,6 +1,6 @@
 <script>
   // GoatCounter events for the booking journey. These are cookieless page
-  // events, not personal data: availability opens, contact-page visits,
+  // events, not personal data: book button clicks, availability opens, contact-page visits,
   // email/phone clicks, clicks out to Booking.com or Airbnb and enquiry
   // form submissions.
   function trackEvent(name, title) {
@@ -30,7 +30,12 @@
 
     var href = link.getAttribute("href") || "";
 
-    if (href.indexOf("mailto:") === 0) {
+    if (link.hasAttribute("data-book-link")) {
+      trackEvent(
+        "book-button-click-" + link.getAttribute("data-book-link"),
+        "Book button click (" + link.getAttribute("data-book-link") + ")",
+      );
+    } else if (href.indexOf("mailto:") === 0) {
       trackEvent("email-click", "Email click");
     } else if (href.indexOf("tel:") === 0) {
       trackEvent("phone-click", "Phone click");

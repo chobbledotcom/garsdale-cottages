@@ -1,0 +1,44 @@
+{%- comment -%}
+  "Book a cottage" panel at the top of the footer on every page except the
+  cottages page (which already lists them). Each card goes straight to that
+  cottage's booking route: the Freetobook widget where there is one,
+  otherwise the cottage's enquiry page.
+{%- endcomment -%}
+{%- unless page.url == "/properties/" -%}
+  {%- assign booking_order = "/properties/roger-pot/,/properties/the-old-cart-house/,/properties/farriers-cottage/" | split: "," -%}
+  <section class="booking-band" aria-labelledby="booking-band-heading">
+    <div class="booking-band-heading">
+      <p class="footer-eyebrow">Book direct with the owners</p>
+      <h2 id="booking-band-heading">Book a Cottage in Garsdale</h2>
+      <p>Three dog friendly holiday cottages near Sedbergh in the Yorkshire Dales. Choose a cottage, check the dates and book straight with its owner.</p>
+    </div>
+    <ul class="booking-cards" role="list">
+      {%- for wanted_url in booking_order -%}
+        {%- for cottage in collections.properties -%}
+          {%- if cottage.url == wanted_url -%}
+            {%- if cottage.data.freetobook_token -%}
+              {%- assign cottage_book_href = cottage.url | append: "#freetobook" -%}
+              {%- assign cottage_book_text = "Check Availability" -%}
+            {%- else -%}
+              {%- assign cottage_book_href = cottage.url | append: "contact/" -%}
+              {%- assign cottage_book_text = "Enquire to Book" -%}
+            {%- endif -%}
+            <li class="booking-card">
+              <a class="booking-card-image" href="{{ cottage.url }}" tabindex="-1" aria-hidden="true">
+                {%- if cottage.data.thumbnail -%}
+                  {% image cottage.data.thumbnail, "", "280,560", "", "(max-width: 600px) 90vw, (max-width: 960px) 30vw, 360px", "4/3", "lazy" %}
+                {%- endif -%}
+              </a>
+              <div class="booking-card-body">
+                <h3><a href="{{ cottage.url }}">{{ cottage.data.name }}</a></h3>
+                <p>Sleeps {{ cottage.data.sleeps }} · {{ cottage.data.bedrooms }} bedroom{% if cottage.data.bedrooms != 1 %}s{% endif %} · Dogs welcome</p>
+                <a class="btn btn--primary" href="{{ cottage_book_href }}" data-book-link="footer">{{ cottage_book_text }}</a>
+              </div>
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    </ul>
+    <p class="booking-band-compare"><a href="/properties/">Compare the three cottages</a></p>
+  </section>
+{%- endunless -%}

@@ -1,0 +1,24 @@
+{%- comment -%}
+  Sitewide "book" button at the end of the nav bar, so the way to book is
+  always on screen (the nav is sticky on desktop and mobile). On a cottage
+  page it goes straight to that cottage's booking route: the Freetobook
+  widget where there is one, otherwise the cottage's enquiry page. It is
+  hidden on the cottages page itself and on enquiry pages.
+{%- endcomment -%}
+{%- assign book_href = "/properties/" -%}
+{%- assign book_text = "Book a Cottage" -%}
+{%- assign show_book = true -%}
+{%- if page.url == "/properties/" or page.url contains "/contact/" -%}
+  {%- assign show_book = false -%}
+{%- elsif tags and tags contains "properties" -%}
+  {%- if freetobook_token -%}
+    {%- assign book_href = "#freetobook" -%}
+    {%- assign book_text = "Check Availability" -%}
+  {%- else -%}
+    {%- assign book_href = page.url | append: "contact/" -%}
+    {%- assign book_text = "Enquire to Book" -%}
+  {%- endif -%}
+{%- endif -%}
+{%- if show_book -%}
+  <a class="nav-book btn btn--primary" href="{{ book_href }}" data-book-link="nav">{{ book_text }}</a>
+{%- endif -%}
