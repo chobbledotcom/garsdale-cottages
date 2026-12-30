@@ -4,6 +4,7 @@ search: Green Dragon Inn, Hardraw, Hawes, UK
 category: Pub
 permalink: /places/green-dragon-inn-hardraw/
 redirect_from:
+  - /guide/uncategorized/your-local-area-guide-to-getting-about-walking-sho-the-green-dragon-inn/
   - /guide/your-local-area-guide-to-getting-about-walking-sho/the-green-dragon-inn/
 layout: base
 meta_title: The Green Dragon at Hardraw | Pubs Near Garsdale and Sedbergh
