@@ -783,3 +783,10 @@ body.design-system > .site-footer {
     }
   }
 }
+
+/* Desktop: a line of space between the menu links and the search box. */
+@media (min-width: 768px) {
+  .design-system.horizontal-nav nav .nav-thumbnails li.nav-search {
+    margin-top: 0.9rem;
+  }
+}
