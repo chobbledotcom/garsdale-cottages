@@ -6,6 +6,10 @@ eleventyExcludeFromCollections: true
 
 # Garsdale Cottages: next holiday projects
 
+## Before any January 2027 comparison
+
+Google ran core updates from 10 to 24 November and 2 to 18 December 2026, with a spam update on 8-9 December, so treat 10 November to 18 December as one event. A January 2027 core update about freshness was pre-announced on 16 December, and under the CMA notice rules its UK rollout can start from about 11 January. Compare 4-10 January 2027 with the same weekdays in 2026 before it lands, then judge it again a week after the Search Status Dashboard marks it complete. Add a Search Console annotation for each batch of edits, including 30 December 2026 (review policy and Easter pages).
+
 Compare Google Search Console page clicks over matching periods, then use query data and SerpDino to see which searches moved. Check the landing pages, recrawl dates and seasonality before drawing conclusions.
 
 ## Re-measure from 9 January 2027: guest-led holiday guides
