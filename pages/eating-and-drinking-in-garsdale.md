@@ -101,4 +101,6 @@ blocks:
           - Cumberland Sausage PGI - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Cumberland_sausage))
           - Kendal Mint Cake - Wikipedia ([en.wikipedia.org](https://en.wikipedia.org/wiki/Kendal_Mint_Cake))
           - Lyth Valley Damsons ([lythdamsons.org.uk](https://www.lythdamsons.org.uk/))
+redirect_from:
+  - /guide/your-local-area-guide-to-getting-about-walking-sho/voujon-indian-restaurant/
 ---
