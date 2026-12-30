@@ -83,6 +83,11 @@ blocks:
     ## A three bedroom stone cottage dating back to 1675
 
     For enquiries, [contact the owner](/properties/farriers-cottage/contact/); we aim to reply within 72 hours.
+- type: link-button
+  compact: true
+  text: Enquire to Book Farrier's Cottage
+  href: /properties/farriers-cottage/contact/
+  variant: primary
 - type: property-gallery
   compact: true
 - type: markdown
