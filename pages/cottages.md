@@ -20,7 +20,8 @@ blocks:
   - type: markdown
     content: |-
           ## Holiday Cottages near Sedbergh
-          A cooperative of holiday cottages near Sedbergh in Garsdale, where you book directly with the owners
+          A cooperative of holiday cottages near Sedbergh in Garsdale, where you book directly with the owners.
+
           Garsdale Cottages is a cooperative of three holiday cottages near Sedbergh in the Garsdale area of the Yorkshire Dales. The cottages are owned separately and let directly by their owners. This site brings them together with information about the dale, so you can compare the three, check availability with the owner and find walks, pubs and places to visit nearby.
 
   - type: image-cards
@@ -38,6 +39,17 @@ blocks:
             description: Sleeps 6 | 3 bedrooms | A 1675 blacksmith's cottage with a woodburning stove and views across the dale.
             link: /properties/farriers-cottage/
             name: Farrier's Cottage
+  - type: markdown
+    content: |-
+          ## How to Book a Cottage
+
+          1. **Choose your cottage.** Roger Pot and Farrier's Cottage sleep six in three bedrooms. The Old Cart House sleeps two. Dogs are welcome at all three.
+          2. **Check the dates.** Roger Pot and The Old Cart House have a live availability calendar on their cottage pages, where you can book online. Farrier's Cottage takes bookings by enquiry, and the owners aim to reply within 72 hours.
+          3. **Book direct with the owner.** You deal with the person who owns the cottage, with no agency booking fee added on the direct route.
+
+          - [Check availability at Roger Pot](/properties/roger-pot/#freetobook)
+          - [Check availability at The Old Cart House](/properties/the-old-cart-house/#freetobook)
+          - [Enquire to book Farrier's Cottage](/properties/farriers-cottage/contact/)
   - type: markdown
     content: |-
           ## Compare the cottages
