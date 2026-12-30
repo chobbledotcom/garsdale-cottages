@@ -341,4 +341,6 @@ blocks:
   compact: true
 - type: property-guides
   compact: true
+redirect_from:
+  - /team/roger-pot-paul-and-karen-benson/
 ---
