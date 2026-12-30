@@ -13,4 +13,7 @@ blocks:
     forecast before you set off, see [checking the weather](/walks/) on our local
     walks page.'
 - type: guide-pages-list
+redirect_from:
+  - /guide/before-you-leave-home/print-out-the-guide/
+  - /guide/before-you-leave-home/add-this-guide-to-your-phone/
 ---
