@@ -120,6 +120,7 @@ blocks:
           - [Settle-Carlisle Railway Days Out](/settle-carlisle-railway-days-out/) - walks between stations
           - [Rainy Day Things To Do](/rainy-day-things-to-do-in-the-yorkshire-dales/) - including which places take dogs
           - [Things To Do in Garsdale and the Yorkshire Dales](/things-to-do/)
+          - [Easter Cottage Breaks](/easter-cottage-breaks/) - walking with a dog at lambing time
   - type: markdown
     content: |-
           ## References

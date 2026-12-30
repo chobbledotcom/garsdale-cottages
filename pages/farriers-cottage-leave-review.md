@@ -45,6 +45,10 @@ blocks:
     the owner.
 
     '
+- type: markdown
+  content: 'Every review with written comments is published, whatever the score. Our [how we show guest reviews](/how-we-show-guest-reviews/) page explains where the reviews on this site come from and how they are published.
+
+    '
 - type: link-button
   text: Back to Farrier's Cottage
   href: /properties/farriers-cottage/

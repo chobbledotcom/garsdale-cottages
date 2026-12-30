@@ -136,6 +136,7 @@ blocks:
           ## See Also
 
           - [Winter Cottage Breaks in the Yorkshire Dales](/winter-cottage-breaks/) - woodburning stoves, snow and winter walks
+          - [Easter Cottage Breaks in the Yorkshire Dales](/easter-cottage-breaks/) - lambing time and the May bank holidays
           - [Cottages for Groups of Friends](/cottages-for-groups-of-friends/) - Roger Pot and Farrier's Cottage for two or three couples
           - [Romantic Cottages for Couples](/romantic-cottages-for-couples/) - The Old Cart House for two
           - [Dark Skies in Garsdale](/dark-skies-in-garsdale/) - stargazing from the cottage gardens

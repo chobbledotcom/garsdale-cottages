@@ -68,7 +68,7 @@ blocks:
     content: |-
           ## Guest reviews of Garsdale Cottages
 
-          As at 16 December 2026, the 157 guest reviews on our site average 4.91 out of 5 across the three cottages. You can read more reviews on the cottage pages.
+          As at 16 December 2026, the 157 guest reviews on our site average 4.91 out of 5 across the three cottages, counting every review we publish, low scores included. You can read more reviews on the cottage pages, and our [how we show guest reviews](/how-we-show-guest-reviews/) page explains where they come from.
 
           > “Paul was a kind and helpful host, always on hand to answer questions and lend a hand.”
           >
