@@ -1,7 +1,8 @@
 <script>
   // GoatCounter events for the booking journey. These are cookieless page
   // events, not personal data: availability opens, contact-page visits,
-  // email/phone clicks and enquiry form submissions.
+  // email/phone clicks, clicks out to Booking.com or Airbnb and enquiry
+  // form submissions.
   function trackEvent(name, title) {
     if (window.goatcounter && window.goatcounter.count) {
       window.goatcounter.count({ path: name, title: title, event: true });
@@ -33,6 +34,11 @@
       trackEvent("email-click", "Email click");
     } else if (href.indexOf("tel:") === 0) {
       trackEvent("phone-click", "Phone click");
+    } else if (
+      /booking\.com|airbnb\./.test(href) &&
+      !link.closest(".reviews-grid")
+    ) {
+      trackEvent("booking-site-click", "Booking.com or Airbnb click");
     } else if (
       href.indexOf("/contact") === 0 ||
       (href.indexOf("/properties/") === 0 && href.indexOf("/contact/") !== -1)
