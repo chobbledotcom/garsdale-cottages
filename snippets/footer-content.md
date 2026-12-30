@@ -41,6 +41,7 @@ name: Footer Content
       <li><a href="/cottages-for-groups-of-friends/">Cottages for groups of friends</a></li>
       <li><a href="/christmas-and-new-year-cottages/">Christmas and New Year cottages</a></li>
       <li><a href="/winter-cottage-breaks/">Winter cottage breaks</a></li>
+      <li><a href="/easter-cottage-breaks/">Easter cottage breaks</a></li>
       <li><a href="/last-minute-and-one-night-stays/">Last minute and one night stays</a></li>
     </ul>
   </div>
@@ -48,5 +49,6 @@ name: Footer Content
 <div class="footer-bottom">
   <p>&copy; Garsdale Cottages</p>
   <a href="https://www.facebook.com/garsdalecottages">Garsdale Cottages on Facebook</a>
+  <a href="/how-we-show-guest-reviews/">How we show guest reviews</a>
   <p>Site by <a href="https://www.chobble.com">chobble.com</a></p>
 </div>
