@@ -81,3 +81,17 @@ cottages. AGENTS.md still wins on copy; this covers everything else.
   holidays), linked from the footer, home page, leave-a-review pages,
   Christmas page and dog walks page. Audit found robots.txt, 404s, og:image
   and schema already sound. Owner tasks recorded in OWNER-TODO.md.
+- 2026-12-30 (later): External jobs done from Kevin's Google/Microsoft logins.
+  Search Console: annotations added for 19 Nov, 4 Dec and 30 Dec edit
+  batches. Bing Webmaster Tools: site added and verified by the
+  msvalidate.01 meta tag in _includes/head-scripts.html (don't remove it);
+  Bing already had the sitemap (221 URLs). Old 404 addresses from Search
+  Console now redirect via redirect_from (Green Dragon, Voujon, two
+  before-you-leave guide pages, old Roger Pot team page); the /wordsworth/
+  leftovers have no real match and stay 404. GoatCounter now also counts
+  clicks out to Booking.com/Airbnb ("booking-site-click", review links
+  excluded). The Old Cart House Business Profile (the only cottage profile
+  in Kevin's account): new description, website link tagged
+  utm_campaign=gbp, Facebook added; parking attributes were already set and
+  the category has no pets attribute. Roger Pot and Farrier's Cottage
+  profiles and Apple Business still need their owners (OWNER-TODO.md).

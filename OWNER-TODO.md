@@ -17,6 +17,8 @@ These need a login or a decision that only the owners can make. Each cottage has
 
 ## Monthly Google Business Profile check (each cottage)
 
+Done on 30 December 2026 for The Old Cart House only (description, tagged website link, Facebook link). Roger Pot and Farrier's Cottage aren't in Kevin's account: their owners need to do these, or add Kevin as a manager.
+
 - Category: the closest real one (for example "Holiday home" or "Cottage"); name is the real cottage name with no added keywords.
 - Phone and website link match the cottage page exactly; the website link goes to the cottage's own page, tagged `?utm_source=google&utm_medium=organic&utm_campaign=gbp` so visits show up in Analytics.
 - Hours, description and attributes answer what guests ask: sleeps, dogs allowed and any charge, parking and the farm track, check-in time, what's in the welcome basket. Google's "Ask Maps" answers questions from these fields and from reviews.
@@ -35,7 +37,7 @@ These need a login or a decision that only the owners can make. Each cottage has
 
 - **Apple Business** (free): claim each cottage so Apple Maps and Siri show the right details.
 - **Bing Places**: claim each cottage; Copilot uses it.
-- **Bing Webmaster Tools**: add the site (it can import from Search Console), submit the sitemap and look at the AI Performance report, which shows when Copilot cites the site.
+- **Bing Webmaster Tools**: done 30 December 2026 (added, verified, sitemap known). Check the AI Performance report now and then; it shows when Copilot cites the site.
 - **Facebook**: keep the page's details matching the site; one real post a month with a photo helps.
 - Make sure the name, phone number and website are the same on Google, Apple, Bing, Facebook, Booking.com and Airbnb.
 
